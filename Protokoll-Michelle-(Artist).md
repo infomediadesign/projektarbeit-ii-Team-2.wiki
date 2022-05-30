@@ -18,7 +18,7 @@
 
 
 ## 20.04.22
-Animationsreferenz angeschaut und selbst getestet mit Görkem
+* Animationsreferenz angeschaut und selbst getestet mit Görkem
 
 ![Screenshot (766)](https://user-images.githubusercontent.com/99967950/171006066-1b323797-135f-42f1-ac2f-0eed527c9367.png)
 
@@ -33,3 +33,5 @@ Animationsreferenz angeschaut und selbst getestet mit Görkem
 ![Screenshot (771)](https://user-images.githubusercontent.com/99967950/171006081-34b5a4e4-f3be-4285-aab4-e7806777af2d.png)
 
 
+25.04.22
+Neue Charakterreferenz angeschaut (32 x 32) Inspiriert von Pokemon, und auf die Widersacher übertragen 
