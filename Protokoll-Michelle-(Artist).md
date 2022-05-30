@@ -19,11 +19,17 @@
 
 ## 20.04.22
 Animationsreferenz angeschaut und selbst getestet mit Görkem
+
 ![Screenshot (766)](https://user-images.githubusercontent.com/99967950/171006066-1b323797-135f-42f1-ac2f-0eed527c9367.png)
+
 ![Screenshot (767)](https://user-images.githubusercontent.com/99967950/171006071-3076ba89-ba40-460a-989d-d786ad922e1c.png)
+
 ![Screenshot (768)](https://user-images.githubusercontent.com/99967950/171006072-a0b08dd4-2008-4aa6-9c78-53db6aded383.png)
+
 ![Screenshot (769)](https://user-images.githubusercontent.com/99967950/171006073-158b75f7-f6f9-4bbd-8a59-d40a2f25fce5.png)
+
 ![Screenshot (770)](https://user-images.githubusercontent.com/99967950/171006076-5a1f9382-b7a5-4104-ace7-d303963f9147.png)
+
 ![Screenshot (771)](https://user-images.githubusercontent.com/99967950/171006081-34b5a4e4-f3be-4285-aab4-e7806777af2d.png)
 
 
