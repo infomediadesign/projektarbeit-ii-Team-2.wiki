@@ -29,7 +29,7 @@
 
 
 ## 25.04.22
-Neue Charakterreferenz angeschaut (32 x 32) Inspiriert von Pokémon, und auf die Widersacher übertragen 
+* Neue Charakterreferenz angeschaut (32 x 32) Inspiriert von Pokémon, und auf die Widersacher übertragen 
 
 ![1NACKTESMODELL-Sheet](https://user-images.githubusercontent.com/99967950/171390423-ada88053-fc22-4c93-8db9-3cf4e6ae9d8d.png)
 
@@ -45,3 +45,5 @@ Neue Charakterreferenz angeschaut (32 x 32) Inspiriert von Pokémon, und auf die
 ![Screenshot (850)](https://user-images.githubusercontent.com/99967950/171391104-7e657945-f1c5-4b46-858f-3f1bd1286f78.png)
 ![Screenshot (851)](https://user-images.githubusercontent.com/99967950/171391107-0d679c43-0459-44ae-8d6d-824b9ccca19e.png)
 
+## 27.04 
+* Animation für Main Charaktere (Haupt- sowie wichtige Nebencharaktere): Vordere Animation ging einigermaßen gut, jedoch sieht die Seitliche Laufanimation immer noch etwas seltsam aus -> Hilfe und Feedback der anderen ersuchen. 
