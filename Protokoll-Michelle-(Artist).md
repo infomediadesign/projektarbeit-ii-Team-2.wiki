@@ -78,7 +78,7 @@ Charakterbeschreibung und Skizzen für Enemies gemacht. Dabei hab ich darauf gea
 
 
 ## 02.05
-Enemie Design Gepixelt: Krake, Pharaoh
+* Enemie Design Gepixelt: Krake, Pharaoh. Beim Pharao habe ich keine Normale Mumie genommen, da erstmal 32 x 32 zu klein gewesen ist. Außerdem sieht es, finde ich, besser aus wenn der Pharao ei Geist ist da er so bedrohlicher und mysteriöser aussieht. Außerdem passt dies besser in die Story hinein.
 
 ![KrakePowerPräsentation](https://user-images.githubusercontent.com/99967950/171395925-612a9afe-9375-42f7-a9ac-165958d14836.gif)
 ![KrakeWartenPräsentation](https://user-images.githubusercontent.com/99967950/171396019-047522f1-cd58-48f2-87ba-201041757e90.gif)
