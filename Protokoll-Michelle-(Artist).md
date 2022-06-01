@@ -47,3 +47,8 @@
 
 ## 27.04 
 * Animation für Main Charaktere (Haupt- sowie wichtige Nebencharaktere): Vordere Animation ging einigermaßen gut, jedoch sieht die Seitliche Laufanimation immer noch etwas seltsam aus -> Hilfe und Feedback der anderen ersuchen. 
+![Nemo27 04GIF](https://user-images.githubusercontent.com/99967950/171392201-7f76a157-c5d3-45d8-9536-8af0289ca36b.gif)
+
+## 28.04 
+* Animation für Widersacher Blau und Rot gemacht und Zeichnungen von Widersacher Blau, Rot und Pink für die Art Bible
+
