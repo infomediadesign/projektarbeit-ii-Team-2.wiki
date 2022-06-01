@@ -33,11 +33,9 @@ Neue Charakterreferenz angeschaut (32 x 32) Inspiriert von Pokémon, und auf die
 
 ![1NACKTESMODELL-Sheet](https://user-images.githubusercontent.com/99967950/171390423-ada88053-fc22-4c93-8db9-3cf4e6ae9d8d.png)
 
-![Screenshot (779)](https://user-images.githubusercontent.com/99967950/171390766-1db4097a-f8c5-442c-88e5-9b4a95fb79b7.png)
-![Screenshot (780)](https://user-images.githubusercontent.com/99967950/171390769-65aeb48b-0a7f-4402-9f27-43f34c5737ed.png)
+![Screenshot (779)](https://user-images.githubusercontent.com/99967950/171390766-1db4097a-f8c5-442c-88e5-9b4a95fb79b7.png) ![Screenshot (780)](https://user-images.githubusercontent.com/99967950/171390769-65aeb48b-0a7f-4402-9f27-43f34c5737ed.png)
 
-![Screenshot (782)](https://user-images.githubusercontent.com/99967950/171390520-aa27ad19-3bb6-4f90-8223-b894e44c0f69.png)
-![Screenshot (783)](https://user-images.githubusercontent.com/99967950/171390638-788f4d64-5d73-4ed7-aeca-508a037f1425.png)
+![Screenshot (782)](https://user-images.githubusercontent.com/99967950/171390520-aa27ad19-3bb6-4f90-8223-b894e44c0f69.png) ![Screenshot (783)](https://user-images.githubusercontent.com/99967950/171390638-788f4d64-5d73-4ed7-aeca-508a037f1425.png)
 
 ![Screenshot (784)](https://user-images.githubusercontent.com/99967950/171390538-297a0d89-0411-4729-877e-63f07224e147.png)
 ![Screenshot (785)](https://user-images.githubusercontent.com/99967950/171390652-85a6bf8c-261d-4517-87ab-1062ad4190c8.png)
