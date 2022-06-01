@@ -28,5 +28,17 @@
 ![Screenshot (771)](https://user-images.githubusercontent.com/99967950/171006081-34b5a4e4-f3be-4285-aab4-e7806777af2d.png)
 
 
-25.04.22
-Neue Charakterreferenz angeschaut (32 x 32) Inspiriert von Pokemon, und auf die Widersacher übertragen 
+## 25.04.22
+Neue Charakterreferenz angeschaut (32 x 32) Inspiriert von Pokémon, und auf die Widersacher übertragen 
+
+![1NACKTESMODELL-Sheet](https://user-images.githubusercontent.com/99967950/171390423-ada88053-fc22-4c93-8db9-3cf4e6ae9d8d.png)
+![Scree
+![Screenshot (780)](https://user-images.githubusercontent.com/99967950/171390615-b85907e5-76eb-4ef0-a6fb-f03405aa3a2e.png)
+nshot (779)](https://user-images.githubusercontent.com/99967950/171390507-0763fd34-aea7-4834-8000-2f8c8cf86548.png)
+
+![Screenshot (782)](https://user-images.githubusercontent.com/99967950/171390520-aa27ad19-3bb6-4f90-8223-b894e44c0f69.png)
+![Screenshot (783)](https://user-images.githubusercontent.com/99967950/171390638-788f4d64-5d73-4ed7-aeca-508a037f1425.png)
+
+![Screenshot (784)](https://user-images.githubusercontent.com/99967950/171390538-297a0d89-0411-4729-877e-63f07224e147.png)
+![Screenshot (785)](https://user-images.githubusercontent.com/99967950/171390652-85a6bf8c-261d-4517-87ab-1062ad4190c8.png)
+
