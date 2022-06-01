@@ -58,5 +58,6 @@
 ## 29.04
 Animation für Widersacher Pink wie Hauptcharakter (Neu) erstellt mit seinem Endgültigem Design (Wachman). Design von Blau und Rot verbessert (Mehr an die Skizze)
 
-![Nemo29 04](https://user-images.githubusercontent.com/99967950/171393894-fc430419-c7ce-4eb0-974a-d64c1dd58680.gif)
+![Nemo29 04](https://user-images.githubusercontent.com/99967950/171394138-0eb59154-8a4c-4859-9393-832779efa958.gif)
+
 
