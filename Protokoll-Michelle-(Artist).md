@@ -77,3 +77,13 @@ Charakterbeschreibung und Skizzen für Enemies gemacht. Dabei hab ich darauf gea
 ![Krake Skizze](https://user-images.githubusercontent.com/99967950/171395374-87769a5c-6e06-4447-810f-88378aa23fe2.png)
 
 
+## 02.05
+Enemie Design Gepixelt: Krake, Pharaoh
+
+![KrakePowerPräsentation](https://user-images.githubusercontent.com/99967950/171395925-612a9afe-9375-42f7-a9ac-165958d14836.gif)
+![KrakeWartenPräsentation](https://user-images.githubusercontent.com/99967950/171396019-047522f1-cd58-48f2-87ba-201041757e90.gif)
+![Pharaoh Pixel](https://user-images.githubusercontent.com/99967950/171395948-0aa52d99-0097-4982-a84e-28d770165208.gif)
+
+
+
+
