@@ -55,6 +55,13 @@
 ![Character Animationpink28 04](https://user-images.githubusercontent.com/99967950/171393415-220385b9-0b37-4961-ac3f-a625a3f7fd7d.gif)
 ![Blau28 04GIF](https://user-images.githubusercontent.com/99967950/171393460-c7840358-c552-4758-aed0-75920e24b707.gif)
 
+![Character blue](https://user-images.githubusercontent.com/99967950/171394705-98c667c6-a2b6-4dcf-986c-f177b8abfa91.png)
+
+![Character Pink](https://user-images.githubusercontent.com/99967950/171394736-222befc2-5e56-4ce5-915c-88fa81aa4185.png)
+
+![Character Red](https://user-images.githubusercontent.com/99967950/171394758-ac9cc5a9-553c-435b-89a9-cb51463c1dcb.png)
+
+
 ## 29.04
 Animation für Widersacher Pink wie Hauptcharakter (Neu) erstellt mit seinem Endgültigem Design (Wachman). Design von Blau und Rot verbessert (Mehr an die Skizze)
 
