@@ -69,4 +69,12 @@ Animation für Widersacher Pink wie Hauptcharakter (Neu) erstellt mit seinem End
 ![Nemo29 04](https://user-images.githubusercontent.com/99967950/171394334-86c5bb83-cce4-4320-b208-3b8d061e8398.gif)
 
 
+## 01.05 
+Charakterbeschreibung und Skizzen für Enemies gemacht. Dabei hab ich darauf geachtet, dass es in jeder Welt Unice Charaktere gibt, die zur Epoche passen und gleichzeitig auch einfach gepixelt werden können. Die Krake im Wikinger Level. Der Samurai in Japan. Die Statue im Maya Tempel. Die Mumie wie der Pharao in Ägypten.
+![Maya Statue Skizze](https://user-images.githubusercontent.com/99967950/171395165-439dd8ba-230b-4932-b70d-2cfc4199039c.png)
+![MummieSkizze](https://user-images.githubusercontent.com/99967950/171395185-5dcf739a-befc-4714-8c98-2d4206a0918f.png)
+![PharaohSkizze](https://user-images.githubusercontent.com/99967950/171395232-8c8245d5-97d6-4a86-8719-c776355cb0d1.png)
+![Samurai Skizze](https://user-images.githubusercontent.com/99967950/171395262-e135dda8-9403-4ae5-b026-e4d23a954a10.png)
+![Krake Skizze](https://user-images.githubusercontent.com/99967950/171395374-87769a5c-6e06-4447-810f-88378aa23fe2.png)
+
 
