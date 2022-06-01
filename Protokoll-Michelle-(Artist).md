@@ -40,3 +40,8 @@ Neue Charakterreferenz angeschaut (32 x 32) Inspiriert von Pokémon, und auf die
 ![Screenshot (784)](https://user-images.githubusercontent.com/99967950/171390538-297a0d89-0411-4729-877e-63f07224e147.png)
 ![Screenshot (785)](https://user-images.githubusercontent.com/99967950/171390652-85a6bf8c-261d-4517-87ab-1062ad4190c8.png)
 
+## 26.04
+* Designs für den Hauptcharakter skizziert, den Jamey mir vorgestellt hat
+![Screenshot (850)](https://user-images.githubusercontent.com/99967950/171391104-7e657945-f1c5-4b46-858f-3f1bd1286f78.png)
+![Screenshot (851)](https://user-images.githubusercontent.com/99967950/171391107-0d679c43-0459-44ae-8d6d-824b9ccca19e.png)
+
