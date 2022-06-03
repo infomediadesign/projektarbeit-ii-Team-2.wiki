@@ -219,6 +219,7 @@ Versucht Charakter Portraits zu Pixeln, welche in die Speekbubbles kommen. Jedoc
 
 
 * Verworfen:
+
 ![Screenshot (1064)](https://user-images.githubusercontent.com/99967950/171874260-5727d174-4625-42d3-b7d6-82ec26b2dd48.png)
 ![Screenshot (1065)](https://user-images.githubusercontent.com/99967950/171874261-ca649e3e-a3e8-49c0-8b02-2a0020f2065b.png)
 
@@ -240,6 +241,34 @@ Ebenso habe ich versuch Nemo ohne Mütze zu Pixel dass, wenn in der Story der Pu
 ![Screenshot (1060)](https://user-images.githubusercontent.com/99967950/171875075-9e631961-c37d-426c-884a-f499466c0514.png)
 
 ![Screenshot (1066)](https://user-images.githubusercontent.com/99967950/171875151-cd996ae1-cc71-4558-8d8c-9089516a784e.png)
+
+
+## 21.05
+* An den Portraits für Blau und Rot wie Epanox gearbeitet wie die erste Speekbubble ausprobiert. 
+Epanox gefällt mir schon ziemlich gut und werde wahrscheinlich das Bild auch so lassen, außer den anderen fällt noch was auf, was man ändern könnte.
+Bei Blau muss ich noch etwas am Gesicht ändern wie Schattierung und evntl. noch die Augen.
+Bei Rot gefällt mir die Frisur noch nicht wie das Gesicht. Ich möchte das er freundlicher aussieht als die anderen, jedoch ist es schwer einen offenen Mund zu Pixeln. Die Haare werde ich wohl weniger “stacheliger” gestalten, damit es natürlicher aussieht.
+
+![Screenshot (1067)](https://user-images.githubusercontent.com/99967950/171875570-b495197e-b186-46bd-bc33-ceb41a075e63.png)
+![Screenshot (1068)](https://user-images.githubusercontent.com/99967950/171875573-b0dfe27c-ed12-4619-9b5e-597de375a963.png)
+![Screenshot (1069)](https://user-images.githubusercontent.com/99967950/171875574-078096e5-85f5-4224-b68e-7ea6b1c064f9.png)
+
+## Sprechblase:
+
+![Screenshot (1063)](https://user-images.githubusercontent.com/99967950/171875607-11579d4c-804d-4d1b-8e2e-30d1022fb7b0.png)
+
+
+## 22.05
+Das Portrait für Rot verbessert. Die Augen passen immer noch nicht, jedoch fällt die Frisur schon besser aus.
+
+![Screenshot (1073)](https://user-images.githubusercontent.com/99967950/171875796-fb660fef-b5cc-4c07-a2a3-089bf1ab746d.png)
+
+
+## 23.05
+* Den Wüstensand für Jamey verändert/ verbessert
+
+![WüstensandGIF](https://user-images.githubusercontent.com/99967950/171876130-4e947e88-fced-42c0-9865-db649680900e.gif)
+
 
 
 
