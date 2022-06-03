@@ -157,4 +157,14 @@ Pixel Blau und Rot verbessert, UI Screen skizziert
 
 * Assets für die Vertikale der Pyramide gepixelt. Habe Jamey geholfen, die Vertikale der Pyramide zu Pixeln, damit diese in der Art Bible fertig ist.
 
+![Ecke4pA](https://user-images.githubusercontent.com/99967950/171862209-e1dd0339-1f0c-40ed-a772-bae772a825bb.png)
+![Ecke3pA](https://user-images.githubusercontent.com/99967950/171862225-bf86ae87-7319-4fe0-922d-11542134fb53.png)
+![Ecke2pA](https://user-images.githubusercontent.com/99967950/171862227-400b4280-d42d-4671-ab7d-d158653b91a6.png)
+
+* Pixel Armband
+Das UI wird als das Pixelarmband dargestellt, damit die Immersion immer vorhanden bleibt. Habe nun das Armband in verschiedenen Formaten gepixelt, um sie beliebig ins Spiel einzusetzen. Das große Armband auf 100x60. Das Mittlere auf 64x64 und das kleine Armband auf 32x32
+
+![PIXELARMBANDARTBIBLEBILDER3](https://user-images.githubusercontent.com/99967950/171862394-1aefa834-63e2-40b2-a0f0-a45324f0c810.png)
+![PIXELARMBANDARTBIBLEBILDER2](https://user-images.githubusercontent.com/99967950/171862397-ec37d293-5b86-48fb-9ff5-e3bbbaeec94f.png)
+![PIXELARMBANDARTBIBLEBILDER1](https://user-images.githubusercontent.com/99967950/171862402-b3b250d8-4ae3-4745-9b8f-28ad10cc5559.png)
 
