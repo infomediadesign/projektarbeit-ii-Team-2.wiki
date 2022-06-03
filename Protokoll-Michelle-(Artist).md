@@ -110,7 +110,7 @@ Charakterbeschreibung und Skizzen für Enemies gemacht. Dabei hab ich darauf gea
 * Boss Phase 2 Idee:
 ![Boss Phase 2](https://user-images.githubusercontent.com/99967950/171858330-0feb1a25-028d-44ff-a43c-2aa004f5318c.png)
 
-06.05 
+## 06.05 
 Pixel Blau und Rot verbessert, UI Screen skizziert 
 
 ![ReCharacter Blaugifgif](https://user-images.githubusercontent.com/99967950/171859356-404199ef-691e-4c19-bf6d-51ec9783249d.gif) ![ReCharacter Rotgifgif](https://user-images.githubusercontent.com/99967950/171859377-1118971e-0e6d-443a-a79f-b31fae74a025.gif)
@@ -120,6 +120,28 @@ Pixel Blau und Rot verbessert, UI Screen skizziert
 ![MenüScreen](https://user-images.githubusercontent.com/99967950/171859547-c9a9f358-65c7-4baf-81d8-fb1eb136234e.png)
 ![InventarScreen](https://user-images.githubusercontent.com/99967950/171859567-da978970-1b3e-40d5-a292-527de576a326.png)
 ![Item Screen](https://user-images.githubusercontent.com/99967950/171859579-095c72a7-f78f-4d34-a7c8-f715a11b8d5d.png)
+
+## 09.05
+* Battle Screen in Pixel Skizziert. 
+
+![Battle ScreenVORLAGE](https://user-images.githubusercontent.com/99967950/171860068-eca622fc-b878-43d6-85ba-65d930ed4f6f.png)
+
+* 4 Beispiele von HP anzeigen gemacht und das Team gefragt, welche sie am besten finden.
+![Screenshot (914)](https://user-images.githubusercontent.com/99967950/171860381-d40dd987-2d35-47e1-9e9b-395789fe69cc.png)
+![Screenshot (915)](https://user-images.githubusercontent.com/99967950/171860384-4333c850-7a3f-4cc3-958b-c7fd77ed47fe.png)
+![Screenshot (916)](https://user-images.githubusercontent.com/99967950/171860386-2db5f0dd-6426-41bd-9a63-e16b05dfd64c.png)
+![Screenshot (917)](https://user-images.githubusercontent.com/99967950/171860388-e1d495b4-5a51-4e73-bc71-6bb8217e4ec1.png)
+
+Für die Wüste habe ich Assets gemacht. Diese sollen den Weg in die Wüste darstellen
+![Screenshot (918)](https://user-images.githubusercontent.com/99967950/171860645-b56e9ac7-c076-46af-8456-1d8a9c738e6b.png)
+![Screenshot (921)](https://user-images.githubusercontent.com/99967950/171860678-7e681ebb-4e0e-4fed-a43b-75d6cdc3a5bb.png)
+
+* Verworfener Wüstensand:
+![Screenshot (922)](https://user-images.githubusercontent.com/99967950/171861092-185082a7-d9cc-4c6d-86f1-9b725d75131d.png)
+
+![Screenshot (923)](https://user-images.githubusercontent.com/99967950/171861110-c71126cc-7d4a-4efb-b78f-15ad7cbc76ea.png)
+![Screenshot (926)](https://user-images.githubusercontent.com/99967950/171861125-60f75215-91aa-4595-a025-88eaa5709c5a.png)
+![WegSAANNDSand](https://user-images.githubusercontent.com/99967950/171861281-44715f66-c0ac-4e58-bc73-8680cdc92822.png)
 
 
 
