@@ -190,3 +190,12 @@ Durch Tiled habe ich gemerkt, das meine Assets für die Phyramide nicht passen, 
 
 ![ARMBANDGAMEOVERR](https://user-images.githubusercontent.com/99967950/171872729-8f50edd4-6259-4804-ad0a-68652fcf0813.png)
 
+## 12.05
+Jamey von allen Charakteren nochmal die Sheets geschickt
+
+## 13.05
+Mit Görkem und Jamey in Game Maker die Wüste und Phyramide aufgebaut (Siehe Artbible)
+
+## 14.05
+Artbible durchgeschaut und ein Artbild gezeichnet for Fun
+
