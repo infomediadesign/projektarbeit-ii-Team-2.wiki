@@ -186,3 +186,7 @@ Durch Tiled habe ich gemerkt, das meine Assets für die Phyramide nicht passen, 
 
 ![Schatztruhe](https://user-images.githubusercontent.com/99967950/171872462-bb9e9af4-ab10-4b7c-b7ce-c21ca4688678.png)
 
+* Ein Game Over Screen gemacht
+
+![ARMBANDGAMEOVERR](https://user-images.githubusercontent.com/99967950/171872729-8f50edd4-6259-4804-ad0a-68652fcf0813.png)
+
