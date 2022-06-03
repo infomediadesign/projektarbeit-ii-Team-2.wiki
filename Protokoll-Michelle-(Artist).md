@@ -351,7 +351,7 @@ Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Anim
 
 ## 01.06
 
-* Die letzte Pixel für Nemo geändert. Blau Seitenprofil verändert.
+* Die letzte Pixel für Nemo geändert. Blau Seitenprofil verändert (Noch nicht fertig/ zufrieden).
 
 ![Screenshot (1211)](https://user-images.githubusercontent.com/99967950/171880715-8c1f2b5f-3bfb-4492-8179-7ac46bac5381.png)
 
