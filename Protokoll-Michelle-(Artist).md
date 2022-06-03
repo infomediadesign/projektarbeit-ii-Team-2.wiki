@@ -270,5 +270,30 @@ Das Portrait für Rot verbessert. Die Augen passen immer noch nicht, jedoch fäl
 ![WüstensandGIF](https://user-images.githubusercontent.com/99967950/171876130-4e947e88-fced-42c0-9865-db649680900e.gif)
 
 
+## 24.05
+* Da meine jetzige Aufgabe das verbessern der Animationen der Charakter ist, hab ich mich zuerst an Rot gesetzt, da dieser nicht sehr kompliziert zum Pixeln ist und man vieles mit dem Mantel vertuschen kann, mit der Animation.
+Er gefällt mir aber nicht zu 100%
+
+![CharakterRotGif24 05](https://user-images.githubusercontent.com/99967950/171876652-0a0e261a-3649-47c0-b69d-c8fa42d0789d.gif)
+
+
+## 25.5
+* Heute habe ich mich an Nemo gesetzt. Ich habe zuerst mal 3 Stunden Referenzen gesammelt wie andere die Laufanimation gemacht haben, da Nemo ein “enges” Outfit trägt und somit jeder Pixel passen muss. 
+Durch die inspiration habe ich Nemo immer wieder geändert, doch nichts hat mir gefallen. Das derzeitige Front Design von Nemo gefällt mir ziemlich gut und ich will dieses bis zum ende haben. Nur die Animationen sind noch nicht sehr gut.
+Ich habe vieles Probiert und ihn jetzt so geändert, das es (erstmal) ok ist.
+Wenn Nemo an der Seite steht, sieht man nicht mehr 2 Beine sondern nur noch 1 Bein. Dadurch konnte ich die Laufanimation besser gestalten.
+Und da Nemo jetzt aussieht als würde er schneller gehen, habe ich die Pixel hinten so verändert das es aussieht als würden die Beine nach Hinten gehen. Gut ist es dennoch immer noch nicht. Die Änderung von Nemo werde ich auf den verbesserten Rot und aus Pink und Blau übertragen.
+
+![CharakterNemo25 05](https://user-images.githubusercontent.com/99967950/171876739-080b64f5-5ec3-4fb2-826b-836813fff561.gif)
+
+
+## 26.05
+* Da man im Battle Screen sowohl Nemo als auch seine Gegner im Battle Screen von der Seite sieht, habe ich den Pharao in einer Seitenansicht gepixelt, damit man diesen im Battlescreen einsetzen kann. Zuerst habe ich versucht ihn so zu Pixeln das er auf einen herunter schaut. Jedoch sah der Kopf nicht sehr gut aus, weshalb er nun Seitlich gerade steht.
+
+![Screenshot (1150)](https://user-images.githubusercontent.com/99967950/171877009-a8454761-0f2d-4ef8-9d41-8dd2e272ebf3.png)
+
+* Verworfen:
+
+![Screenshot (1149)](https://user-images.githubusercontent.com/99967950/171876935-b3d2a5bf-3310-44a8-97bf-6a39820a8ae9.png)
 
 
