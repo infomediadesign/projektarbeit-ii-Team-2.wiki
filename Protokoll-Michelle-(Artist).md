@@ -314,4 +314,12 @@ Da ich keine Lust mehr hatte irgendwas zu machen, hab ich eine neue Animation f�
 ![CharakterPink 28 05](https://user-images.githubusercontent.com/99967950/171877804-d0860c80-d859-4b1b-88f4-b64377fa8a79.gif)
 
 
+## 29.05
+* Zuerst habe ich über 2 Stunden damit verbracht neue Referenzen zu suchen. Dabei habe ich darauf geachtet das die Charaktere so aussehen wie meine, jedoch habe ich nichts im diesen Stil gefunden. Dann habe ich nach Pokemon Black & White Charakter Sheets gegooglte, da ich damals daraus meine Inspiration gefunden habe zu den Charakteren. Mir gefallen nämlich das Charakter Design und die Erwachsenen im Spiel sind immer ein paar Pixel größer als in den alten Pokemon spielen, weshalb ich mir daraus die Inspiration gesucht habe. Zum Glück habe ich eine Seite gefunden die mir perfekt hilft.
 
+-> [The Spriters Resource - Full Sheet View - Pokémon Black / White - Hero (M/F) Overworld (spriters-resource.com)](https://www.spriters-resource.com/fullview/34024/)
+
+-> [The Spriters Resource - Full Sheet View - Pokémon Black / White - Overworld Entites (spriters-resource.com)](https://www.spriters-resource.com/fullview/34109/)
+
+* Ich habe mir die Schatten angeschaut der Charaktere und wie sie die Haare machen und habe so versucht Pink zu verändern. Als ich mit Pink fertig war, habe ich ein Bild auf Discord geschickt, und nachdem ich zuspurch von den anderen bekommen habe, setzte ich mich an Blau und versuchte die erste Animationen mit ihm.
+Im alten Design konnte ich recht wenig mit den Armen machen. Jetzt sind die Charaktere jedoch bis zu 2 Pixel größer wie breiter. Somit habe ich es geschafft das Blau seine Hände in der Jackentasche hat, wie ich es auch damals in der Charakterbeschreibung reinschrieb. Das Seitenprofil gefällt mir jedoch noch gar nicht und muss daran weiter arbeiten.
