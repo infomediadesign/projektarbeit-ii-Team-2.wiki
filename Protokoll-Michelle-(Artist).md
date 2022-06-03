@@ -191,11 +191,21 @@ Durch Tiled habe ich gemerkt, das meine Assets für die Phyramide nicht passen, 
 ![ARMBANDGAMEOVERR](https://user-images.githubusercontent.com/99967950/171872729-8f50edd4-6259-4804-ad0a-68652fcf0813.png)
 
 ## 12.05
-Jamey von allen Charakteren nochmal die Sheets geschickt
+* Jamey von allen Charakteren nochmal die Sheets geschickt
 
 ## 13.05
-Mit Görkem und Jamey in Game Maker die Wüste und Phyramide aufgebaut (Siehe Artbible)
+* Mit Görkem und Jamey in Game Maker die Wüste und Phyramide aufgebaut (Siehe Artbible)
 
 ## 14.05
-Artbible durchgeschaut und ein Artbild gezeichnet for Fun
+* Artbible durchgeschaut und ein Artbild gezeichnet for Fun
 
+![CoolTrio](https://user-images.githubusercontent.com/99967950/171873222-722929d4-736e-4c60-badd-15f4e0f0427f.png)
+
+## 15.05
+* Ein Lückenfüller Bild für die Artbible Kapitel Setting gestaltet und ansonsten nur noch die Artbible gelesen und korrigiert/ Hinzugefügt
+
+![SettingZahnrad](https://user-images.githubusercontent.com/99967950/171873370-47ee1f79-7c88-46c0-ae16-382f6654fc4b.png)
+
+
+## 16.05
+Versucht Charakter Portraits zu Pixeln, welche in die Speekbubbles kommen. Jedoch gefällt es mir nicht und versuche diese knuffiger zu machen.
