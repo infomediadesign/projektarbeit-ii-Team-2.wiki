@@ -297,3 +297,10 @@ Und da Nemo jetzt aussieht als würde er schneller gehen, habe ich die Pixel hin
 ![Screenshot (1149)](https://user-images.githubusercontent.com/99967950/171876935-b3d2a5bf-3310-44a8-97bf-6a39820a8ae9.png)
 
 
+## 27.05
+* Ich habe mich an die Animation von Rot und Blau gesetzt. Dabei habe ich versucht das beide einen etwas anderen Laufstil haben je nach Charaktereigenschaft. Rot = Schnell, Hibbelig, Kindisch. Blau = Ruhig, schläfrig
+
+
+![CharakterBlau27 05](https://user-images.githubusercontent.com/99967950/171877511-496b9ee6-f943-44d7-ac91-b5872c3f797f.gif)
+![CharakterRotGif27 05](https://user-images.githubusercontent.com/99967950/171877516-117115db-b5e6-4bb1-a2d8-83f50eef71c2.gif)
+
