@@ -209,3 +209,17 @@ Durch Tiled habe ich gemerkt, das meine Assets für die Phyramide nicht passen, 
 
 ## 16.05
 Versucht Charakter Portraits zu Pixeln, welche in die Speekbubbles kommen. Jedoch gefällt es mir nicht und versuche diese knuffiger zu machen.
+
+![Screenshot (976)](https://user-images.githubusercontent.com/99967950/171873998-15d4df44-1ffa-4254-88ee-2fa43041bdda.png)
+
+## 18.05
+* Weiter an Portraits für die Sprechblasen. Dabei gefällt mir das erste Persönlich besser und ich glaube, ich bekomme die anderen in diesem Stil auch so hin. Ebenso werde ich dann auch die Outlines in Farbe machen, damit es wärmer aussieht von den Farben her. 
+
+![PinkPortraitPixelBildColorLine](https://user-images.githubusercontent.com/99967950/171874361-892ebc0c-b0fd-4bad-8453-aa63430f2f95.png)
+
+
+* Verworfen:
+![Screenshot (1064)](https://user-images.githubusercontent.com/99967950/171874260-5727d174-4625-42d3-b7d6-82ec26b2dd48.png)
+![Screenshot (1065)](https://user-images.githubusercontent.com/99967950/171874261-ca649e3e-a3e8-49c0-8b02-2a0020f2065b.png)
+
+
