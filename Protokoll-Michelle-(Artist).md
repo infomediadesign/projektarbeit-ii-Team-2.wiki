@@ -168,3 +168,9 @@ Das UI wird als das Pixelarmband dargestellt, damit die Immersion immer vorhande
 ![PIXELARMBANDARTBIBLEBILDER2](https://user-images.githubusercontent.com/99967950/171862397-ec37d293-5b86-48fb-9ff5-e3bbbaeec94f.png)
 ![PIXELARMBANDARTBIBLEBILDER1](https://user-images.githubusercontent.com/99967950/171862402-b3b250d8-4ae3-4745-9b8f-28ad10cc5559.png)
 
+## 11.05
+Durch Tiled habe ich gemerkt, das meine Assets für die Phyramide nicht passen, also habe ich verbessert und angepasst
+
+![ECKE1](https://user-images.githubusercontent.com/99967950/171862905-69394c3a-1398-4d20-a7ff-0d69b26793f4.png) ![VertialNachObenStonesSSSSSS](https://user-images.githubusercontent.com/99967950/171862923-9159ed89-2f59-4acd-8f81-b6185e169be8.png)
+
+
