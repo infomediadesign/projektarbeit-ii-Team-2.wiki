@@ -94,6 +94,18 @@ Charakterbeschreibung und Skizzen für Enemies gemacht. Dabei hab ich darauf gea
 ## 05.05 
 * Pixel Charakter verbessert nach den Tipps in der Vorlesung: Pink, Main Charakter, Skizze vom Zeitwesen gemacht und gepixelt
 
+![PinkReCharakterPräsentation](https://user-images.githubusercontent.com/99967950/171857892-b9950e19-f75f-4f56-b872-a185f68f9349.gif)
 
+![ReCharakter Maingifgif](https://user-images.githubusercontent.com/99967950/171858003-dcbf8c3b-1496-4d8b-803e-5b21e1b4f10f.gif)
 
+* Zeitwesen Epanox
+![ReZeitwesenBounce1000](https://user-images.githubusercontent.com/99967950/171858123-70dc3bea-5f61-4014-b62c-59d20f686cfd.gif)
+
+![Zeitwesen 1 Skizze](https://user-images.githubusercontent.com/99967950/171858227-02d63500-1a67-42ca-b29c-3a0880e81f91.png)
+
+* Boss Phase 1 Idee:
+![Boss Phase 1](https://user-images.githubusercontent.com/99967950/171858293-af5ec4ee-4ff0-4f5b-906d-67f662c701de.png)
+
+* Boss Phase 2 Idee: Ein Hase wie in Alice in Wonderland. Der Hase lockte Alice ins Wonderland. Epanox lockte Nemo ins Zeitchaos.
+![Boss Phase 2](https://user-images.githubusercontent.com/99967950/171858330-0feb1a25-028d-44ff-a43c-2aa004f5318c.png)
 
