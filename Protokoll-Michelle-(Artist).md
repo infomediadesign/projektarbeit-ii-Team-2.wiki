@@ -127,16 +127,19 @@ Pixel Blau und Rot verbessert, UI Screen skizziert
 ![Battle ScreenVORLAGE](https://user-images.githubusercontent.com/99967950/171860068-eca622fc-b878-43d6-85ba-65d930ed4f6f.png)
 
 * 4 Beispiele von HP anzeigen gemacht und das Team gefragt, welche sie am besten finden.
+
 ![Screenshot (914)](https://user-images.githubusercontent.com/99967950/171860381-d40dd987-2d35-47e1-9e9b-395789fe69cc.png)
 ![Screenshot (915)](https://user-images.githubusercontent.com/99967950/171860384-4333c850-7a3f-4cc3-958b-c7fd77ed47fe.png)
 ![Screenshot (916)](https://user-images.githubusercontent.com/99967950/171860386-2db5f0dd-6426-41bd-9a63-e16b05dfd64c.png)
 ![Screenshot (917)](https://user-images.githubusercontent.com/99967950/171860388-e1d495b4-5a51-4e73-bc71-6bb8217e4ec1.png)
 
-Für die Wüste habe ich Assets gemacht. Diese sollen den Weg in die Wüste darstellen
+* Für die Wüste habe ich Assets gemacht. Diese sollen den Weg in die Wüste darstellen
+
 ![Screenshot (918)](https://user-images.githubusercontent.com/99967950/171860645-b56e9ac7-c076-46af-8456-1d8a9c738e6b.png)
 ![Screenshot (921)](https://user-images.githubusercontent.com/99967950/171860678-7e681ebb-4e0e-4fed-a43b-75d6cdc3a5bb.png)
 
 * Verworfener Wüstensand:
+
 ![Screenshot (922)](https://user-images.githubusercontent.com/99967950/171861092-185082a7-d9cc-4c6d-86f1-9b725d75131d.png)
 
 ![Screenshot (923)](https://user-images.githubusercontent.com/99967950/171861110-c71126cc-7d4a-4efb-b78f-15ad7cbc76ea.png)
