@@ -222,4 +222,24 @@ Versucht Charakter Portraits zu Pixeln, welche in die Speekbubbles kommen. Jedoc
 ![Screenshot (1064)](https://user-images.githubusercontent.com/99967950/171874260-5727d174-4625-42d3-b7d6-82ec26b2dd48.png)
 ![Screenshot (1065)](https://user-images.githubusercontent.com/99967950/171874261-ca649e3e-a3e8-49c0-8b02-2a0020f2065b.png)
 
+## 19.05
+* In unserem Meeting an der Uni waren wir uns einig, dass das erste Portrait von Pink am besten ist, weshalb ich mich über das Wochenende nun an die anderen Portraits setzen werde.
+Zuhause habe ich dann versucht, Rot als Portrait zu Pixeln. Jedoch gefällt mir das nicht so ganz
+
+![Screenshot (1059)](https://user-images.githubusercontent.com/99967950/171874899-b23f587f-42ce-456e-bdaa-dfdcfa2358c8.png)
+
+
+## 20.05
+* An der Portrait Ansicht für Nemo gearbeitet und diese in Discord geschickt. Jamey sagte ich müsste die Mütze noch ändern, da diese so aussieht wie ein Botenjunge. Ich bekomme dafür demnächst eine Skizze um eine bessere Vorstellung zu bekommen.
+Ebenso habe ich versuch Nemo ohne Mütze zu Pixel dass, wenn in der Story der Punkt kommen könnte das er seine Mütze auszieht (Charakterentwicklung), das wir ebenso schonmal ein Portrait mit seinem ganzen Gesicht haben. Jedoch werden wir diesen Storyteil wohl nicht einfügen, weshalb ich an dem Portrait nicht mehr arbeiten werde.
+
+![Screenshot (1071)](https://user-images.githubusercontent.com/99967950/171875012-ab3b2dd5-d90a-4553-8e8d-d50176cc918f.png)
+
+* Verworfen
+
+![Screenshot (1060)](https://user-images.githubusercontent.com/99967950/171875075-9e631961-c37d-426c-884a-f499466c0514.png)
+
+![Screenshot (1066)](https://user-images.githubusercontent.com/99967950/171875151-cd996ae1-cc71-4558-8d8c-9089516a784e.png)
+
+
 
