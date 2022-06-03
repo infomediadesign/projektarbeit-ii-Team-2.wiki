@@ -104,9 +104,10 @@ Charakterbeschreibung und Skizzen für Enemies gemacht. Dabei hab ich darauf gea
 
 ![Zeitwesen 1 Skizze](https://user-images.githubusercontent.com/99967950/171858227-02d63500-1a67-42ca-b29c-3a0880e81f91.png)
 
-* Boss Phase 1 Idee:
+* Boss Phase 1 Idee: Inspiriert ist der Boss vom Hasen von Alice in Wonderland. Der Hase hat damals Alice ins Wunderland gelockt. Epanox hat Nemo in das Zeitchaos gelockt. Phase 1 soll eine Menschlichere Form sein. Wenn Epanox sozusagen seine Macht zurück bekommen hat. Phase 2 ist jedoch seine richtige Monsterform.
 ![Boss Phase 1](https://user-images.githubusercontent.com/99967950/171858293-af5ec4ee-4ff0-4f5b-906d-67f662c701de.png)
 
-* Boss Phase 2 Idee: Ein Hase wie in Alice in Wonderland. Der Hase lockte Alice ins Wonderland. Epanox lockte Nemo ins Zeitchaos.
+* Boss Phase 2 Idee:
 ![Boss Phase 2](https://user-images.githubusercontent.com/99967950/171858330-0feb1a25-028d-44ff-a43c-2aa004f5318c.png)
+
 
