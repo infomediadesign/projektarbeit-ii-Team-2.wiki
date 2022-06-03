@@ -89,11 +89,11 @@ Charakterbeschreibung und Skizzen für Enemies gemacht. Dabei hab ich darauf gea
 ## 03.05 
 * Enemie Design gepixelt: Mumie, Maya Statue, Samurai
 
-![Samurai Pixepräsentationl](https://user-images.githubusercontent.com/99967950/171857396-a105306c-fc02-4d0a-8753-004b48a8755f.gif)
+![Samurai Pixepräsentationl](https://user-images.githubusercontent.com/99967950/171857396-a105306c-fc02-4d0a-8753-004b48a8755f.gif) ![Mummie Pixellllllllllllllllllllll](https://user-images.githubusercontent.com/99967950/171857539-229cceb9-5361-4817-8f99-9add92f42cfb.gif) ![MayaPräsentation](https://user-images.githubusercontent.com/99967950/171857570-45153b99-5b9d-4150-8291-6a761583faf4.gif)
 
-![Mummie Pixellllllllllllllllllllll](https://user-images.githubusercontent.com/99967950/171857539-229cceb9-5361-4817-8f99-9add92f42cfb.gif)
+## 05.05 
+* Pixel Charakter verbessert nach den Tipps in der Vorlesung: Pink, Main Charakter, Skizze vom Zeitwesen gemacht und gepixelt
 
-![MayaPräsentation](https://user-images.githubusercontent.com/99967950/171857570-45153b99-5b9d-4150-8291-6a761583faf4.gif)
 
 
 
