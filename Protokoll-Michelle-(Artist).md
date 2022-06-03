@@ -176,3 +176,9 @@ Durch Tiled habe ich gemerkt, das meine Assets für die Phyramide nicht passen, 
 * Vorschau mit den Assets von Jamey
 ![Screenshot (956)](https://user-images.githubusercontent.com/99967950/171863351-36d056f8-4201-44f2-acef-bc959159be5e.png)
 
+
+* 12.5
+Mit Jamey und Görkem versucht die Pyramide in Game Maker zu bauen. Dabei ist uns aufgefallen, dass der Weg nach hinten nicht wirklich abgeschlossen ist. So habe ich nochmal Assets erstellt, die den Weg sozusagen abschließen.
+
+![SandStoneENdSheet](https://user-images.githubusercontent.com/99967950/171872166-57c75e39-5927-436a-bb4f-0373ce004ca6.png)
+
