@@ -110,4 +110,13 @@ Charakterbeschreibung und Skizzen für Enemies gemacht. Dabei hab ich darauf gea
 * Boss Phase 2 Idee:
 ![Boss Phase 2](https://user-images.githubusercontent.com/99967950/171858330-0feb1a25-028d-44ff-a43c-2aa004f5318c.png)
 
+06.05 
+Pixel Blau und Rot verbessert, UI Screen skizziert 
+
+![ReCharacter Blaugifgif](https://user-images.githubusercontent.com/99967950/171859356-404199ef-691e-4c19-bf6d-51ec9783249d.gif) ![ReCharacter Rotgifgif](https://user-images.githubusercontent.com/99967950/171859377-1118971e-0e6d-443a-a79f-b31fae74a025.gif)
+![MenüScreen](https://user-images.githubusercontent.com/99967950/171859547-c9a9f358-65c7-4baf-81d8-fb1eb136234e.png)
+![InventarScreen](https://user-images.githubusercontent.com/99967950/171859567-da978970-1b3e-40d5-a292-527de576a326.png)
+![Item Screen](https://user-images.githubusercontent.com/99967950/171859579-095c72a7-f78f-4d34-a7c8-f715a11b8d5d.png)
+
+
 
