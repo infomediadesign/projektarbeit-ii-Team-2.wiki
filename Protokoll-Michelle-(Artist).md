@@ -173,4 +173,6 @@ Durch Tiled habe ich gemerkt, das meine Assets für die Phyramide nicht passen, 
 
 ![ECKE1](https://user-images.githubusercontent.com/99967950/171862905-69394c3a-1398-4d20-a7ff-0d69b26793f4.png) ![VertialNachObenStonesSSSSSS](https://user-images.githubusercontent.com/99967950/171862923-9159ed89-2f59-4acd-8f81-b6185e169be8.png)
 
+* Vorschau mit den Assets von Jamey
+![Screenshot (956)](https://user-images.githubusercontent.com/99967950/171863351-36d056f8-4201-44f2-acef-bc959159be5e.png)
 
