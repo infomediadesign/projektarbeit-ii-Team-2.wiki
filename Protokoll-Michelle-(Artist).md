@@ -323,3 +323,11 @@ Da ich keine Lust mehr hatte irgendwas zu machen, hab ich eine neue Animation f�
 
 * Ich habe mir die Schatten angeschaut der Charaktere und wie sie die Haare machen und habe so versucht Pink zu verändern. Als ich mit Pink fertig war, habe ich ein Bild auf Discord geschickt, und nachdem ich zuspurch von den anderen bekommen habe, setzte ich mich an Blau und versuchte die erste Animationen mit ihm.
 Im alten Design konnte ich recht wenig mit den Armen machen. Jetzt sind die Charaktere jedoch bis zu 2 Pixel größer wie breiter. Somit habe ich es geschafft das Blau seine Hände in der Jackentasche hat, wie ich es auch damals in der Charakterbeschreibung reinschrieb. Das Seitenprofil gefällt mir jedoch noch gar nicht und muss daran weiter arbeiten.
+
+
+![Segnis_Animation29 05](https://user-images.githubusercontent.com/99967950/171878112-71cbe96d-1f3f-4ca6-abf8-4812469def84.gif)
+
+![Screenshot (1160)](https://user-images.githubusercontent.com/99967950/171878179-695b4e41-7ce6-4f75-b3ba-989acd0eadcf.png)
+
+
+
