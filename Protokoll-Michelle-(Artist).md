@@ -146,5 +146,15 @@ Pixel Blau und Rot verbessert, UI Screen skizziert
 ![Screenshot (926)](https://user-images.githubusercontent.com/99967950/171861125-60f75215-91aa-4595-a025-88eaa5709c5a.png)
 ![WegSAANNDSand](https://user-images.githubusercontent.com/99967950/171861281-44715f66-c0ac-4e58-bc73-8680cdc92822.png)
 
+## 10.05
+* Kampfbildschirm bearbeitet, da der erste zu Eng aussah und nicht sehr professionell. Dies ist jetzt eher angelegt an den Battle Screen von Final Fantasy, indem der Spieler auswählen kann, welche Tätigkeit er ausüben möchte und wählt dann noch aus, auf Welchen Charakter er die Tätigkeit ausüben möchte.
+
+![BattleNemoPharaoh](https://user-images.githubusercontent.com/99967950/171861829-a223b884-e047-444b-87df-ce0db4a40ab7.png)
+
+* Verworfen:
+
+![BattleScreenSoloGegner](https://user-images.githubusercontent.com/99967950/171861839-a8164be7-78da-44c5-9cf0-d1bbdccc1c03.png)
+
+* Assets für die Vertikale der Pyramide gepixelt. Habe Jamey geholfen, die Vertikale der Pyramide zu Pixeln, damit diese in der Art Bible fertig ist.
 
 
