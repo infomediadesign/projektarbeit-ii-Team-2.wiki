@@ -337,3 +337,15 @@ Im alten Design konnte ich recht wenig mit den Armen machen. Jetzt sind die Char
 
 ![Cast_Animation30 05](https://user-images.githubusercontent.com/99967950/171878528-4a9ba0e2-2609-4ec7-8c9a-1ae2be53ca0e.gif)
 
+
+## 31.05
+* Das Charakterdesign von Nemo gestaltet sich und als ich Zuspruch von den anderen bekommen habe, habe ich die Animationen gemacht.
+Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Animation von Pokemon angeschaut habe für den Charakter N.
+
+![Nemo_AnimationGif31-05](https://user-images.githubusercontent.com/99967950/171878756-2786c929-d18b-4cd7-ba6b-14874abf7dfa.gif)
+
+* Mütze Inspiration:
+
+![Screenshot (1210)](https://user-images.githubusercontent.com/99967950/171879119-cbcbbd67-92b7-4588-a37e-af57b5244029.png)
+
+
