@@ -349,3 +349,11 @@ Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Anim
 ![Screenshot (1210)](https://user-images.githubusercontent.com/99967950/171879119-cbcbbd67-92b7-4588-a37e-af57b5244029.png)
 
 
+## 01.06
+
+* Die letzte Pixel für Nemo geändert. Blau Seitenprofil verändert.
+
+![Screenshot (1211)](https://user-images.githubusercontent.com/99967950/171880715-8c1f2b5f-3bfb-4492-8179-7ac46bac5381.png)
+
+![Nemo_AnimationGif01 06](https://user-images.githubusercontent.com/99967950/171880774-9d9acda5-b0d0-4a2b-b841-740a5f88b370.gif)
+
