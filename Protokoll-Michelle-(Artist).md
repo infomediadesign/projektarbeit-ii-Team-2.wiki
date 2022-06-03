@@ -304,3 +304,14 @@ Und da Nemo jetzt aussieht als würde er schneller gehen, habe ich die Pixel hin
 ![CharakterBlau27 05](https://user-images.githubusercontent.com/99967950/171877511-496b9ee6-f943-44d7-ac91-b5872c3f797f.gif)
 ![CharakterRotGif27 05](https://user-images.githubusercontent.com/99967950/171877516-117115db-b5e6-4bb1-a2d8-83f50eef71c2.gif)
 
+
+## 28.05
+* An die Animation von Pink gesetzt. Es sieht so aus als würde Pink wie Blau laufen, jedoch habe ich noch schwierigkeiten im allgemeinen die Charaktere so laufen zu lassen, dass jeder besonders läuft. Und auch das ganze Charakterdesign gefällt mir überhaupt nicht.
+Da ich keine Lust mehr hatte irgendwas zu machen, hab ich eine neue Animation für das Zeitwesen gemacht. Ob wir das so ins Spiel nehmen, weiß ich noch nicht.
+
+![EpanoxBounceGif](https://user-images.githubusercontent.com/99967950/171877775-3551767f-2d20-478d-88b5-382159a805b0.gif)
+
+![CharakterPink 28 05](https://user-images.githubusercontent.com/99967950/171877804-d0860c80-d859-4b1b-88f4-b64377fa8a79.gif)
+
+
+
