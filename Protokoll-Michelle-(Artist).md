@@ -330,4 +330,10 @@ Im alten Design konnte ich recht wenig mit den Armen machen. Jetzt sind die Char
 ![Screenshot (1160)](https://user-images.githubusercontent.com/99967950/171878179-695b4e41-7ce6-4f75-b3ba-989acd0eadcf.png)
 
 
+## 30.05
+* Da ich das Seitenprofil nicht hinbekommen habe, habe ich zuerst das Design von Rot gemacht und diesen schon mal etwas animiert. Die Hände muss ich noch anders machen, aber im allgemeinen gefällt mir das Design schon.Pink dagegen gab ich eine Standing-Pose. Da Pink ziemlich ernst ist und auf Pükntlichkeit achtet, habe ich eine Warte Pose versucht, wie es damals in Pokemon Black & White war.
+
+![Gravis_Animation30 05](https://user-images.githubusercontent.com/99967950/171878505-1a9b4439-3cc2-448d-9112-f018a47c225a.gif)
+
+![Cast_Animation30 05](https://user-images.githubusercontent.com/99967950/171878528-4a9ba0e2-2609-4ec7-8c9a-1ae2be53ca0e.gif)
 
