@@ -114,6 +114,9 @@ Charakterbeschreibung und Skizzen für Enemies gemacht. Dabei hab ich darauf gea
 Pixel Blau und Rot verbessert, UI Screen skizziert 
 
 ![ReCharacter Blaugifgif](https://user-images.githubusercontent.com/99967950/171859356-404199ef-691e-4c19-bf6d-51ec9783249d.gif) ![ReCharacter Rotgifgif](https://user-images.githubusercontent.com/99967950/171859377-1118971e-0e6d-443a-a79f-b31fae74a025.gif)
+
+* UI- System über das Armband. Damit die Inversion die ganze Zeit vorhanden bleibt, soll auch das UI-Sytstem ein bestandteil der Story sein. Da das Armband für den Main- Character ein wichtiger Bestandteil ist, soll dies auch für den Spieler ein wichtiger Bestandteil sein. In dem er mit diesem immer Aggiert. Sowohl im Menü als auch auch als Inventar
+
 ![MenüScreen](https://user-images.githubusercontent.com/99967950/171859547-c9a9f358-65c7-4baf-81d8-fb1eb136234e.png)
 ![InventarScreen](https://user-images.githubusercontent.com/99967950/171859567-da978970-1b3e-40d5-a292-527de576a326.png)
 ![Item Screen](https://user-images.githubusercontent.com/99967950/171859579-095c72a7-f78f-4d34-a7c8-f715a11b8d5d.png)
