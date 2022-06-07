@@ -360,7 +360,9 @@ Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Anim
 
 ## 07.06
 
-* Lauf Animationen für Widersacher Blau, Rot und Pink gemacht. Gleichzeitig eine Schlafanimation für Blau. Diese ist noch nicht fertig. Da jedoch Blau immer etwas verpeilt und schläfrig ist, sollte die Animation kommen wenn Nemo mit ihm redet oder Blau auf Nemo wartet. Diese ist aber noch nicht fertig.
+* Lauf Animationen für Widersacher Blau, Rot und Pink gemacht. Dabei habe ich darauf geachtet, das Rot schnell und hektisch rennt, da er hibbelig und aggressiver als die anderen ist. Pink soll eher gelassener aber auch ernst sein. Die Hände sind nicht in der Jacke, so das Pink immer Kampfbereit ist. 
+
+* Schlafanimation für Blau eingefügt. Diese ist noch nicht fertig. Da jedoch Blau immer etwas verpeilt und schläfrig ist, sollte die Animation kommen wenn Nemo mit ihm redet oder Blau auf Nemo wartet. Diese ist aber noch nicht fertig.
 
 ![Cast0706](https://user-images.githubusercontent.com/99967950/172484224-98700796-3dcc-4a04-914d-42395faeb1b2.gif)
 
