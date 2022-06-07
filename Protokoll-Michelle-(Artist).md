@@ -357,3 +357,14 @@ Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Anim
 
 ![Nemo_AnimationGif01 06](https://user-images.githubusercontent.com/99967950/171880774-9d9acda5-b0d0-4a2b-b841-740a5f88b370.gif)
 
+
+## 07.06
+
+* Lauf Animationen für Widersacher Blau, Rot und Pink gemacht. Gleichzeitig eine Schlafanimation für Blau. Diese ist noch nicht fertig. Da jedoch Blau immer etwas verpeilt und schläfrig ist, sollte die Animation kommen wenn Nemo mit ihm redet oder Blau auf Nemo wartet. Diese ist aber noch nicht fertig.
+
+![Cast0706](https://user-images.githubusercontent.com/99967950/172484224-98700796-3dcc-4a04-914d-42395faeb1b2.gif)
+
+![Gravis0706](https://user-images.githubusercontent.com/99967950/172484279-7a1c0dfe-de0a-4cc0-9223-0324259329d3.gif)
+
+![Segnis0706](https://user-images.githubusercontent.com/99967950/172484302-8728c874-9955-4fe3-a527-e392b31fd624.gif)
+
