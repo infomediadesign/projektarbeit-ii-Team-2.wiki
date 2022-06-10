@@ -253,7 +253,7 @@ Bei Rot gefällt mir die Frisur noch nicht wie das Gesicht. Ich möchte das er f
 ![Screenshot (1068)](https://user-images.githubusercontent.com/99967950/171875573-b0dfe27c-ed12-4619-9b5e-597de375a963.png)
 ![Screenshot (1069)](https://user-images.githubusercontent.com/99967950/171875574-078096e5-85f5-4224-b68e-7ea6b1c064f9.png)
 
-## Sprechblase:
+* Sprechblase:
 
 ![Screenshot (1063)](https://user-images.githubusercontent.com/99967950/171875607-11579d4c-804d-4d1b-8e2e-30d1022fb7b0.png)
 
@@ -369,4 +369,40 @@ Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Anim
 ![Gravis0706](https://user-images.githubusercontent.com/99967950/172484279-7a1c0dfe-de0a-4cc0-9223-0324259329d3.gif)
 
 ![Segnis0706](https://user-images.githubusercontent.com/99967950/172484302-8728c874-9955-4fe3-a527-e392b31fd624.gif)
+
+## 08.06
+* Animation von Pink fertiggestellt.
+
+![Gravis0806](https://user-images.githubusercontent.com/99967950/173151108-36adb6a4-f744-4072-a3cf-42eda8cec8f5.gif)
+
+* Mit Jamey die Aufteilung der Prüfung gemacht und an meinen Aufgaben geschrieben.
+
+
+## 09.06
+
+* Ideen für die neue Sprechblase gesammelt und gesammelt. Dabei wollen wir, das die Portraits der Charaktere den Kasten überlappen. Wie und wo der Name steht, muss man noch ausprobieren.
+
+![Screenshot (1235)](https://user-images.githubusercontent.com/99967950/173151210-ecc7cd56-89c4-492b-8608-324dc3d6983c.png)
+
+* Den Startbildschirm gestaltet, mit der Inspiration von Jameys Zeichnung aus der Artbible. Dabei habe ich mir gedacht, das nur das Zeitportal zu sehen ist und darauf dann die Optionen Start, Continue, Help. Ganz oben soll dann der Titel Custodia stehen. Ob ich jedoch Animiert hinbekomme, weiß ich derzeit aus Zeitmangel nicht.
+
+![Screenshot (1237)](https://user-images.githubusercontent.com/99967950/173151267-eb14031a-b5de-4588-8acc-b2be49b2236f.png)
+
+
+## 10.06
+
+* Da wir noch eine zweite Gegnerart brauchen, habe ich mir überlegt einen Fliegenden Sarg zu machen. (Inspiration Pokemon Echnatol (Gen 5)). Jedoch habe ich während dem Pixeln aufgegeben, da es einfach nicht gut aussah. Dann kam mir die Idee einen Gegner zu machen, den man für jedes Level benutzten kann.
+Denn wir brauchen für die Story noch einen Grund, warum mystische Wesen auftauchen, wie wandelnde Mumien. 
+Die Idee war ein Schattenwesen, welches z.B in die Mumie eintaucht und diese Bewegt. Dies würde Storytechnisch Sinn machen, wieso es in der realen Welt Mystische Wesen gibt. Diese Schattenwesen, kann dann der Spieler dann mit oder ohne “Wirt” besiegen, und ich als Artist habe weniger Arbeit für jede Welt eine zweite Gegner Art zu kreirren. 
+Ich habe rumskizziert und mich für ein Quallen Wesen entschieden. Dies finde ich ziemlich cool, weil sie erstmal in der Luft schweben und mit ihren Tentakeln dann sozusagen sich den Körper zu eigen machen.
+
+![QuallenSkizze](https://user-images.githubusercontent.com/99967950/173151373-1ca07acb-db59-4c97-96fd-3f82559cb364.png)
+
+![Jellyfishgif](https://user-images.githubusercontent.com/99967950/173151424-b8ee2eea-5a56-4b7f-bd98-1a717d91e8d4.gif)
+
+* Verworfen:
+
+![CoffinEnemie](https://user-images.githubusercontent.com/99967950/173151472-83bc4d27-be1c-4f0d-83c5-82d33e0e07f9.png)
+
+![Schattenwesen](https://user-images.githubusercontent.com/99967950/173151504-eb79b593-b4ab-419d-9b0c-47f3e9a201de.png)
 
