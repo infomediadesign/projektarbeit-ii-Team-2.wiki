@@ -437,8 +437,26 @@ Als ich das Go von den Programmierern bekommen habe, dass sie sowas schaffen wü
 
 ![BattleScreentry3](https://user-images.githubusercontent.com/99967950/173607641-65827825-f651-48e8-911d-436a51349162.png)
 
+* Mikas Sarg angepasst, damit dieser im Dugneon besser erkenntlich ist. Muss aber noch abgesegnet werden.
+
+![Screenshot (1340)](https://user-images.githubusercontent.com/99967950/173612047-fcb87bc7-41ba-4bcd-884d-dcc499b2c7cd.png)
 
 
+* Den ersten Zeit Gegenstand gepixelt
 
+![SanduhrTry](https://user-images.githubusercontent.com/99967950/173612265-de31797c-acd3-4a43-8051-848416f9a114.gif)
+
+
+* In der Uni mit den Programmierern geredet, ob man vielleicht Glück im Kampfsystem einsetzen kann. Dass je nach Glück, der mit dem höchsten Glück anfängt und vielleicht auch höhere Chancen auf einen Volltreffer hat. Ich war sehr froh, als mir Görkem erklärt hat, dass dies durch das Dice System möglich ist.
+
+* Hp, Attack, Defence, Glück von Nemo und Gegner wie Widersacher aufgeschrieben (Noch nicht Final)
+
+## 14.06
+
+* Skript Angefangen, damit wir mal grob die Story auf Papier haben
+
+* Sanduhr fertig gepixelt mit Lichteffekten, damit es aussieht, dass der Gegenstand wichtig ist. 
+
+![SandUhr_LightEffectgif](https://user-images.githubusercontent.com/99967950/173612544-532a5c1b-4d1e-40ec-a19f-7ff6ca1e57cb.gif)
 
 
