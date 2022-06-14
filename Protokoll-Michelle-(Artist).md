@@ -432,4 +432,13 @@ Als ich das Go von den Programmierern bekommen habe, dass sie sowas schaffen wü
 ![Menu_Armband12 06](https://user-images.githubusercontent.com/99967950/173607129-2ecb67c9-c2f3-4c14-a341-75e651d334c9.gif)
 
 
+## 13.06
+* Battle Screen Angepasst und passt so. Jetzt muss ich nur noch die HP Anzeigen hinzufügen.
+
+![BattleScreentry3](https://user-images.githubusercontent.com/99967950/173607641-65827825-f651-48e8-911d-436a51349162.png)
+
+
+
+
+
 
