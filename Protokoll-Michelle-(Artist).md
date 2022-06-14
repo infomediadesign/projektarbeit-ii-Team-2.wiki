@@ -406,3 +406,18 @@ Ich habe rumskizziert und mich für ein Quallen Wesen entschieden. Dies finde ic
 
 ![Schattenwesen](https://user-images.githubusercontent.com/99967950/173151504-eb79b593-b4ab-419d-9b0c-47f3e9a201de.png)
 
+## 11.06
+
+* Neuer Battle Screen gemacht. Als ich den Battle Screen gemacht habe, ist mir aufgefallen, dass wir noch keine wirkliche Originalität in unserem Kampfsystem haben. Erstmal ist es nur Nemo Schlägt, Gegner schlägt. Dann habe ich mir gedacht, dass Nemo evtl. die Zeit des Gegners anhalten könnte, bzw langsamer ist, um zwei Mal angreifen zu können. Dafür habe ich die Uhren gemacht. So könnte man ablesen, wann wer dran kommt und der Spieler könnte eine Strategie erstellen, wie er seine Fähigkeiten einsetzen würde.
+Als ich das Go von den Programmierern bekommen habe, dass sie sowas schaffen würden, habe ich den Battlescreen fertig gepixelt.
+
+![BattleScreenok](https://user-images.githubusercontent.com/99967950/173606310-fcf8d989-9de6-4d6b-85cf-de6d043661f7.gif)
+
+* Mumie bearbeitet.
+
+![Mummie Pixel11 06](https://user-images.githubusercontent.com/99967950/173606433-2b386098-ac24-41be-af61-378eddd29db7.gif)
+
+* Text für die Prüfung weiter geschrieben.
+
+
+
