@@ -420,4 +420,16 @@ Als ich das Go von den Programmierern bekommen habe, dass sie sowas schaffen wü
 * Text für die Prüfung weiter geschrieben.
 
 
+## 12.06
+* An der Prüfung weiter geschrieben
+
+* Battle Animation Nemo. Ist jedoch noch nicht fertig.
+
+![Nemo_BattleAnimation12 06](https://user-images.githubusercontent.com/99967950/173606894-7b06a34c-6d8c-4304-9466-18ee69c3796f.gif)
+
+* UI- System Schrift verbessert. Jedoch kann ich es erst weiter bearbeiten/ verbessern, wenn wir uns geeinigt haben, was genau alles vorkommen soll.
+
+![Menu_Armband12 06](https://user-images.githubusercontent.com/99967950/173607129-2ecb67c9-c2f3-4c14-a341-75e651d334c9.gif)
+
+
 
