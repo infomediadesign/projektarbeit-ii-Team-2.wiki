@@ -60,10 +60,9 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 ### Charakteren
 
 **Hauptcharakter**
+
 > Name: Nemo
-
 > Alter: 26
-
 > Geburtstag: 24.12
 
 > Geschlecht: Non-Binär
