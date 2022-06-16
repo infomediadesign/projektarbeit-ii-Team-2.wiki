@@ -64,18 +64,12 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * Name: Nemo
 * Alter: 26
 * Geburtstag: 24.12
-
-> Geschlecht: Non-Binär
-
-> Haarfarbe: Dunkelgrün
-
-> Augenfarbe Braun
-
-> Hautfarbe: Blass
-
-> Klamotten: Nachtwächter Uniform
-
-> > Farben: verschiedene Grautöne
+* Geschlecht: Non-Binär
+* Haarfarbe: Dunkelgrün
+* Augenfarbe Braun
+* Hautfarbe: Blass
+* Klamotten: Nachtwächter Uniform
+> Farben: verschiedene Grautöne
 
 
 
