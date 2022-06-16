@@ -99,7 +99,26 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 
 **Widersacher**
 
-**1. Blau**
+
+**1. Rot**
+* **Name:** Callidus
+* **Alter:** Unbekannt
+* **Geburtstag:** Unbekannt
+* **Haarfarbe:** Rot
+* **Augenfarbe:** Rot
+* **Hautfarbe:** Blass
+* **Klamotten:** Laborkittel, Graues Hemd, Rote Hose
+* **Waffe:** Lanze
+* **Charaktereigenschaften:** ESFP – Entertrainer 
+* * **Rolle:** Verfolger, Gestaltenwandler
+* * **Stärken:** selbstbewusst, kreativ, aktiv, wird nie müde, spornt andere an, mutig, 
+* * **Schwächen:** egoistisch, chaotisch, ungeduldig, mag keine Regeln, angriffslustig
+
+![Speech_Bubble_Callidus](https://user-images.githubusercontent.com/103375187/174096493-421047a3-15ed-45c6-a9d7-92d49c672cfb.png)
+
+
+
+**2. Blau**
 * **Name:** Segnis
 * **Alter:** Unbekannt
 * **Geburtstag:** Unbekannt
@@ -118,7 +137,7 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 
 
 
-**2. Pink**
+**3. Pink**
 * **Name:** Gravis 
 * **Alter:** Unbekannt
 * **Geburtstag:** Unbekannt
@@ -136,22 +155,6 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 ![Speech_Bubble_Gravis](https://user-images.githubusercontent.com/103375187/174096446-18672f64-b460-48a5-892b-bf7b05e7cf3d.png)
 
 
-
-**3. Rot**
-* **Name:** Callidus
-* **Alter:** Unbekannt
-* **Geburtstag:** Unbekannt
-* **Haarfarbe:** Rot
-* **Augenfarbe:** Rot
-* **Hautfarbe:** Blass
-* **Klamotten:** Laborkittel, Graues Hemd, Rote Hose
-* **Waffe:** Lanze
-* **Charaktereigenschaften:** ESFP – Entertrainer 
-* * **Rolle:** Verfolger, Gestaltenwandler
-* * **Stärken:** selbstbewusst, kreativ, aktiv, wird nie müde, spornt andere an, mutig, 
-* * **Schwächen:** egoistisch, chaotisch, ungeduldig, mag keine Regeln, angriffslustig
-
-![Speech_Bubble_Callidus](https://user-images.githubusercontent.com/103375187/174096493-421047a3-15ed-45c6-a9d7-92d49c672cfb.png)
 
 
 
