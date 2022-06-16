@@ -90,6 +90,23 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 
 
 
+**Widersacher**
+
+**1. Blau**
+* **Name:** Segnis
+* **Alter:** Unbekannt
+* **Geburtstag:** Unbekannt
+* **Haarfarbe:** Blau
+* **Augenfarbe:** Blau
+* **Hautfarbe:** Blass
+* **Klamotten:** Laborkittel, Graues Hemd, Blaue Hose
+* **Waffe:** Schwert
+* **Charaktereigenschaften:** INFP -> Träumer
+* **Rolle:** Verfolger, Gestaltenwandler
+* **Stärken:** Aufgeschlossen, Konfliktvermeidend, Zielverfolgend, wenn es sein muss durchgreifend
+* Schwächen: Schläfrig, verträumt, kein Zeitgefühl
+
+
 
 
 ***
