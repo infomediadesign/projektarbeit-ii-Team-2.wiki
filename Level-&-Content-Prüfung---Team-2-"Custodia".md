@@ -60,13 +60,15 @@ Unser Leveldesign bezieht sich auf reale Orte. Diese wurden leichte Veränderung
 
 Je nach Skillset und Möglichkeiten der Programmierer wollten wir verschiedene Obstacles eingebaut, um das Spiel mit Rätsel zu füllen.
 
-1. **Erstes Level = Ägypten**
+**1. Erstes Level = Ägypten**
 >  Verschlossene Kisten = können nach Kampf geöffnet werden
 
 >  Bodenrätsel = Bodenplatten werden in einer bestimmten Reihenfolge gedrückt, um eine Tür zu öffnen
 
-2. **Zweites Level = Wikinger**
+**2. Zweites Level = Wikinger**
 > Felsen müssen umgehen werden, da ansonsten das Schiff nach mehrfachen aufprallen kentern würde
+
+**3. Drittes Level = Maya**
 
 ***
 
