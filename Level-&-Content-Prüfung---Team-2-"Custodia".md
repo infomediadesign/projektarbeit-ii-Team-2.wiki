@@ -150,11 +150,11 @@ Nachtwächter Nemo versucht zurück in seine Zeit zu gelangen, nachdem diese/r d
 
 ### Symmetrie-/Asymmetrie-Aspekte im Spiel 
 
-**Symmetrische Aspekte: **
+**Symmetrische Aspekte:**
 > Jeder Spieler beginnt gleich stark und hat die Chance, die gleichen Items zu sammeln. Diese Items findet man offen auf der Map in Schatztruhen. Somit hat jeder Spieler die Chance, die gleichen Hilfsobjekte an derselben Stelle zu finden. Auch die Gegner werden immer an der gleichen Stelle spawnen. Jeder Gegner bekommt einen Angriffs- wie Verteidigungswert, werden jedoch in Level 1 noch geringer sein als die von Nemo. Im Laufe des Spieles werden die Gegner stärker und der Spieler kann den Stärke unterschied nur ausgleichen, wenn dieser Rüstungen sammelt und ausrüstet.
 
 
-**Asymmetrische Aspekte: **
+**Asymmetrische Aspekte:**
 > Je nachdem, ob der Spieler Items gefunden hat oder nicht, sind die Kämpfe entweder leichter oder schwerer. Auch Ausrüstungen sind in Schatztruhen vorhanden. Wenn der Spieler diese also übersieht oder nicht ausrüstet, besitzt dieser Spieler weniger Verteidigung als ein Spieler, der die Rüstung trägt. 
 
 > Nur Nemo kann sich während des Kampfes heilen. Es wird keine Gegner-Art geben, die sich heilen wird. So entsteht ein massiver Vorteil für den Spieler. 
