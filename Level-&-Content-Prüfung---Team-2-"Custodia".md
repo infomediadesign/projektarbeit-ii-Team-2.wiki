@@ -77,6 +77,18 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * **Schwächen:** zurückgezogen, sensibel, kaum Selbstvertrauen, möchte es allen recht machen, kann nicht Nein sagen
 
 
+**Begleiter**
+
+* **Name:** Epanox
+* **Alter:** Unbekannt
+* **Geburtstag:** Unbekannt
+* **Farbe:** Blau
+* **Augenfarbe:** Gelb
+* **Charaktereigenschaften:** Clever, mysteriös, geheimnisvoll
+* **Rolle:** Mentor und Gestaltwandler
+* **Spätere Rolle:** Bösartiger Zeit Gott des Untergangs
+
+
 
 
 
