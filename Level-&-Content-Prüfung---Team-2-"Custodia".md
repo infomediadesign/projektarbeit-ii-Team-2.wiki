@@ -73,6 +73,12 @@ Je nach Skillset und Möglichkeiten der Programmierer wollten wir verschiedene O
 > > Bodenplatten als Wiederholung, jedoch ist der Schwierigkeitsgrad höher
 > > Falsche Reihenfolge einer Bodenplatte könnte zum Tod führen oder Leben abziehen
 
+**4. Viertes Level = Japan**
+> Nemo muss durch ein Schlachtfeld rennen, um Pfeilen auszuweichen
+
+**5. Letztes Level = Zukunft**
+> Nicht vorhanden da es nur als ein Endboss Level dient
+
 
 ***
 
