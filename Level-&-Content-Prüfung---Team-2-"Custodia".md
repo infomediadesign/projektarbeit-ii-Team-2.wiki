@@ -61,9 +61,8 @@ Unser Leveldesign bezieht sich auf reale Orte. Diese wurden leichte Veränderung
 Je nach Skillset und Möglichkeiten der Programmierer wollten wir verschiedene Obstacles eingebaut, um das Spiel mit Rätsel zu füllen.
 
 1. **Erstes Level = Ägypten**
-> Verschlossene Kisten = können nach Kampf geöffnet werden
-
-> Bodenrätsel = Bodenplatten werden in einer bestimmten Reihenfolge gedrückt, um eine Tür zu öffnen
+* Verschlossene Kisten = können nach Kampf geöffnet werden
+* Bodenrätsel = Bodenplatten werden in einer bestimmten Reihenfolge gedrückt, um eine Tür zu öffnen
 
 
 ***
