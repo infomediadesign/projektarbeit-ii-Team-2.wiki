@@ -47,6 +47,18 @@ Unser Leveldesign bezieht sich auf reale Orte. Diese wurden leichte Veränderung
 > Wenn unser Held die Schlacht durchquert hat, kommt er zum letzten Schauplatz, dem Palast. Unser letzter Endboss, Gravis _(Pinker Widersacher)_ erwartet Nemo dort schon ungeduldig. Dieser ist der stärkste des Trios und somit schwieriger zu bekämpfen. Wenn der Spieler es durch sein mittlerweile hohen Skills geschafft hat Gravis zu besiegen, bekommt dieser den Bogen des Widersachers und kann den letzten Zeitgegenstand einsammeln. Epanox gratuliert Nemo und lobt diesen wie gut er es durch die Abenteuer geschafft hat. Nun muss der tapfere Held nur in seine Welt zurückkehren…
 
 
+* **Zukunft = Letzte Welt (Endkampf Welt)**
+> Nach dem letzten Level wird Nemo in eine futuristische und verzerrte Welt gezogen. Diese ist nicht seine Gegenwart und er ruft aus Verwunderung und ein wenig Angst nach seinem Mentor Epanox. Leider taucht dieser nicht auf und Nemo muss wohl oder übel tiefer in das Level eindringen. Zu seinem Entsetzen findet Nemo Epanox am Ende des Ganges in einer Art Arena wieder und stellt fest, dass er nur ein Puzzleteil war in einem grauenvollen Plan. 
+
+> Epanox wollte, dass Nemo das Trio beiseite räumt, damit dieser wieder durch die Zeitgegenstände seine alte Macht zurückerlangt und die Welt unterwerfen kann. Unser Held wird nun der Aufgabe entgegen treten Epanox zu besiegen und die Zukunft zu retten. Wenn der Spieler die mächtige Form des Endboss besiegte, kommt das Trio dazu, um Nemo eine weitere Erklärung zu geben, in der sich das Trio als die Guten herausstellen und geben ihm die Möglichkeit endlich in seine Gegenwart zurückzukehren. Die Zukunft ist gerettet, Nemo begibt sich Heim und das Spiel ist somit vorbei. 
+
+
+***
+
+
+### Obstacles-Planung
+
+Je nach Skillset und Möglichkeiten der Programmierer wollten wir verschiedene Obstacles eingebaut, um das Spiel mit Rätsel zu füllen.
 
 ***
 
