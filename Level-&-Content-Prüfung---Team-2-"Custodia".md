@@ -69,7 +69,7 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * Augenfarbe Braun
 * Hautfarbe: Blass
 * Klamotten: Nachtwächter Uniform
-* * Farben: verschiedene Grautöne
+** Farben: verschiedene Grautöne
 
 
 
