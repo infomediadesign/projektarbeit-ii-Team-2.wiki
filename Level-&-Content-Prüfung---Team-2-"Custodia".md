@@ -2,7 +2,21 @@
 ## Kurzbeschreibung von Lore, World, Environmental, Charaktere
 
 
-### Lore:
+### Lore
+Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings bewahrte seine Macht ihm nicht vorm Altern, sodass er einen Helfer namens Epanox erschuf, um ihn bei seinen Tätigkeiten zu unterstützen. Jedoch hatte Epanox andere Pläne und versuchte diesen Gott zu stürzen und die alleinige Macht an sich zu reißen. Aber der Zeitgott bemerkte den Verrat seines Dieners und erstellte mit letzter Kraft drei weitere Diener der Zeit. Daraufhin versteckte der Gott der Zeit seine Macht in fünf Gegenständen, die er in verschiedene Zeitepochen der Erde verbannte. Als der Gott starb wurde Epanox von den 3 Dienern in der Leere des Raum-Zeit-Kontinuums verbannt, und seither wachen sie über die Zeitgegenstände.
+
+
+***
+
+### World & Environment
+**Level 1: Die Welt von Level 1 setzt im alten Ägypten an, nachdem die Pyramiden gebaut wurden.**
+
+> Das Environment ist so aufgebaut, dass der Spieler zuerst vor der Pyramide steht. Der Wüstensand weht im Wind und ein Sandstein-Pfad führt ins Innere der Pyramide. Damit der Spieler nicht in Versuchung kommt, die Wüste erkunden zu gehen, liegen umgefallene Säulen und Steine um den Pfad. 
+
+> Das innere der Pyramide ist dunkel gehalten und die einzigen Lichtquellen sind Feuerschalen, die als Orientierungspunkte dienen. Die Steinböden haben relativ wenige Risse, da die Pyramide erst vor kurzem fertiggestellt wurde und es noch so aussehen soll, als ob die Pyramide unberührt sei. Ebenso die Vasen, die in den Räumen stehen, sind noch im guten Zustand, da noch keine Ereignisse stattfanden, um die Vasen zu zerbrechen. Die Säulen in der Pyramide sollen die Räume etwas füllen und nicht völlige Leere zurücklassen.
+
+> Da das erste Level das Tutorial Level ist, und der Spieler sich nicht allzu lange dort aufhalten soll, ist der Dungeon relativ klein gehalten. Es gibt sowohl Mumien als auch fliegende Zeitschatten, die bekämpft werden müssen und jeweils zwei verschlossene Türen, die erst den Weg freigeben werden, wenn die jeweilige Schatztruhe mit dem richtigen Schlüssel geöffnet wurde. Sind alle Gegner besiegt und alle Türen geöffnet, so öffnet sich der Weg zum Königsgrab. Das Königsgrab ist an den Wänden voll mit Feuerschalen besetzt und in der Mitte des Raums befindet sich der Sarkophag des Pharaos. Der Pharao selbst, wird als fliegender Geist mit hängenden Bandagen dargestellt und dient als Level-Boss.
+
 
 
 ***
