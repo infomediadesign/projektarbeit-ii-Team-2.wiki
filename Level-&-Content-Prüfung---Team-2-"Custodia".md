@@ -3,8 +3,8 @@ Michelle:
 ***
 
 
-## Jamey:
-### Progress im Spiel 
+# Jamey:
+## Progress im Spiel 
 ### Heranführung des Spielers an Herausforderungen
 
 
