@@ -13,6 +13,8 @@ Bevor der Spieler in das Geschehen der Geschichte und des Spiels gelangt, gibt e
 In der Geschichte des Spieles wird Epanox auch weiterhin eine Hilfestellung sein _(bspw. Für Rätsel oder Hinweise)_.
 
 
+***
+
 ### Prinzipielle Leveldramaturgie und Levelabfolge
 
 Unser Leveldesign bezieht sich auf reale Orte. Diese wurden leichte Veränderungen unterzogen, um das Spiel spannend zu gestalten und unserer Geschichte interessanter darzustellen. Vor allem kam unsere Inspiration von Fotografien oder Zeichnung dieser Orte oder durch Erzählungen der Kulturen/Generationen. _(bspw. Wikinger Level = Ein Schiff auf See kämpft gegen Kreaturen)_
