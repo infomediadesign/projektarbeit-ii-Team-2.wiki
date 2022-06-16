@@ -27,6 +27,25 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 > Am Ende des Levels tauchen keine Kraken-Arme mehr auf, um eine andere Stimmung in das Environment zu geben. Auch der Regen hört auf und am Ende erscheint der Level-Boss. Insgesamt stellt das Level ein Ausweich-Level dar, um das Geschick des Spielers zu testen.
 
 
+**Level 3: Die Dritte Welt ist das innere einer Tempelanlage der Mayas.**
+
+> Im Gegensatz zu Level 1, wird das Environmental nur aus dem inneren des Tempels bestehen. Dabei wird der Anfang des Dungeons noch meistens aus grünen Steinen bestehen und Statuen wie einzelne Ranken an den Wänden werden die Räume schmücken. 
+
+> In diesem Tempel, wird es diverse Bodenrätsel geben als auch Rätsel mit Zeit, in denen sich Steinwände zusammenziehen. Wenn es jedoch tiefer in den Dungeon hineingeht, werden immer mehr Goldwände erscheinen und viele Schätze werden die Räume verzieren. Die Schatzkammer, in welcher auch der Level-Boss schlummert, wird am Schluss aus purem Gold bestehen.
+
+
+**Level 4: Die Welt von Japan wird den letzten Kampf der Samurai umfassen, auch bekannt als Schlacht von Shiroyama, welche am 24. September 1877 stattgefunden hat.**
+
+> Das Environment besteht aus 3 verschiedenen Ort.
+
+> Am Anfang wird ein typisches japanisches Dorf dargestellt. Japanische Häuser stehen herum und vor allem Schatztruhen werden in diesem Teil des Levels platziert, damit der Spieler sich mit Items und Rüstungen, ausstatten kann. Ein Kiesweg führt aus dem Dorf hinaus und führt einem zum Berg Shiroyama. 
+
+> Der Berg wird mit schönen grünen Gras und Bäumen ausgestattet, jedoch werden hin und wieder verletzte Samurai auf dem Boden liegen. Je weiter man läuft, desto mehr Gegner erscheinen vor einem und greifen einen auch an. Dabei fliegen Pfeile auf den Boden, um das Gefühl des laufenden Krieges weiter zu verdeutlichen.
+
+> Der letzte Teil wird im Vorgarten des Palastes stattfinden. Dieser besteht aus einem großen Tor und Flaggen mit dem Symbol der aufgehenden Sonne, dem damaligen Symbol des Militärs, drauf. Der Palast selbst wird nicht betreten, da der Level-Boss vor diesem steht. 
+
+
+
 
 
 ***
