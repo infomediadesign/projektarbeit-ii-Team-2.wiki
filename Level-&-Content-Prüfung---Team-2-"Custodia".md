@@ -73,8 +73,8 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * **Waffe:** Schwert
 * **Charaktereigenschaften:** INFJ -> Advokat
 * **Rolle:** Held
-* **Stärken:** gewissenhaft, setzt Ziele durch, entschlossen, hilfsbereit, clever, respektvoll, spricht behutsam, kampferfahren durch seinen Job als Nachtwächter
-* **Schwächen:** zurückgezogen, sensibel, kaum Selbstvertrauen, möchte es allen recht machen, kann nicht Nein sagen
+* * **Stärken:** gewissenhaft, setzt Ziele durch, entschlossen, hilfsbereit, clever, respektvoll, spricht behutsam, kampferfahren durch seinen Job als Nachtwächter
+* * **Schwächen:** zurückgezogen, sensibel, kaum Selbstvertrauen, möchte es allen recht machen, kann nicht Nein sagen
 
 
 **Begleiter**
@@ -85,8 +85,8 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * **Farbe:** Blau
 * **Augenfarbe:** Gelb
 * **Charaktereigenschaften:** Clever, mysteriös, geheimnisvoll
-* **Rolle:** Mentor und Gestaltwandler
-* **Spätere Rolle:** Bösartiger Zeit Gott des Untergangs
+* * **Rolle:** Mentor und Gestaltwandler
+* * **Spätere Rolle:** Bösartiger Zeit Gott des Untergangs
 
 
 
@@ -102,9 +102,9 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * **Klamotten:** Laborkittel, Graues Hemd, Blaue Hose
 * **Waffe:** Schwert
 * **Charaktereigenschaften:** INFP -> Träumer
-* **Rolle:** Verfolger, Gestaltenwandler
-* **Stärken:** Aufgeschlossen, Konfliktvermeidend, Zielverfolgend, wenn es sein muss durchgreifend
-* Schwächen: Schläfrig, verträumt, kein Zeitgefühl
+* * **Rolle:** Verfolger, Gestaltenwandler
+* * **Stärken:** Aufgeschlossen, Konfliktvermeidend, Zielverfolgend, wenn es sein muss durchgreifend
+* * Schwächen: Schläfrig, verträumt, kein Zeitgefühl
 
 
 
