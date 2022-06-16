@@ -94,6 +94,8 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * * **Spätere Rolle:** Bösartiger Zeit Gott des Untergangs
 
 
+![Speech_Bubble_Epanox](https://user-images.githubusercontent.com/103375187/174096284-f04ebbc9-9ebb-45ab-b795-56a611005b32.png)
+
 
 **Widersacher**
 
@@ -112,6 +114,10 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * * **Schwächen:** Schläfrig, verträumt, kein Zeitgefühl
 
 
+![Speech_Bubble_Segnis](https://user-images.githubusercontent.com/103375187/174096364-819a2acb-8bcd-4ae0-b876-e4d687f33676.png)
+
+
+
 **2. Pink**
 * **Name:** Gravis 
 * **Alter:** Unbekannt
@@ -127,6 +133,10 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * * **Schwächen:** Besitzt keinen Humor, übermütig
 
 
+![Speech_Bubble_Gravis](https://user-images.githubusercontent.com/103375187/174096446-18672f64-b460-48a5-892b-bf7b05e7cf3d.png)
+
+
+
 **3. Rot**
 * **Name:** Callidus
 * **Alter:** Unbekannt
@@ -140,6 +150,10 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * * **Rolle:** Verfolger, Gestaltenwandler
 * * **Stärken:** selbstbewusst, kreativ, aktiv, wird nie müde, spornt andere an, mutig, 
 * * **Schwächen:** egoistisch, chaotisch, ungeduldig, mag keine Regeln, angriffslustig
+
+
+![Speech_Bubble_Callidus](https://user-images.githubusercontent.com/103375187/174096493-421047a3-15ed-45c6-a9d7-92d49c672cfb.png)
+
 
 
 ***
