@@ -69,6 +69,10 @@ Je nach Skillset und Möglichkeiten der Programmierer wollten wir verschiedene O
 > Felsen müssen umgehen werden, da ansonsten das Schiff nach mehrfachen aufprallen kentern würde
 
 **3. Drittes Level = Maya**
+> Fallen sind als Rätsel vorhanden
+> > Bodenplatten als Wiederholung, jedoch ist der Schwierigkeitsgrad höher
+> > Falsche Reihenfolge einer Bodenplatte könnte zum Tod führen oder Leben abziehen
+
 
 ***
 
