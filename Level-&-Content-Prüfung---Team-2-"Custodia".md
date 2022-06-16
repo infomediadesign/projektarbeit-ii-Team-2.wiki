@@ -29,6 +29,9 @@ Unser Leveldesign bezieht sich auf reale Orte. Diese wurden leichte Veränderung
 > Nachdem die Kämpfe und Rätsel überwunden wurden, darf Nemo den Zeitgegenstand einsammeln und das Tutorial ist beendet. Das eigentliche Abenteuer beginnt und der Spieler wird in die nächste Welt teleportiert.
 
 
+* Wikinger = Zweites Level (Schiff-Steuerung)
+> Nachdem Tutorial Level befindet sich Nemo auf einem Wikingerschiff wieder. Hier muss dieser sich der Herausforderung stellen ein Schiff zu steuern und Kreaturen zu bekämpfen. Wir versuchen hier dem Spieler eine kleine Abwechslung zu anderen Top-Down Pixel Games zu geben, in dem das Schiff durch Felsen gesteuert werden muss, ohne dabei im Meer zu versinken. Mit der Kombination von unserem Rundenbasierten Kampf mit Kreaturen _(hier ein Krake)_ und der Spannung gegen Felsen zu krachen, wollten wir ein interessantes Gameplay bieten. Nach einem Seeabenteuer wird Nemo jedoch von unserem ersten Widersache Callidus _(Roter Widersacher_) überrascht. Dieser hat den Kraken, die unseren Helden belästigte, selbst erledigt und ist nun der eigentliche Endboss. Wenn der Spieler Callidus besiegt hat, bekommt dieser seine Waffe _(eine Lanze)_ und Nemo kann den Zeitgegenstand von dem Widersacher an sich nehmen. Von dort aus geht es direkt zur nächsten Welt…
+
 ***
 
 
