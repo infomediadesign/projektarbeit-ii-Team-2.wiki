@@ -45,6 +45,16 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 > Der letzte Teil wird im Vorgarten des Palastes stattfinden. Dieser besteht aus einem großen Tor und Flaggen mit dem Symbol der aufgehenden Sonne, dem damaligen Symbol des Militärs, drauf. Der Palast selbst wird nicht betreten, da der Level-Boss vor diesem steht. 
 
 
+**Level 5: Diese Welt wird aus einer verzerrten und zerstörten Zukunft bestehen.**
+
+> Das komplette Environmental wird als langer Gang dargestellt, mit einem Boss-Raum am Ende des Ganges. Der Gang selber besteht aus futuristischen Wänden und Böden in verschiedenen Grün- und Blautönen (siehe Farbpalette Artbible Seite 20). Um das Zeitchaos jedoch darzustellen, werden Teile des Ganges aus Tileds anderer Level bestehen. Je näher man dem Boss-Raum kommt, desto schlimmer werden die Ursachen des Zeitchaos dargestellt. Gleichzeitig werden überall elektrische Blitze in der Luft hängen, um darzustellen, dass Objekte der Welt zerstört sind.
+
+> Zerstörte technologische Geräte werden verstreut im Gang liegen und ebenfalls elektrische Blitze ausstoßen.
+
+> Der Boss-Raum besteht aus einem großen Raum, welcher fast komplett vom Zeitchaos verschlungen wurde. In der Mitte des Raumes steht der Endboss und wartet auf Nemo.
+
+
+
 
 
 
