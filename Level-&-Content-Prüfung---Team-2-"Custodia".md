@@ -77,6 +77,11 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * * **Schwächen:** zurückgezogen, sensibel, kaum Selbstvertrauen, möchte es allen recht machen, kann nicht Nein sagen
 
 
+![Speech_Bubble_Nemo](https://user-images.githubusercontent.com/103375187/174095689-2346fe92-f529-4163-90b6-7eb42e43d175.png)
+
+
+
+
 **Begleiter**
 
 * **Name:** Epanox
