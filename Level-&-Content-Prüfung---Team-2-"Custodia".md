@@ -61,20 +61,20 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 
 **Hauptcharakter**
 
-* Name: Nemo
-* Alter: 26
-* Geburtstag: 24.12
-* Geschlecht: Non-Binär
-* Haarfarbe: Dunkelgrün
-* Augenfarbe Braun
-* Hautfarbe: Blass
-* Klamotten: Nachtwächter Uniform
-* * Farben: verschiedene Grautöne
-o	Waffe: Schwert
-o	Charaktereigenschaften: INFJ -> Advokat
-	Rolle: Held
-	Stärken: gewissenhaft, setzt Ziele durch, entschlossen, hilfsbereit, clever, respektvoll, spricht behutsam, kampferfahren durch seinen Job als Nachtwächter
-	Schwächen: zurückgezogen, sensibel, kaum Selbstvertrauen, möchte es allen recht machen, kann nicht Nein sagen
+* **Name:** Nemo
+* **Alter:** 26
+* **Geburtstag:** 24.12
+* **Geschlecht:** Non-Binär
+* **Haarfarbe:** Dunkelgrün
+* **Augenfarbe:** Braun
+* **Hautfarbe:** Blass
+* **Klamotten:** Nachtwächter Uniform
+* * **Farben:** verschiedene Grautöne
+* **Waffe:** Schwert
+* **Charaktereigenschaften:** INFJ -> Advokat
+* **Rolle:** Held
+* **Stärken:** gewissenhaft, setzt Ziele durch, entschlossen, hilfsbereit, clever, respektvoll, spricht behutsam, kampferfahren durch seinen Job als Nachtwächter
+* **Schwächen:** zurückgezogen, sensibel, kaum Selbstvertrauen, möchte es allen recht machen, kann nicht Nein sagen
 
 
 
