@@ -2,6 +2,9 @@
 _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Programmierer kann anhand GITHub verfolgen, somit ist dieses Protokoll hauptsächlich zur Darstellung des Teams und der Artist da. Einzelene Updates der Programmierer werden auch hier aufgezeichnet.**_
 
 
+_**ANMERKUNG: Durch die Mental Health unseres Projekt Leads fehlen einige Wochen oder Tage im Protokoll, was dieser auch sehr Leid tut. Unser Team hat dafür Verständnis und wir hoffen, dass es keine großen Abzug der Bewertung gibt! Für die Artist haben wir jetzt Individuelle Protokolle erstellt, um es flexibler für das Team zu gestalten.**_
+
+
 
 ### 08.04.2022
 * Gruppentreffen 13 Uhr (VR-LAB)
