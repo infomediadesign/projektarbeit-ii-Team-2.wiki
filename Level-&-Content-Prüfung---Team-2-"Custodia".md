@@ -62,6 +62,7 @@ Je nach Skillset und Möglichkeiten der Programmierer wollten wir verschiedene O
 
 1. **Erstes Level = Ägypten**
 > Verschlossene Kisten = können nach Kampf geöffnet werden
+
 > Bodenrätsel = Bodenplatten werden in einer bestimmten Reihenfolge gedrückt, um eine Tür zu öffnen
 
 
