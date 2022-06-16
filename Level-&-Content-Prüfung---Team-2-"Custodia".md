@@ -1,10 +1,17 @@
-Michelle:
+# Michelle:
+## Kurzbeschreibung von Lore, World, Environmental, Charaktere
+
+
+### Lore:
+
 
 ***
 
 
 # Jamey:
 ## Progress im Spiel 
+
+
 ### Heranführung des Spielers an Herausforderungen
 
 
