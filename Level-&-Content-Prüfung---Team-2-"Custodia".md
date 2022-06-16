@@ -76,8 +76,8 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * * **Stärken:** gewissenhaft, setzt Ziele durch, entschlossen, hilfsbereit, clever, respektvoll, spricht behutsam, kampferfahren durch seinen Job als Nachtwächter
 * * **Schwächen:** zurückgezogen, sensibel, kaum Selbstvertrauen, möchte es allen recht machen, kann nicht Nein sagen
 
-
 ![Speech_Bubble_Nemo](https://user-images.githubusercontent.com/103375187/174095689-2346fe92-f529-4163-90b6-7eb42e43d175.png)
+
 
 
 
@@ -93,8 +93,8 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * * **Rolle:** Mentor und Gestaltwandler
 * * **Spätere Rolle:** Bösartiger Zeit Gott des Untergangs
 
-
 ![Speech_Bubble_Epanox](https://user-images.githubusercontent.com/103375187/174096284-f04ebbc9-9ebb-45ab-b795-56a611005b32.png)
+
 
 
 **Widersacher**
@@ -113,8 +113,8 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * * **Stärken:** Aufgeschlossen, Konfliktvermeidend, Zielverfolgend, wenn es sein muss durchgreifend
 * * **Schwächen:** Schläfrig, verträumt, kein Zeitgefühl
 
-
 ![Speech_Bubble_Segnis](https://user-images.githubusercontent.com/103375187/174096364-819a2acb-8bcd-4ae0-b876-e4d687f33676.png)
+
 
 
 
@@ -151,8 +151,8 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * * **Stärken:** selbstbewusst, kreativ, aktiv, wird nie müde, spornt andere an, mutig, 
 * * **Schwächen:** egoistisch, chaotisch, ungeduldig, mag keine Regeln, angriffslustig
 
-
 ![Speech_Bubble_Callidus](https://user-images.githubusercontent.com/103375187/174096493-421047a3-15ed-45c6-a9d7-92d49c672cfb.png)
+
 
 
 
