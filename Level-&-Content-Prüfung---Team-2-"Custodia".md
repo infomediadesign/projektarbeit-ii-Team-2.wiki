@@ -34,6 +34,13 @@ Unser Leveldesign bezieht sich auf reale Orte. Diese wurden leichte Veränderung
 
 > Nach einem Seeabenteuer wird Nemo jedoch von unserem ersten Widersache Callidus _(Roter Widersacher_) überrascht. Dieser hat den Kraken, die unseren Helden belästigte, selbst erledigt und ist nun der eigentliche Endboss. Wenn der Spieler Callidus besiegt hat, bekommt dieser seine Waffe _(eine Lanze)_ und Nemo kann den Zeitgegenstand von dem Widersacher an sich nehmen. Von dort aus geht es direkt zur nächsten Welt…
 
+
+* **Maya = Drittes Level (Tempelanlage)**
+> Die dritte Welt ist eine Tempelanlage der Maya. Dort wird Nemo wieder in ein Dungeon geschickt, um den nächsten Zeitgegenstand zu suchen. Die Rätsel dort sind um einiges kniffliger und gefährlicher. Da das Erkunden einige Fallen auslösen kann, wird der Spieler hier unter Druck gesetzt jeden Schritt zu bedenken, da es Nemos letzter sein könnte. Falsche Reihenfolgen von Rätseln werden bestraft und macht das Level somit insgesamt interessanter. Die Gegner hier sind Mayastatuen, welche die Anlage beschützen, also durch Zeitschatten manipuliert wurden.
+
+> Wenn der Spieler es durch alle Gegner und Rätsel geschafft hat, wird er durch einen, hinter einer Steintruhe, schlafenden Segnis (Blauer Widersacher) im letzten Raum, überrascht. Dieser beschützt den Zeitgegenstand und ist der Endboss des Levels. Auch hier kann Nemo nach einem Gewinn die Waffe von Segnis an sich nehmen (ein Schwert) und mit dem nächsten Zeitgegenstand in die neue Welt reisen.
+
+
 ***
 
 
