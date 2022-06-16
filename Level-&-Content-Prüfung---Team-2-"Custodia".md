@@ -1,4 +1,3 @@
-# Michelle:
-### Hallo
-# Jamey:
-# Mika:
+## Michelle:
+## Jamey:
+## Mika:
