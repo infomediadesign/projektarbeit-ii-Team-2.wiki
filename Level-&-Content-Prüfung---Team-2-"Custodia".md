@@ -122,6 +122,27 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * * **Schwächen:** Besitzt keinen Humor, übermütig
 
 
+**3. Rot**
+* **Name:** Callidus
+* **Alter:** Unbekannt
+* **Geburtstag:** Unbekannt
+* **Haarfarbe:** Rot
+* **Augenfarbe:** Rot
+* **Hautfarbe:** Blass
+* **Klamotten:** Laborkittel, Graues Hemd, Rote Hose
+* **Waffe:** Lanze
+* **Charaktereigenschaften:** ESFP – Entertrainer 
+* * **Rolle:** Verfolger, Gestaltenwandler
+* * **Stärken:** selbstbewusst, kreativ, aktiv, wird nie müde, spornt andere an, mutig, 
+* * **Schwächen:** egoistisch, chaotisch, ungeduldig, mag keine Regeln, angriffslustig
+
+
+***
+
+
+### Ziel-/Konfliktdarstellung, zugrundeliegende Dramaturgie (2-Satz-Prinzip) 
+
+Nachtwächter Nemo versucht zurück in seine Zeit zu gelangen, nachdem diese/r durch einen Unfall mit einem Zeitarmband in der Vergangenheit gelandet ist. Das Zeitwesen Epanox erklärt Nemo, dass diese/r nur zurückkann, wenn Nemo vier Zeitgegenstände gesammelt hat, die in verschiedenen Zeiten verstreut, und gleichzeitig von Zeitwächtern behütet werden.
 
 
 ***
