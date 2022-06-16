@@ -69,7 +69,13 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * Augenfarbe Braun
 * Hautfarbe: Blass
 * Klamotten: Nachtwächter Uniform
-** Farben: verschiedene Grautöne
+* * Farben: verschiedene Grautöne
+o	Waffe: Schwert
+o	Charaktereigenschaften: INFJ -> Advokat
+	Rolle: Held
+	Stärken: gewissenhaft, setzt Ziele durch, entschlossen, hilfsbereit, clever, respektvoll, spricht behutsam, kampferfahren durch seinen Job als Nachtwächter
+	Schwächen: zurückgezogen, sensibel, kaum Selbstvertrauen, möchte es allen recht machen, kann nicht Nein sagen
+
 
 
 
