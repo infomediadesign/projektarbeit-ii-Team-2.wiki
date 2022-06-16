@@ -41,6 +41,13 @@ Unser Leveldesign bezieht sich auf reale Orte. Diese wurden leichte Veränderung
 > Wenn der Spieler es durch alle Gegner und Rätsel geschafft hat, wird er durch einen, hinter einer Steintruhe, schlafenden Segnis (Blauer Widersacher) im letzten Raum, überrascht. Dieser beschützt den Zeitgegenstand und ist der Endboss des Levels. Auch hier kann Nemo nach einem Gewinn die Waffe von Segnis an sich nehmen (ein Schwert) und mit dem nächsten Zeitgegenstand in die neue Welt reisen.
 
 
+* **Japan = Viertes Level (Alte Ära)**
+> Die japanische Samurai Ära ist unser viertes Level und wird von der Schlacht von Shiroyama inspiriert. Nemo landet in einem kleinen Dorf und muss gegen Samurai kämpfen, um bessere Rüstungsteile oder Loot zu finden und kann dadurch die alte japanische Kultur entdecken. Während des Verlaufes landet Nemo in der Schlacht zwischen der kaiserlichen Armee und den Samurai. Dort muss er durch gefallene Krieger laufen und Pfeilen ausweichen, die vom Himmel regnen. Diese können Nemo Schaden zufügen und ihn sein Leben kosten, wenn der Spieler dieser Gefahr nicht rechtzeitig ausweichen kann.
+
+> Wenn unser Held die Schlacht durchquert hat, kommt er zum letzten Schauplatz, dem Palast. Unser letzter Endboss, Gravis _(Pinker Widersacher)_ erwartet Nemo dort schon ungeduldig. Dieser ist der stärkste des Trios und somit schwieriger zu bekämpfen. Wenn der Spieler es durch sein mittlerweile hohen Skills geschafft hat Gravis zu besiegen, bekommt dieser den Bogen des Widersachers und kann den letzten Zeitgegenstand einsammeln. Epanox gratuliert Nemo und lobt diesen wie gut er es durch die Abenteuer geschafft hat. Nun muss der tapfere Held nur in seine Welt zurückkehren…
+
+
+
 ***
 
 
