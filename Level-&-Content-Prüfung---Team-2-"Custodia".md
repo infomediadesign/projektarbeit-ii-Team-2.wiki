@@ -18,6 +18,8 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 > Da das erste Level das Tutorial Level ist, und der Spieler sich nicht allzu lange dort aufhalten soll, ist der Dungeon relativ klein gehalten. Es gibt sowohl Mumien als auch fliegende Zeitschatten, die bekämpft werden müssen und jeweils zwei verschlossene Türen, die erst den Weg freigeben werden, wenn die jeweilige Schatztruhe mit dem richtigen Schlüssel geöffnet wurde. Sind alle Gegner besiegt und alle Türen geöffnet, so öffnet sich der Weg zum Königsgrab. Das Königsgrab ist an den Wänden voll mit Feuerschalen besetzt und in der Mitte des Raums befindet sich der Sarkophag des Pharaos. Der Pharao selbst, wird als fliegender Geist mit hängenden Bandagen dargestellt und dient als Level-Boss.
 
 
+
+
 **Level 2: Die Welt setzt in der Zeit der Wikinger an, während diese plünderten, handelten und Orte besiedelten.**
 
 > Das Environment spielt auf dem atlantischen Meer, da die Wikinger dieses besegelten. Der Charakter selbst steht auf einem Wikingerschiff und steuert dieses. Damit die Umgebung gefährlicher aussieht, regnet es die ganze Zeit, das Meer besteht aus dunklen Farben und Felsen blockieren einem den Weg, die vom Spieler umsegelt werden müssen, um nicht mit dem Schiff zu sinken 
