@@ -1,3 +1,7 @@
+_In dieser Abgabe wurden wieder die Aufgaben verteilt über das Team. Michelle und Mika waren bei dem Level für Tile-Assets zuständig und Jamey für das komplette weltliche Tileset. (Siehe _**assets/graphics/Tiles-Atlas**_ in code)_
+_Im unteren textlichen Teil wurden auch weitere Bilder und Assets eingefügt um den neuen Fortschritt des Projektes zu zeigen. _
+
+
 # Michelle:
 ## Kurzbeschreibung von Lore, World, Environmental, Charaktere
 
