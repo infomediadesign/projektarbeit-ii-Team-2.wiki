@@ -114,6 +114,9 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * * **Stärken:** selbstbewusst, kreativ, aktiv, wird nie müde, spornt andere an, mutig, 
 * * **Schwächen:** egoistisch, chaotisch, ungeduldig, mag keine Regeln, angriffslustig
 
+![Cast_Animation-Sheet](https://user-images.githubusercontent.com/103375187/174300088-055598f3-39bb-4f04-8ce3-5a70d4c2e0b4.png)
+
+
 ![Speech_Bubble_Callidus](https://user-images.githubusercontent.com/103375187/174096493-421047a3-15ed-45c6-a9d7-92d49c672cfb.png)
 
 
@@ -131,6 +134,10 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * * **Rolle:** Verfolger, Gestaltenwandler
 * * **Stärken:** Aufgeschlossen, Konfliktvermeidend, Zielverfolgend, wenn es sein muss durchgreifend
 * * **Schwächen:** Schläfrig, verträumt, kein Zeitgefühl
+
+
+![Segnis_Animation-Sheet](https://user-images.githubusercontent.com/103375187/174300119-cca1bff0-0af5-42d2-84e5-770b0aba144c.png)
+
 
 ![Speech_Bubble_Segnis](https://user-images.githubusercontent.com/103375187/174096364-819a2acb-8bcd-4ae0-b876-e4d687f33676.png)
 
@@ -150,6 +157,9 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * * **Rolle:** Verfolger, Gestaltenwandler
 * * **Stärken:** Pflichtbewusst, denkt logisch, tatkräftig, loyal, arbeitet effizient
 * * **Schwächen:** Besitzt keinen Humor, übermütig
+
+
+![Gravis_Aanimation-Sheet](https://user-images.githubusercontent.com/103375187/174300149-fc955af0-e649-47f5-b915-5b3dc7993295.png)
 
 
 ![Speech_Bubble_Gravis](https://user-images.githubusercontent.com/103375187/174096446-18672f64-b460-48a5-892b-bf7b05e7cf3d.png)
