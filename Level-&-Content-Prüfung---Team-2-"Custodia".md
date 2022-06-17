@@ -194,6 +194,14 @@ Nachtwächter Nemo versucht zurück in seine Zeit zu gelangen, nachdem diese/r d
 > Nemo besitzt die Fähigkeit Gegner in der Zeit einfrieren zu lassen oder sich selbst schneller zu machen. Dies hat für den Spieler den Vorteil, verschiedene Strategien anzuwenden und das Blatt des Kampfes zu wenden.
 
 
+***
+
+
+**BONUS:**
+Michelle hat sich nicht nur um die Charaktere gekümmert, sondern auch um das verbesserte Design des Battlescreens und der Lebensanzeige. Beispiele hier:
+![BattleScreenMummie](https://user-images.githubusercontent.com/103375187/174300459-df66782a-40e8-4c7d-b8c2-117e6e67e62a.png)
+![BattleScreenPharao](https://user-images.githubusercontent.com/103375187/174300467-161d1843-6d11-45c1-8cd3-a63700c2d9b7.png)
+![BattleScreenTimeShadow](https://user-images.githubusercontent.com/103375187/174300474-15a8dd4a-e402-454e-8c33-37d2634b053f.png)
 
 
 
