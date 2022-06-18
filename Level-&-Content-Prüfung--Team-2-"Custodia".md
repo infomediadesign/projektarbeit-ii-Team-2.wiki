@@ -341,3 +341,13 @@ Stats umfassen alle Zahlen, wie z.b. HP (Healthpoints) oder Ausrüstung, des Spi
 
 > Glück: +2
 
+
+**Rot = Callidus**
+* _**(Mehr Attack als Defence -> Angriffslustig):**_
+> HP: 40
+
+> Attack: 8
+
+> Defence: 6
+
+> Glück: +3
