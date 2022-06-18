@@ -413,7 +413,7 @@ Parameter, die in die Berechnung einbezogen werden müssen sind z.B. Entfernung 
 
 ### Skilltrees
 
-**Skilltree Player **
+**Skilltree Player**
 Der Hauptspieler besitzt im Spiel Custodia keinen richtigen Skilltree welcher erlernbare Fähigkeiten beinhaltet. Stattdessen hat sich das Designteam dazu entschieden den Spieler in Form von Ausrüstungsteilen, welche im Level selbst gelootet werden können und sich stetig verbessern, auszustatten und ihn mithilfe dieser Ausrüstung auf die im Spiel vorkommenden Gegner und Endbosse vorzubereiten. Der Skilltree beinhaltet somit ausschließlich Loot. Das Designteam hat sich für diesen Weg entschieden, da somit das Spiel nicht auf dem reinen Spielen der Level und XP (Experience-Points) sammeln beruht. Denn der Spieler hat somit zwangsläufig an einem bestimmten Punkt so viel Erfahrung und Skills, dass der Endboss nur noch eine „Formalität“ ist welche es zu erledigen gilt, um ins nächste Level aufzusteigen. Durch den reinen Loot im Skilltree braucht der Spieler auch das gewisse Glück, um guten Loot zu finden und am Ende gegen den Boss bestehen zu können. Und falls dieses Glück während des Levels gefehlt hat, so muss der Spieler mit schlechterem Loot und persönlichem, Mechanischem Skill den Boss besiegen. Sollte er dies nicht schaffen und einen Kampf verlieren, sei es gegen einen normalen Gegner oder den Endboss, so beginnt das Level von vorne und er kann sein Glück erneut versuchen. Insgesamt soll das Spiel so eine höhere Herausforderung sein und den Spieler motivieren auch mit schlechterem Equipment und Loot bessere Gegner zu besiegen. 
 
 
@@ -431,3 +431,28 @@ Da die Gegner welche im Spiel Custodia bekämpft werden müssen eine KI sind, ha
 
 ![Skilltree_Enemies](https://user-images.githubusercontent.com/103375187/174442956-d9060fc1-1b83-48b1-8ae8-5675b4ddfc2f.png)
 
+
+
+***
+
+
+**Skilltree Endboss**
+
+
+![Skilltree_Endboss](https://user-images.githubusercontent.com/103375187/174443016-249d6c93-d731-47fe-a813-378453f7a0e2.png)
+
+
+***
+
+
+**Loot**
+Da der Skilltree des Spielers ausschließlich auf Loot beruht sind in den Welten verschiedenste Objekte von Heilung bis Kampf zu finden. In der Kategorie Verteidigung hat sich das Designteam dazu entschieden Rüstungen in den Welten zur Verfügung zu stellen. Diese Rüstung besteht dabei aus einem Helm und einem Brustpanzer, welche in verschiedenen Stärken zu finden sind. Die Stärke der Rüstung häng dabei vom Grad des Wertes ab in welchem sie gefunden wird. Die Werte teilen sich dabei in Default (am schlechtesten), Episch (mittel) und Legendär (am besten) auf und sind zufällig in Kisten zu finden. Des Weiteren kann sich der Spieler durch das Besiegen von Gegnern mit Rüstung ausstatten. Schwerere bzw. stärkere Gegner sind dabei mit stärkerer und besserer Rüstung ausgestattet als schwächere Gegner. Die Endbosse im jeweiligen Level besitzen dabei die beste Rüstung und stellen nach Besiegen das Grundequipment für das nächste Level. 
+
+
+Um sich Heilung zu beschaffen hat der Spieler 2 Möglichkeiten. Eine Möglichkeit besteht darin einen Heiltrank zu benutzen und bis zu 75% an Gesundheitspunkten zu regenerieren. Die Anzahl an regenerierten Punkten richtet sich nach der Füllung der Flasche. Die zweite Möglichkeit Gesundheit zu regenerieren ist Bandagen zu benutzen und bis zu 25% Gesundheitspunkten mit einer Bandage zu regenerieren. Die Anzahl an regenerierten Punkten richtet sich bei den Bandagen nach Zustand der benutzen Bandage. Möglichkeiten sich zu heilen sind ausschließlich im Level zu finden und nicht durch Kämpfen zu erringen. 
+
+
+Bei den Waffen hat der Spieler am meisten Möglichkeiten sich auszustatten. Waffen kann der Spieler durch Kämpfen und Finden bekommen und hat hierbei eine große Variation innerhalb des Levels und von Level zu Level. Hauptbestandteil an Waffen sind das Schwert und der Bogen, die innerhalb der Level am häufigsten zu finden sind. Allerdings kann der Spieler sich auch mit Spezialwaffen ausstatten. Diese sind nur durch das Besiegen von Endbossen zu erringen, sind somit am schwersten zu erreichen, besitzen allerdings die höchsten Schadenswerte im Spiel und sind ausschließlich von Legendärem Wert. Die Waffen der bisher existierenden Endbosse sind das Kurzschwert, die Lanze und ein Pink-Bow. Insgesamt besitzen die Waffen im Level die gleichen Werte wie Rüstungen (s.O.) und sind zufällig in Kisten innerhalb der Level verteilt.
+
+
+Der Loot ist insgesamt in jedem Level zu finden aber ausschließlich zufällig generiert, um dem Spiel eine gewisse Glückskomponente zu verleihen und die Endkämpfe spannender zu gestalten. So kann der Spieler in einem Level viel Glück haben und nur Legendäre Ausrüstungsteile besitzen, während er im nächsten Level mit deutlich schlechterem Equipment den Gegnern entgegentreten muss.                                                   
