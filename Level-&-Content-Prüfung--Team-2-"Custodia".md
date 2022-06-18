@@ -295,3 +295,29 @@ Je nach Skillset und Möglichkeiten der Programmierer wollten wir verschiedene O
 
 
 # Mika:
+## Kernmechaniken und Interaktions-/Kampfsystem inkl.
+
+
+### States, Berechnungsvorschrift, Parameter 
+**Character Stats**
+Stats umfassen alle Zahlen, wie z.b. HP (Healthpoints) oder Ausrüstung, des Spielers und dienen zur Berechnung eines Effekts den eine bestimmte Handlung, zum Beispiel ein Angriff, auf den Spieler oder Gegner hat. Das Designerteam hat sich dabei auf folgende, vorläufige Stats geeinigt.
+
+**Nemo:**
+> HP: 25 
+> Attack: 5 
+> Defence: 5
+> Glück: +1
+
+
+**Mumie:**
+> HP: 15
+> Attack: 2
+> Defence: 1
+> Glück: 0
+
+
+**Qualle:**
+> HP: 20
+> Attack: 4
+> Defence: 2
+> Glück: +1
