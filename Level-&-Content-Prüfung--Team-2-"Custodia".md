@@ -304,20 +304,40 @@ Stats umfassen alle Zahlen, wie z.b. HP (Healthpoints) oder Ausrüstung, des Spi
 
 **Nemo:**
 > HP: 25
+
 > Attack: 5
+
 > Defence: 5
+
 > Glück: +1
 
 
 **Mumie:**
 > HP: 15
+
 > Attack: 2
+
 > Defence: 1
+
 > Glück: 0
 
 
 **Qualle:**
 > HP: 20
+
 > Attack: 4
+
 > Defence: 2
+
 > Glück: +1
+
+
+**Pharaoh:**
+> HP: 30
+
+> Attack: 6
+
+> Defence: 5
+
+> Glück: +2
+
