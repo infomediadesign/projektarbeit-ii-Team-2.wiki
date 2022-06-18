@@ -28,7 +28,7 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 
 > Währenddessen tauchen immer wieder Kraken-Arme auf, die sich einem in den Weg stellen oder das Schiff zum Kentern bringen wollen. Die Kraken-Arme sind aggressiv und werden so dargestellt, dass der Spieler sofort weiß, dass diese Kraken-Arme Gegner zum Bekämpfen sind.
 
-> Am Ende des Levels tauchen keine Kraken-Arme mehr auf, um eine andere Stimmung in das Environment zu geben. Auch der Regen hört auf und am Ende erscheint der Level-Boss. Insgesamt stellt das Level ein Ausweich-Level dar, um das Geschick des Spielers zu testen.
+> Am Ende des Levels tauchen keine Kraken-Arme mehr auf, um dem Environment eine Geheimnisvolle Stimmung zu geben. Auch der Regen hört auf und am Ende erscheint der Level-Boss. Insgesamt stellt das Level ein Ausweich-Level dar, um das Geschick des Spielers zu testen.
 
 
 **Level 3: Die Dritte Welt ist das innere einer Tempelanlage der Mayas.**
