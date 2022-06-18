@@ -303,8 +303,8 @@ Je nach Skillset und Möglichkeiten der Programmierer wollten wir verschiedene O
 Stats umfassen alle Zahlen, wie z.b. HP (Healthpoints) oder Ausrüstung, des Spielers und dienen zur Berechnung eines Effekts den eine bestimmte Handlung, zum Beispiel ein Angriff, auf den Spieler oder Gegner hat. Das Designerteam hat sich dabei auf folgende, vorläufige Stats geeinigt.
 
 **Nemo:**
-> HP: 25 
-> Attack: 5 
+> HP: 25
+> Attack: 5
 > Defence: 5
 > Glück: +1
 
