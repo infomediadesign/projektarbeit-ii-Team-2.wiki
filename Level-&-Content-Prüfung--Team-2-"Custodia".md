@@ -406,3 +406,28 @@ Beispiel: Mumie: Schlägt 1 x -> 2 Attack Mumie - Defense Nemo 5 = -3 Schaden
 
 
 Parameter, die in die Berechnung einbezogen werden müssen sind z.B. Entfernung oder ein Trank, der die HP dauerhaft erhöht. Sie stellen alles, was man zur Beschreibung des Kampfsystems braucht. Das Designteam hat sich auch dazu entschieden, dass Attacken und Defence sich durch Rüstungen und Waffen ändern und beim An- Ablegen erhöht bzw. verringert werden. Die Genauen Zahlen hierfür sind noch nicht fest und werden erst durch das Game Testing und Balancing Final, da sie ein wichtiger Teil davon sind und nicht vorschnell oder Wahllos vom gesamten Team eingefügt werden möchten. 
+
+
+***
+
+
+### Skilltrees
+
+**Skilltree Player **
+Der Hauptspieler besitzt im Spiel Custodia keinen richtigen Skilltree welcher erlernbare Fähigkeiten beinhaltet. Stattdessen hat sich das Designteam dazu entschieden den Spieler in Form von Ausrüstungsteilen, welche im Level selbst gelootet werden können und sich stetig verbessern, auszustatten und ihn mithilfe dieser Ausrüstung auf die im Spiel vorkommenden Gegner und Endbosse vorzubereiten. Der Skilltree beinhaltet somit ausschließlich Loot. Das Designteam hat sich für diesen Weg entschieden, da somit das Spiel nicht auf dem reinen Spielen der Level und XP (Experience-Points) sammeln beruht. Denn der Spieler hat somit zwangsläufig an einem bestimmten Punkt so viel Erfahrung und Skills, dass der Endboss nur noch eine „Formalität“ ist welche es zu erledigen gilt, um ins nächste Level aufzusteigen. Durch den reinen Loot im Skilltree braucht der Spieler auch das gewisse Glück, um guten Loot zu finden und am Ende gegen den Boss bestehen zu können. Und falls dieses Glück während des Levels gefehlt hat, so muss der Spieler mit schlechterem Loot und persönlichem, Mechanischem Skill den Boss besiegen. Sollte er dies nicht schaffen und einen Kampf verlieren, sei es gegen einen normalen Gegner oder den Endboss, so beginnt das Level von vorne und er kann sein Glück erneut versuchen. Insgesamt soll das Spiel so eine höhere Herausforderung sein und den Spieler motivieren auch mit schlechterem Equipment und Loot bessere Gegner zu besiegen. 
+
+
+![Skilltree_Player](https://user-images.githubusercontent.com/103375187/174442935-08f034a5-ce00-45a0-b52a-67cdcc8df647.png)
+
+
+
+***
+
+
+**Skilltree Enemies**
+
+Da die Gegner welche im Spiel Custodia bekämpft werden müssen eine KI sind, hat sich das Designteam hier auch für das Verzichten auf einen Skilltree entschieden und diese stattdessen mit einer Basisausrüstung ausgestattet, welche sich nicht verändert und nur von Gegner zu Gegner variiert. Lediglich bei den Endbossen möchte das Team dem Spieler erschwerte Verhältnisse bieten und hat diese deshalb mit extra Skills und zusätzlichen Verstärkungen ausgestattet. Die Endbosse stellen somit von vorneherein eine Bedrohung dar, welche es mit der richtigen Ausrüstung zu besiegen gilt. Wenn der Spieler diese Ausrüstung nicht besitzt so wird es immer schwieriger den Boss und seine Spezialattacken zu besiegen, je niedriger die Rüstungswerte des Spielers sind. Das dient dazu Abwechslung innerhalb des Levels zu bieten und dem Spieler eine Herausforderung geben, welche es zu meistern gilt bevor er ins nächste Level aufsteigen darf. Zusätzlich dazu gibt es den Endgegnern einen einzigartigen Wiedererkennungswert, welcher nur in diesem Level vorhanden ist und möglicherweise als „Lieblings-Endboss“ immer wieder bekämpft wird. Auch ist das Balancing der Bosse und Gegner somit für das Designteam deutlich einfacher, da die Gegner und Bosse einfach in der Stärke ihrer Rüstung und Attacken angepasst werden und so auch im Verlauf des Releases noch einfach verändert werden können, sofern sie für die Spieler zu stark sind.  
+
+
+![Skilltree_Enemies](https://user-images.githubusercontent.com/103375187/174442956-d9060fc1-1b83-48b1-8ae8-5675b4ddfc2f.png)
+
