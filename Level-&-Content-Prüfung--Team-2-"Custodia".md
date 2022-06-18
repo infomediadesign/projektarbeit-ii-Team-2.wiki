@@ -191,7 +191,7 @@ Nachtwächter Nemo versucht zurück in seine Zeit zu gelangen, nachdem diese/r d
 
 
 **Asymmetrische Aspekte:**
-> Je nachdem, ob der Spieler Items gefunden hat oder nicht, sind die Kämpfe entweder leichter oder schwerer. Auch Ausrüstungen sind in Schatztruhen vorhanden. Wenn der Spieler diese also übersieht oder nicht ausrüstet, besitzt dieser Spieler weniger Verteidigung als ein Spieler, der die Rüstung trägt. 
+> Je nachdem, ob der Spieler Items gefunden hat oder nicht, sind die Kämpfe entweder leichter oder schwerer. Auch Ausrüstungen sind in Schatztruhen vorhanden. Wenn der Spieler diese jedoch übersieht oder nicht ausrüstet, besitzt dieser Spieler weniger Verteidigung als ein Spieler, der die Rüstung trägt. 
 
 > Nur Nemo kann sich während des Kampfes heilen. Es wird keine Gegner-Art geben, die sich heilen wird. So entsteht ein massiver Vorteil für den Spieler. 
 
