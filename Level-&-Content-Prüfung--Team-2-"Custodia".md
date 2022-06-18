@@ -351,3 +351,26 @@ Stats umfassen alle Zahlen, wie z.b. HP (Healthpoints) oder Ausrüstung, des Spi
 > Defence: 6
 
 > Glück: +3
+
+
+**Blau = Segnis**
+* _**(Attack und Defence ausgeglichen):**_
+> HP: 50
+
+> Attack: 10
+
+> Defence: 10
+
+> Glück: +3
+
+
+**Pink = Gravis **
+* _**(Mehr Defence als Angriff, weil Bogen „Fernkampf“):**_
+> HP: 60
+
+> Attack (2 Angriffe Hintereinander): 13
+
+> Defence: 15
+
+> Glück: +3 (Mit dem Bogen schwerer zu treffen)
+
