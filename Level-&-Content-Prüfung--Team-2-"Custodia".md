@@ -24,7 +24,7 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 
 **Level 2: Die Welt setzt in der Zeit der Wikinger an, während diese plünderten, handelten und Orte besiedelten.**
 
-> Das Environment spielt auf dem atlantischen Meer, da die Wikinger dieses besegelten. Der Charakter selbst steht auf einem Wikingerschiff und steuert dieses. Damit die Umgebung gefährlicher aussieht, regnet es die ganze Zeit, das Meer besteht aus dunklen Farben und Felsen blockieren einem den Weg, die vom Spieler umsegelt werden müssen, um nicht mit dem Schiff zu sinken 
+> Das Environment spielt auf dem atlantischen Meer, da die Wikinger dieses besegelten. Der Charakter selbst steht auf einem Wikingerschiff und steuert dieses. Damit die Umgebung gefährlicher aussieht, regnet es die ganze Zeit, das Meer besteht aus dunklen Farben und Felsen blockieren einem den Weg, die vom Spieler umsegelt werden müssen, um nicht mit dem Schiff zu sinken.
 
 > Währenddessen tauchen immer wieder Kraken-Arme auf, die sich einem in den Weg stellen oder das Schiff zum Kentern bringen wollen. Die Kraken-Arme sind aggressiv und werden so dargestellt, dass der Spieler sofort weiß, dass diese Kraken-Arme Gegner zum Bekämpfen sind.
 
