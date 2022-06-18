@@ -374,3 +374,34 @@ Stats umfassen alle Zahlen, wie z.b. HP (Healthpoints) oder Ausrüstung, des Spi
 
 > Glück: +3 (Mit dem Bogen schwerer zu treffen)
 
+
+
+**Epanox:**
+> HP Phase 1: 60
+
+> HP Phase 2: 65
+
+> Attack: 16
+
+> Defence: 14
+
+> Glück: +4
+
+
+
+***
+
+
+Berechnungsvorschriften sind die eigentlichen Kampfmechaniken. 
+Das Team hat sich dabei auf eine simple Formel geeinigt, um das Resultat dieser Mechaniken zu berechnen: 
+                                     
+Attack (Angreifer) – Defence (Angegriffener) = Schaden (Angegriffener)
+Beispiel: Mumie: Schlägt 1 x -> 2 Attack Mumie - Defense Nemo 5 = -3 Schaden
+
+
+
+***
+
+
+
+Parameter, die in die Berechnung einbezogen werden müssen sind z.B. Entfernung oder ein Trank, der die HP dauerhaft erhöht. Sie stellen alles, was man zur Beschreibung des Kampfsystems braucht. Das Designteam hat sich auch dazu entschieden, dass Attacken und Defence sich durch Rüstungen und Waffen ändern und beim An- Ablegen erhöht bzw. verringert werden. Die Genauen Zahlen hierfür sind noch nicht fest und werden erst durch das Game Testing und Balancing Final, da sie ein wichtiger Teil davon sind und nicht vorschnell oder Wahllos vom gesamten Team eingefügt werden möchten. 
