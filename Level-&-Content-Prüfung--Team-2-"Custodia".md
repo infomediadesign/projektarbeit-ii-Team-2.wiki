@@ -446,6 +446,8 @@ Da die Gegner welche im Spiel Custodia bekämpft werden müssen eine KI sind, ha
 
 
 **Loot**
+
+
 Da der Skilltree des Spielers ausschließlich auf Loot beruht sind in den Welten verschiedenste Objekte von Heilung bis Kampf zu finden. In der Kategorie Verteidigung hat sich das Designteam dazu entschieden Rüstungen in den Welten zur Verfügung zu stellen. Diese Rüstung besteht dabei aus einem Helm und einem Brustpanzer, welche in verschiedenen Stärken zu finden sind. Die Stärke der Rüstung häng dabei vom Grad des Wertes ab in welchem sie gefunden wird. Die Werte teilen sich dabei in Default (am schlechtesten), Episch (mittel) und Legendär (am besten) auf und sind zufällig in Kisten zu finden. Des Weiteren kann sich der Spieler durch das Besiegen von Gegnern mit Rüstung ausstatten. Schwerere bzw. stärkere Gegner sind dabei mit stärkerer und besserer Rüstung ausgestattet als schwächere Gegner. Die Endbosse im jeweiligen Level besitzen dabei die beste Rüstung und stellen nach Besiegen das Grundequipment für das nächste Level. 
 
 
