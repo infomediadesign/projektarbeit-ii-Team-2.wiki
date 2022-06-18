@@ -395,9 +395,9 @@ Stats umfassen alle Zahlen, wie z.b. HP (Healthpoints) oder Ausrüstung, des Spi
 Berechnungsvorschriften sind die eigentlichen Kampfmechaniken. 
 Das Team hat sich dabei auf eine simple Formel geeinigt, um das Resultat dieser Mechaniken zu berechnen: 
                                      
-Attack (Angreifer) – Defence (Angegriffener) = Schaden (Angegriffener)
+_**Attack (Angreifer) – Defence (Angegriffener) = Schaden (Angegriffener)**_
 
-_**Beispiel: Mumie: Schlägt 1 x -> 2 Attack Mumie - Defense Nemo 5 = -3 Schaden**_
+Beispiel: Mumie: Schlägt 1 x -> 2 Attack Mumie - Defense Nemo 5 = -3 Schaden
 
 
 
