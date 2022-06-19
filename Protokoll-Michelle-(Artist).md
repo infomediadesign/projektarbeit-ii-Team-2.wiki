@@ -460,3 +460,20 @@ Als ich das Go von den Programmierern bekommen habe, dass sie sowas schaffen wü
 ![SandUhr_LightEffectgif](https://user-images.githubusercontent.com/99967950/173612544-532a5c1b-4d1e-40ec-a19f-7ff6ca1e57cb.gif)
 
 
+## 15.06
+* Text für die Prüfung neu geschrieben und verbessert
+
+* Schatztruhe neu gepixelt mit richtiger Perspektive
+
+![Schatztruhetry15 06](https://user-images.githubusercontent.com/99967950/174478235-d9f3ad47-bfe7-4816-9e41-63913e33af0e.gif)
+
+
+16.06
+Für die Prüfung saßen Jamey, Mika und ich in der Uni und haben an der Prüfung weiter geschrieben.
+
+Zuhause habe ich dann die Farben des Sandes außerhalb der Pyramide geändert. Diese haben noch nicht ganz gepasst und sind zu stark ins Auge gestochen.
+Weil Jamey rechteckige Säulen gepixelt hat, habe ich die Säulen im Battlescreen geändert. 
+Auch Boden und Wände wurden angepasst, nachdem Jamey mir gezeigt hat, wie die neuen Wände und Böden aussehen. 
+
+
+
