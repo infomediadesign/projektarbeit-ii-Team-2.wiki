@@ -485,7 +485,7 @@ Auch Boden und Wände wurden angepasst, nachdem Jamey mir gezeigt hat, wie die n
 ![BattleScreenPharao](https://user-images.githubusercontent.com/99967950/174478630-71502074-9d81-410c-a0ab-8c6b631b2f80.png)
 
 
-17.06
+## 17.06
  
 Jamey, alle Sheets für die Prüfungen geschickt. 
 Nachdem wir getestet haben ob im Game der neue Sand gut aussieht, habe ich den Sandweg, welcher in die Phyramide führt, angepasst, damit die Farben gleich sind.
