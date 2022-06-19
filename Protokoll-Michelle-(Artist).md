@@ -468,12 +468,28 @@ Als ich das Go von den Programmierern bekommen habe, dass sie sowas schaffen wü
 ![Schatztruhetry15 06](https://user-images.githubusercontent.com/99967950/174478235-d9f3ad47-bfe7-4816-9e41-63913e33af0e.gif)
 
 
-16.06
+## 16.06
 Für die Prüfung saßen Jamey, Mika und ich in der Uni und haben an der Prüfung weiter geschrieben.
 
 Zuhause habe ich dann die Farben des Sandes außerhalb der Pyramide geändert. Diese haben noch nicht ganz gepasst und sind zu stark ins Auge gestochen.
+
+![SandAnimation-Sheet](https://user-images.githubusercontent.com/99967950/174478595-33b39aff-60a8-4cf1-b5f4-dd0706530373.png)
+
 Weil Jamey rechteckige Säulen gepixelt hat, habe ich die Säulen im Battlescreen geändert. 
 Auch Boden und Wände wurden angepasst, nachdem Jamey mir gezeigt hat, wie die neuen Wände und Böden aussehen. 
 
+![BattleScreenJEllyfish](https://user-images.githubusercontent.com/99967950/174478616-725f2f7a-5a44-40e5-802b-9575d118c8f2.png)
+
+![BattleScreenMummie](https://user-images.githubusercontent.com/99967950/174478627-4d564e62-809b-4a35-9a19-1a68275ce6eb.png)
+
+![BattleScreenPharao](https://user-images.githubusercontent.com/99967950/174478630-71502074-9d81-410c-a0ab-8c6b631b2f80.png)
+
+
+17.06
+ 
+Jamey, alle Sheets für die Prüfungen geschickt. 
+Nachdem wir getestet haben ob im Game der neue Sand gut aussieht, habe ich den Sandweg, welcher in die Phyramide führt, angepasst, damit die Farben gleich sind.
+
+![Sandboden-Sheet](https://user-images.githubusercontent.com/99967950/174478656-2dc82959-c2f6-4e6c-8c22-1790a45ab5fa.png)
 
 
