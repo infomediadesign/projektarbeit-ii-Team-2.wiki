@@ -1,4 +1,4 @@
-_In dieser Abgabe wurden wieder die Aufgaben verteilt über das Team. Michelle und Mika waren bei dem Level für Tile-Assets zuständig und Jamey für das komplette weltliche Tileset. (Siehe _**assets/graphics/Tiles-Atlas**_ in code)_
+_In dieser Abgabe wurden wieder die Aufgaben verteilt über das Team. Michelle und Mika waren bei dem Level für Tile-Assets zuständig und Jamey für das komplette weltliche Tileset. (Siehe _**Code/Level und Content Design/Teammitglieder Ordner**_ in code)_
 _Im unteren textlichen Teil wurden auch weitere Bilder und Assets eingefügt um den neuen Fortschritt des Projektes zu zeigen._
 
 
