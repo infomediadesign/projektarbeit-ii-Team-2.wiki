@@ -300,6 +300,7 @@ Je nach Skillset und Möglichkeiten der Programmierer wollten wir verschiedene O
 
 ### States, Berechnungsvorschrift, Parameter 
 **Character Stats**
+
 Stats umfassen alle Zahlen, wie z.b. HP (Healthpoints) oder Ausrüstung, des Spielers und dienen zur Berechnung eines Effekts den eine bestimmte Handlung, zum Beispiel ein Angriff, auf den Spieler oder Gegner hat. Das Designerteam hat sich dabei auf folgende, vorläufige Stats geeinigt.
 
 **Nemo:**
