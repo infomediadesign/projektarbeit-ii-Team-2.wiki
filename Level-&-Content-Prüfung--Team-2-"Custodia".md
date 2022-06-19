@@ -76,7 +76,7 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * * **Farben:** verschiedene Grautöne
 * **Waffe:** Schwert
 * **Charaktereigenschaften:** INFJ -> Advokat
-* **Rolle:** Held
+* * **Rolle:** Held
 * * **Stärken:** gewissenhaft, setzt Ziele durch, entschlossen, hilfsbereit, clever, respektvoll, spricht behutsam, kampferfahren durch seinen Job als Nachtwächter
 * * **Schwächen:** zurückgezogen, sensibel, kaum Selbstvertrauen, möchte es allen recht machen, kann nicht Nein sagen
 
