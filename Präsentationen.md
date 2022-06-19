@@ -22,7 +22,7 @@ _**(P.P.S Schrift/Typo für Überschriften ist "Stereofidelic")**_
 **Publisher Pitch V.3 - 20.06.2022**
 
 _**(P.S. GIF SIND NICHT BEWEGLICH IN EINER PDF! und die Powerpoint enthält eine Schrift die erst installiert werden muss um angezeigt zu werden!)**_
-_**(P.P.S Schrift/Typo für Überschriften ist "Stereofidelic")**_
+_**(P.P.S Schrift/Typo für Überschriften ist "Relativity Regular")**_
 [relativity.zip](https://github.com/infomediadesign/projektarbeit-ii-team2/files/8935620/relativity.zip)
 
 
