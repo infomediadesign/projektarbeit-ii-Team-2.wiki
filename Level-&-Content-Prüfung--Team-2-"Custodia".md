@@ -2,7 +2,7 @@ _In dieser Abgabe wurden wieder die Aufgaben verteilt über das Team. Michelle u
 _Im unteren textlichen Teil wurden auch weitere Bilder und Assets eingefügt um den neuen Fortschritt des Projektes zu zeigen._
 
 
-# Michelle:
+# Michelle Geggier:
 ## Kurzbeschreibung von Lore, World, Environmental, Charaktere
 
 
@@ -212,7 +212,7 @@ Michelle hat sich nicht nur um die Charaktere gekümmert, sondern auch um das ve
 ***
 
 
-# Jamey:
+# Jamey Kamuf:
 ## Progress im Spiel 
 
 
@@ -294,7 +294,7 @@ Je nach Skillset und Möglichkeiten der Programmierer wollten wir verschiedene O
 ***
 
 
-# Mika:
+# Mika Jürries:
 ## Kernmechaniken und Interaktions-/Kampfsystem inkl.
 
 
