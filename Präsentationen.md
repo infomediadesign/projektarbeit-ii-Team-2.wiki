@@ -16,3 +16,12 @@ _**(P.P.S Schrift/Typo für Überschriften ist "Stereofidelic")**_
 
 [Custodia_Doc_2_Prasentation.pptx](https://github.com/TranorVespucci/Projektarbeit2/files/8647125/Custodia_Doc_2_Prasentation.pptx)
 
+
+***
+
+**Publisher Pitch V.3 - 20.06.2022**
+
+_**(P.S. GIF SIND NICHT BEWEGLICH IN EINER PDF! und die Powerpoint enthält eine Schrift die erst installiert werden muss um angezeigt zu werden!)**_
+[Custodia_Pitch.pptx](https://github.com/infomediadesign/projektarbeit-ii-team2/files/8935613/Custodia_Pitch.pptx)
+
+[Custodia_Pitch.pdf](https://github.com/infomediadesign/projektarbeit-ii-team2/files/8935616/Custodia_Pitch.pdf)
