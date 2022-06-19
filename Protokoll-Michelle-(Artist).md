@@ -500,3 +500,12 @@ Auch Boden und Wände wurden angepasst, nachdem Jamey mir gezeigt hat, wie die n
 ![Animation_Kraken18 06](https://user-images.githubusercontent.com/99967950/174479010-a8b05eee-27dc-47b9-b128-7583fef890a6.gif)
 
 
+## 19.06
+
+Pitch Präsentation mit den anderen besprochen. 
+
+Standing-Animation der Krake beendet. Ist zwar noch nicht ganz perfekt, jedoch bis jetzt akzeptabel.
+
+![KrakenAnimation1906](https://user-images.githubusercontent.com/99967950/174489611-dbed8f06-98d1-4654-b719-f0e4f45a28ee.gif)
+
+
