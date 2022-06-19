@@ -303,7 +303,7 @@ Je nach Skillset und Möglichkeiten der Programmierer wollten wir verschiedene O
 
 Stats umfassen alle Zahlen, wie z.b. HP (Healthpoints) oder Ausrüstung, des Spielers und dienen zur Berechnung eines Effekts den eine bestimmte Handlung, zum Beispiel ein Angriff, auf den Spieler oder Gegner hat. Das Designerteam hat sich dabei auf folgende, vorläufige Stats geeinigt.
 
-**Nemo:**
+**Nemo**
 > HP: 25
 
 > Attack: 5
@@ -313,7 +313,7 @@ Stats umfassen alle Zahlen, wie z.b. HP (Healthpoints) oder Ausrüstung, des Spi
 > Glück: +1
 
 
-**Mumie:**
+**Mumie**
 > HP: 15
 
 > Attack: 2
@@ -323,7 +323,7 @@ Stats umfassen alle Zahlen, wie z.b. HP (Healthpoints) oder Ausrüstung, des Spi
 > Glück: 0
 
 
-**Qualle:**
+**Qualle**
 > HP: 20
 
 > Attack: 4
@@ -333,7 +333,7 @@ Stats umfassen alle Zahlen, wie z.b. HP (Healthpoints) oder Ausrüstung, des Spi
 > Glück: +1
 
 
-**Pharaoh:**
+**Pharaoh**
 > HP: 30
 
 > Attack: 6
@@ -365,7 +365,7 @@ Stats umfassen alle Zahlen, wie z.b. HP (Healthpoints) oder Ausrüstung, des Spi
 > Glück: +3
 
 
-**Pink = Gravis **
+**Pink = Gravis**
 * _**(Mehr Defence als Angriff, weil Bogen „Fernkampf“):**_
 > HP: 60
 
@@ -377,7 +377,7 @@ Stats umfassen alle Zahlen, wie z.b. HP (Healthpoints) oder Ausrüstung, des Spi
 
 
 
-**Epanox:**
+**Epanox**
 > HP Phase 1: 60
 
 > HP Phase 2: 65
