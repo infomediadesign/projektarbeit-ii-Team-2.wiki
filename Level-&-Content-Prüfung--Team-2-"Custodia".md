@@ -478,7 +478,24 @@ Interaktionstechnisch lernt der Spieler im Tutorial-Level von „Custodia“ auc
 
 So wird der Spieler zu Beginn ein paar kleinere und schwächere Mumien (Untote) erledigen, welche immer wieder im Level auftreten und sich dem Spieler entgegenstellen. Im Laufe des Levels werden die Mumien zu Fliegenden Sarkophagen und deutlich stärker, je näher der Player dem Endboss kommt, um am Ende direkt gegen seinen ersten Endboss, den großen Pharao, bestehen zu müssen. Um diese Kämpfe bestmöglich zu bestehen lootet der Spieler im Laufe des Levels verschiedenste Waffen und Ausrüstungsteile aus Kisten, welche verstreut im Level zu finden sind und stattet sich damit aus. Wenn der Spieler der Meinung ist, dass er perfekt vorbereitet sei, wird ihn Epanox entlassen und er ist in seinem Abenteuer auf sich alleine gestellt.
 
+***
 
-![Screenshot 2022-06-18 165457](https://user-images.githubusercontent.com/103375187/174443995-6bfc956d-9da9-474d-8313-a02c440040d3.jpg)
-![Screenshot 2022-06-18 165528](https://user-images.githubusercontent.com/103375187/174443999-86202201-4603-420a-9b92-3e9af515eeee.jpg)
+# INGAME Screenshots
+
+![1](https://user-images.githubusercontent.com/103375187/174493520-09c9c2f4-9972-427f-9292-9d534706fcc2.jpg)
+![2](https://user-images.githubusercontent.com/103375187/174493523-76ff5341-776a-4f89-b937-a25e40341b17.jpg)
+![3](https://user-images.githubusercontent.com/103375187/174493524-1d2e20d0-13a1-44b1-868b-807390409de9.jpg)
+![4](https://user-images.githubusercontent.com/103375187/174493525-2b52e8a0-78f8-4f25-859c-9a460a33adcb.jpg)
+![5](https://user-images.githubusercontent.com/103375187/174493526-276ddf95-8eaa-4151-b9ee-6594d28b4d47.jpg)
+![6](https://user-images.githubusercontent.com/103375187/174493527-a96b7a66-b933-4422-ae4a-70ca819369ad.jpg)
+![7](https://user-images.githubusercontent.com/103375187/174493529-d7687c93-f7f1-4166-820b-12fd36efccb9.jpg)
+![8](https://user-images.githubusercontent.com/103375187/174493530-4f47534a-6683-496b-8d30-c20b17ef1dd4.jpg)
+![9](https://user-images.githubusercontent.com/103375187/174493531-6179b7fb-9a83-44e8-8bb9-c077055fedca.jpg)
+![10](https://user-images.githubusercontent.com/103375187/174493532-abc34602-de7f-4efb-8c60-cfb5437d05b8.jpg)
+![11](https://user-images.githubusercontent.com/103375187/174493533-e218d834-4718-4989-9f7a-0ca844273419.jpg)
+![12](https://user-images.githubusercontent.com/103375187/174493534-a4cf370d-7071-452b-80b4-39b2850f8bc3.jpg)
+![13](https://user-images.githubusercontent.com/103375187/174493535-33d7d545-d259-4e4c-abf0-b6076532e8cf.jpg)
+![14](https://user-images.githubusercontent.com/103375187/174493536-fb143fe1-9453-4183-b280-1c2afecb2c99.jpg)
+![15](https://user-images.githubusercontent.com/103375187/174493537-defe9759-99f2-4214-b1ee-0737cbef46b2.jpg)
+![16](https://user-images.githubusercontent.com/103375187/174493538-1fff3e91-bf60-45ad-bbc1-c72b9e5468e9.jpg)
 
