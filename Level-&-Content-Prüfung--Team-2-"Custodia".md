@@ -134,7 +134,7 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * **Hautfarbe:** Blass
 * **Klamotten:** Laborkittel, Graues Hemd, Blaue Hose
 * **Waffe:** Schwert
-* **Charaktereigenschaften:** INFP -> Träumer
+* **Charaktereigenschaften:** INFP - Träumer
 * * **Rolle:** Verfolger, Gestaltenwandler
 * * **Stärken:** Aufgeschlossen, Konfliktvermeidend, Zielverfolgend, wenn es sein muss durchgreifend
 * * **Schwächen:** Schläfrig, verträumt, kein Zeitgefühl
@@ -157,7 +157,7 @@ Eins existierte ein Zeitgott, der die Macht der Zeit kontrollierte. Allerdings b
 * **Hautfarbe:** Dunkel
 * **Klamotten:** Laborkittel, Graues Hemd, Pinke Hose
 * **Waffe:** Bogen
-* **Charaktereigenschaften:** ISTJ -> Pflichterfüller
+* **Charaktereigenschaften:** ISTJ - Pflichterfüller
 * * **Rolle:** Verfolger, Gestaltenwandler
 * * **Stärken:** Pflichtbewusst, denkt logisch, tatkräftig, loyal, arbeitet effizient
 * * **Schwächen:** Besitzt keinen Humor, übermütig
