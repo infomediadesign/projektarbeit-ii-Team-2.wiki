@@ -415,6 +415,7 @@ Parameter, die in die Berechnung einbezogen werden müssen sind z.B. Entfernung 
 ### Skilltrees
 
 **Skilltree Player**
+
 Der Hauptspieler besitzt im Spiel Custodia keinen richtigen Skilltree welcher erlernbare Fähigkeiten beinhaltet. Stattdessen hat sich das Designteam dazu entschieden den Spieler in Form von Ausrüstungsteilen, welche im Level selbst gelootet werden können und sich stetig verbessern, auszustatten und ihn mithilfe dieser Ausrüstung auf die im Spiel vorkommenden Gegner und Endbosse vorzubereiten. Der Skilltree beinhaltet somit ausschließlich Loot. Das Designteam hat sich für diesen Weg entschieden, da somit das Spiel nicht auf dem reinen Spielen der Level und XP (Experience-Points) sammeln beruht. Denn der Spieler hat somit zwangsläufig an einem bestimmten Punkt so viel Erfahrung und Skills, dass der Endboss nur noch eine „Formalität“ ist welche es zu erledigen gilt, um ins nächste Level aufzusteigen. Durch den reinen Loot im Skilltree braucht der Spieler auch das gewisse Glück, um guten Loot zu finden und am Ende gegen den Boss bestehen zu können. Und falls dieses Glück während des Levels gefehlt hat, so muss der Spieler mit schlechterem Loot und persönlichem, Mechanischem Skill den Boss besiegen. Sollte er dies nicht schaffen und einen Kampf verlieren, sei es gegen einen normalen Gegner oder den Endboss, so beginnt das Level von vorne und er kann sein Glück erneut versuchen. Insgesamt soll das Spiel so eine höhere Herausforderung sein und den Spieler motivieren auch mit schlechterem Equipment und Loot bessere Gegner zu besiegen. 
 
 
