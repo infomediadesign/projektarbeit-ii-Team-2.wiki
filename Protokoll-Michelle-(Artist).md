@@ -508,4 +508,17 @@ Standing-Animation der Krake beendet. Ist zwar noch nicht ganz perfekt, jedoch b
 
 ![KrakenAnimation1906](https://user-images.githubusercontent.com/99967950/174489611-dbed8f06-98d1-4654-b719-f0e4f45a28ee.gif)
 
+## 22.06
+* UI verbessert und größer gepixelt (320 x 160) damit die Grafiken von Mika, welche auf 32 x 32 sind, reinpassen. Es muss nur die Schrift noch eingefügt werden und ein weiterer Screen für Konfigurationen. Das Bild von Gravis (Pink) ist nur ein Platzhalter
+
+![UI_armbandtry](https://user-images.githubusercontent.com/99967950/175096440-31cb94e2-40a9-4c5e-8783-5abd7faba28d.png)
+
+![UI_Itemstry](https://user-images.githubusercontent.com/99967950/175096459-474cd646-9eb2-4609-86bf-36f030376759.png)
+
+![UI_Statstry](https://user-images.githubusercontent.com/99967950/175096484-545e621e-c6a2-41a3-bc27-558fb25208a1.png)
+
+* Krakenarm fertig gepixelt
+
+![Kraken_Animation22 06](https://user-images.githubusercontent.com/99967950/175096579-110472f2-9005-4bd3-b61a-9fe1667aff34.gif)
+
 
