@@ -522,3 +522,16 @@ Standing-Animation der Krake beendet. Ist zwar noch nicht ganz perfekt, jedoch b
 ![Kraken_Animation22 06](https://user-images.githubusercontent.com/99967950/175096579-110472f2-9005-4bd3-b61a-9fe1667aff34.gif)
 
 
+## 23.06
+* Den Battlescreen für die Wikinger angefangen, jedoch kann ich ihn erst fertigstellen, wenn ich von Jamey das Schiff und das Wasser bekommen habe.
+
+![Screenshot (1401)](https://user-images.githubusercontent.com/99967950/175353175-894a6ab4-05bf-4d19-b838-a99f9f9db31f.png)
+
+
+* Alle Zeitgegenstände welche im Spiel auftauchen erstellt. Wikinger = Kompass, Maya = Sonnenuhr, Japan = Kerze
+![Kerze23 06](https://user-images.githubusercontent.com/99967950/175353302-917bf000-e4e7-4b38-91ab-a46845c5f9d6.gif)
+![Kompass23 06](https://user-images.githubusercontent.com/99967950/175353311-3384ccc5-c21d-42db-8cba-cb5169914343.gif)
+![Sun_clock23 06](https://user-images.githubusercontent.com/99967950/175353325-f14bdcf2-382a-4d37-989c-1fd23f2335cf.gif)
+
+
+
