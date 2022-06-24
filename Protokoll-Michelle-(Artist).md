@@ -533,5 +533,9 @@ Standing-Animation der Krake beendet. Ist zwar noch nicht ganz perfekt, jedoch b
 ![Kompass23 06](https://user-images.githubusercontent.com/99967950/175353311-3384ccc5-c21d-42db-8cba-cb5169914343.gif)
 ![Sun_clock23 06](https://user-images.githubusercontent.com/99967950/175353325-f14bdcf2-382a-4d37-989c-1fd23f2335cf.gif)
 
+## 24.06
+* Ich arbeite an dem Maya Level weiter, da ich noch auf das Boot und Wasser von Jamey warte. Ich habe die Statue im Tempel, welche als Gegner fungiert, neu gepixelt. Das alte Design war zu kompliziert und nicht gut durchdacht, um daraus eine Seitenansicht für den Battle Screen zu machen. Dieses Design ist jetzt so konzipiert dass, wenn die Statue angreift, diese in die Luft springt und wie in Pokemon ein Erdbeben auslöst. 
+
+![Maya_Statue24 06](https://user-images.githubusercontent.com/99967950/175562125-70298a1a-a544-4cd9-b253-d96888489960.gif)
 
 
