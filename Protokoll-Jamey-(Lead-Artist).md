@@ -63,3 +63,41 @@ Wegend mangelnder Motivation wegen psyschicher Probleme und zum Teil fehlender A
 ![3](https://user-images.githubusercontent.com/103375187/175819095-330a848d-2f3f-40da-b7d4-d7d7f01b7fd6.png)
 ![4](https://user-images.githubusercontent.com/103375187/175819104-66566681-5cdf-492e-8fcf-060abdacf3a1.png)
 
+
+***
+
+
+## 05.05.2022
+* Scribble für das Zeitarmband
+* * Entscheidung zwischen Altmodischen oder Modernen Design
+* Scribble für das Erste Level
+* * Nur der Start
+* * 16:9 
+
+
+![Armband1](https://user-images.githubusercontent.com/103375187/175819292-6122d4c2-8c30-4625-a831-49d64ca94435.png)
+![ÄgyptenScribble2](https://user-images.githubusercontent.com/103375187/175819297-941cb7d8-cf65-428a-8e71-3e210b35633f.png)
+
+
+***
+
+
+## 06.05.2022
+* Scribble der Tileassets
+* Erste Scribble des Ägyptenlevel
+
+
+***
+
+## 08.05.2022
+* Github Aufbereitung
+* * Team-Protokoll einfügen und aktualiseren
+* * Art-Bible Format vorbereiten 
+* Präsentation für Montag vorbereiten
+* * In Github gestellt
+
+***
+
+## 11.05.2022
+* Art-Bible aktualiseren und verbessern
+* Zusammenstellung von Skizzen, Bildern, etc. für die Art-Bible
