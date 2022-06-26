@@ -18,5 +18,5 @@ Wegend mangelnder Motivation wegen psyschicher Probleme und zum Teil fehlender A
 
 
 ![SecurityGuard2](https://user-images.githubusercontent.com/103375187/175818653-2b1b97b0-2679-4ce9-b8d7-93fb9d8a2710.png)
-![Sprite-0001](https://user-images.githubusercontent.com/103375187/175818660-46267005-f436-4f2b-8570-3a3968847825.png)
+![Sprite1](https://user-images.githubusercontent.com/103375187/175818711-87b6d401-6d59-44e1-b2b1-b6a5bee62550.png)
 
