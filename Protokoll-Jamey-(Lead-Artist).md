@@ -40,3 +40,26 @@ Wegend mangelnder Motivation wegen psyschicher Probleme und zum Teil fehlender A
 ![ScribbleTitelbild](https://user-images.githubusercontent.com/103375187/175818915-700aa056-bd35-45bd-98ab-dcaf0c93f761.png)
 ![1](https://user-images.githubusercontent.com/103375187/175818922-284ef3c6-6522-4ba4-8131-c5148004429a.png)
 
+
+***
+
+
+## 02.05.2022
+* Titelbild Background colored
+* * Berge und Steine fertig gemacht
+* * Himmel begonnen
+
+
+![2](https://user-images.githubusercontent.com/103375187/175819016-d31b19ae-e4d4-40dd-977d-de6e79c027f9.png)
+
+
+***
+
+
+## 03.05.2022
+* Titelbild soweit beendet 
+* * Armband fehlt, da Design noch unbestimmt
+
+![3](https://user-images.githubusercontent.com/103375187/175819095-330a848d-2f3f-40da-b7d4-d7d7f01b7fd6.png)
+![4](https://user-images.githubusercontent.com/103375187/175819104-66566681-5cdf-492e-8fcf-060abdacf3a1.png)
+
