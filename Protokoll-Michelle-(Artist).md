@@ -538,4 +538,5 @@ Standing-Animation der Krake beendet. Ist zwar noch nicht ganz perfekt, jedoch b
 
 ![Maya_Statue24 06](https://user-images.githubusercontent.com/99967950/175562125-70298a1a-a544-4cd9-b253-d96888489960.gif)
 
-
+## 27.06
+* Die komplette Story mit Dialogen runtergeschrieben
