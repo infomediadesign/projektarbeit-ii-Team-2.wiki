@@ -560,6 +560,7 @@ Das Kampfsystem selber haben wir immer nur mündlich besprochen, jedoch nie komp
 ***
 
 Custodia Kampfsystem
+
 Beginnt ein Kampf hat der Spieler die Möglichkeit zwischen 4 Aktionen auszuwählen.
 Attack
 Time
