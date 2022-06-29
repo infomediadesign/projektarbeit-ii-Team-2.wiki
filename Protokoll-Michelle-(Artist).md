@@ -552,4 +552,5 @@ Standing-Animation der Krake beendet. Ist zwar noch nicht ganz perfekt, jedoch b
 * Level 1 in Tiled gemacht
 
 ![Screenshot (1431)](https://user-images.githubusercontent.com/99967950/176433882-49fd0b68-cb00-4fa7-a2fb-d93fb6b9cd6a.png)
+![Screenshot (1434)](https://user-images.githubusercontent.com/99967950/176471768-ed512e67-7920-4b8e-a9ef-ef6ddf4505a0.png)
 
