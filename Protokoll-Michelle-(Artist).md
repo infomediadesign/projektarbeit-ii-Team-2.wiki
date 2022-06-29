@@ -554,3 +554,49 @@ Standing-Animation der Krake beendet. Ist zwar noch nicht ganz perfekt, jedoch b
 ![Screenshot (1431)](https://user-images.githubusercontent.com/99967950/176433882-49fd0b68-cb00-4fa7-a2fb-d93fb6b9cd6a.png)
 ![Screenshot (1434)](https://user-images.githubusercontent.com/99967950/176471768-ed512e67-7920-4b8e-a9ef-ef6ddf4505a0.png)
 
+* Kampfsystem Custodia
+Das Kampfsystem selber haben wir immer nur mündlich besprochen, jedoch nie komplett aufgeschrieben. Da wir dies für die Prüfung brauchen, hab ich alles einmal runtergeschrieben
+
+***
+
+Custodia Kampfsystem
+Beginnt ein Kampf hat der Spieler die Möglichkeit zwischen 4 Aktionen auszuwählen.
+Attack
+Time
+Item 	
+Escape
+
+In jeder Runde kann der Spieler nur einer dieser Aktionen ausführen, außer durch bestimmte Bedingungen kann der Spieler zwei Aktionen hintereinander ausführen.
+Wann der Spieler angreifen kann und wann der Gegner angreift, sieht der Spieler an den Uhren.
+Blau = Nemo
+Rot = Gegner
+
+![BlaueUhr-Sheet](https://user-images.githubusercontent.com/99967950/176473209-e259a278-b553-4430-a881-a4fa84aed4a6.png) ![RoteUhr-Sheet](https://user-images.githubusercontent.com/99967950/176473269-310617e1-ae2e-425b-a1f1-ed9d242f8d67.png)
+
+  
+Wenn der Zeiger auf 0 steht, führt der Nemo die Aktion aus, die der Spieler ausgewählt hat, oder der Gegner greift an. 
+Ist der Zeiger auf 3 Uhr, muss Nemo oder der Gegner 3 Aktionen/ Runden aushalten
+Ist der Zeiger auf 6 Uhr, muss Nemo oder der Gegner 2 Aktionen/ Runden aushalten
+Ist der Zeiger auf 9 Uhr, muss Nemo oder der Gegner 1 Aktion/ Runde aushalten
+
+Beispiel: Der Zeiger bei Nemo auf 0 Uhr und der Zeiger beim Gegner auf 9 Uhr. Nachdem Nemo angegriffen hat, bewegt sich der Zeiger vom Gegner auf 0 und dieser führt eine Aktion aus.  
+
+Wenn beide Uhren das gleiche Anzeigen, wird das Würfelsystem entscheiden wer zuerst angreifen kann.
+Der Würfel wird mit dem Glück des Charakters zusammengerechnet. Alle Gegner haben einen Festen Glückswert. Nemo hat ebenso einen festen Glückwert, kann dieses jedoch durch Tränke und Rüstungen verbessern. 
+
+Attack: 
+Der Spieler greift den Gegner an. 
+Der Schaden rechnet sich Attacke (Angreifer) – Verteidigung (Angegriffener) aus. 
+Beispiel: Nemos Attack-Schaden liegt bei 5. Der Gegner hat 2 Verteidigungspunkte. So macht Nemo insgesamt 3 Schaden.
+
+Time: Durch das Zeitarmband hat Nemo die Fähigkeit die Zeit zu Manipulieren. Dabei werden die Zeiger der Uhr manipuliert. Mit der Fähigkeit kann Nemo seine Uhr so manipulieren das er mehrmals angreift oder verursacht das der Gegner nach einem Angriff bei 3 oder 6 Uhr landet. 
+Wie oft Nemo Time einsetzten kann, liegt an der Batterie des Armbandes, welche unter der HP leiste von Nemo zu sehen ist. Ist dieser Verbraucht, kann Nemo im Kampf kein Time mehr einsetzten.
+Die Batterie lädt sich automatisch nach dem Kampf wieder auf.
+
+Item:
+Wie in Allen Rollenspielen öffnet sich mit der Aktion Item sich das Inventar. In diesem befinden sich Tränke die Nemo Heilen oder Batterien, die das Armband wieder auffüllen.
+Escape: 
+Drückt der Spieler Escape, flüchtet Nemo aus dem Kampf. Dies kann der Spieler nur bei Normalen Gegnern und nicht bei Bossen.
+Flüchtet der Spieler aus dem Kampf, verschwindet jedoch nicht der Gegner aus der Map sondern bleibt an seiner Position.
+Versucht der Spieler wieder gegen diesen Gegner zu Kämpfen, sind die HP des Gegners wieder voll aufgefüllt.
+
