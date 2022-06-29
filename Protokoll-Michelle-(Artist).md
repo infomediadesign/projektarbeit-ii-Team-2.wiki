@@ -603,5 +603,9 @@ Flüchtet der Spieler aus dem Kampf, verschwindet jedoch nicht der Gegner aus de
 Versucht der Spieler wieder gegen diesen Gegner zu Kämpfen, sind die HP des Gegners wieder voll aufgefüllt.
 
 ***
+ * Nachdem ich das Schiff von Jamey bekommen habe, konnte ich den Battle Screen für die Wikinger fertig bekommen.
+
+![WikingBattleScreen29 06](https://user-images.githubusercontent.com/99967950/176519298-6d1e5171-cb1f-4e17-8842-1a0882a783fa.gif)
+
 
 
