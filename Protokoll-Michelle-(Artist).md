@@ -540,3 +540,16 @@ Standing-Animation der Krake beendet. Ist zwar noch nicht ganz perfekt, jedoch b
 
 ## 27.06
 * Die komplette Story mit Dialogen runtergeschrieben
+
+## 28.06
+* Den Zeitplay für das Testing erstellt, wird aber nochmal mit der Gruppe besprochen
+* Den Sand umgefärbt, damit wir das Wasser für die Wikinger haben
+
+![Wasser_Animation](https://user-images.githubusercontent.com/99967950/176433701-e1fadde6-0188-4ccf-a3bf-37e3c65340ac.gif)
+
+## 29.06
+* Den Zeitplan mit der Gruppe besprochen
+* Level 1 in Tiled gemacht
+
+![Screenshot (1431)](https://user-images.githubusercontent.com/99967950/176433882-49fd0b68-cb00-4fa7-a2fb-d93fb6b9cd6a.png)
+
