@@ -595,8 +595,12 @@ Die Batterie lädt sich automatisch nach dem Kampf wieder auf.
 
 Item:
 Wie in Allen Rollenspielen öffnet sich mit der Aktion Item sich das Inventar. In diesem befinden sich Tränke die Nemo Heilen oder Batterien, die das Armband wieder auffüllen.
+
 Escape: 
 Drückt der Spieler Escape, flüchtet Nemo aus dem Kampf. Dies kann der Spieler nur bei Normalen Gegnern und nicht bei Bossen.
 Flüchtet der Spieler aus dem Kampf, verschwindet jedoch nicht der Gegner aus der Map sondern bleibt an seiner Position.
 Versucht der Spieler wieder gegen diesen Gegner zu Kämpfen, sind die HP des Gegners wieder voll aufgefüllt.
+
+***
+
 
