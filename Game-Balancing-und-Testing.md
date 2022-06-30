@@ -1,4 +1,6 @@
 **_Unser Team hat über mehrere Wochen hinweg verschiedene Tests geplant. Unter anderem auch mit Testpersonen, die nichts mit dem Spiel zu tun haben, damit können wir Fehler INGAME feststellen, die für unsere Game Devs und Artist nicht offensichtlich ist. _**
+
+
 **_Hier werden wir alles dokumentieren. Zuerst einmal der Testplan für die Wochen. (Siehe PDF oder JPEG)_**
 
 
