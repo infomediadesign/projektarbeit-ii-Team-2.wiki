@@ -607,5 +607,9 @@ Versucht der Spieler wieder gegen diesen Gegner zu Kämpfen, sind die HP des Geg
 
 ![WikingBattleScreen29 06](https://user-images.githubusercontent.com/99967950/176519298-6d1e5171-cb1f-4e17-8842-1a0882a783fa.gif)
 
+## 30.06
+* Den Battlescreen für den Bossfight erstellt und die dazugehörige Krake. Die Krake selber ist zwar nicht der Gegner, da diese schon besiegt wurde. Jedoch steht Callidus die ganze Zeit auf der Krake, weshalb diese ebenso ins Bild gehört.
 
+![Screenshot (1441)](https://user-images.githubusercontent.com/99967950/176724377-31cbbc87-4f32-4bf1-b89a-8c8d7a101237.png)
+![KrakenKörper30 06](https://user-images.githubusercontent.com/99967950/176724467-90080c9a-dee6-4197-9d1e-d786afb2c32b.gif)
 
