@@ -613,3 +613,7 @@ Versucht der Spieler wieder gegen diesen Gegner zu Kämpfen, sind die HP des Geg
 ![Screenshot (1441)](https://user-images.githubusercontent.com/99967950/176724377-31cbbc87-4f32-4bf1-b89a-8c8d7a101237.png)
 ![KrakenKörper30 06](https://user-images.githubusercontent.com/99967950/176724467-90080c9a-dee6-4197-9d1e-d786afb2c32b.gif)
 
+* Da wir uns langsam an das Boss Design von Epanox setzten sollten, habe ich ein paar Skizzen gemacht. Ich habe so lange gebraucht neue zu machen, da ich nicht wusste wie ich ihn gestalten sollte. Wie die erste Skizze der Boss Form von Epanox, wollte ich das Hasenmodell beibehalten. Seine Ohren sollten nicht verschwinden. Jedoch habe ich mich auch an Menschliche Gestalten versucht. Jedoch gefallen mir immer noch die Monster Hasen welche Links oben und unten sind. Ich finde die Kombination zwischen Süß und Grässlich perfekt für Epanox.
+
+![EpanoxBossSkribble](https://user-images.githubusercontent.com/99967950/176763351-effe0491-d736-481c-bd72-06e01f6fdfde.png)
+
