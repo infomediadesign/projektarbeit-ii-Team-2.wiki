@@ -617,3 +617,10 @@ Versucht der Spieler wieder gegen diesen Gegner zu Kämpfen, sind die HP des Geg
 
 ![EpanoxBossSkribble](https://user-images.githubusercontent.com/99967950/176763351-effe0491-d736-481c-bd72-06e01f6fdfde.png)
 
+01.07
+* In der Schlacht von Shiroyama bekämpften sich die Samurai und das Japanische Militär. Somit müssen sich auf dem Schlachtfeld beide Partein befinden. Jedoch werden im Spiel sowohl die Samurai als auch das Militär Nemo angreifen, da die Zeitschatten diese kontrollieren und somit verusachen das Nemo angegriffen wird.
+
+![MilitärAdmiralt1 07](https://user-images.githubusercontent.com/99967950/176884280-0c1b7c93-8dcd-4d47-a3bd-e7c34bbd6886.gif)
+
+![MilitärSoldat1 07](https://user-images.githubusercontent.com/99967950/176884294-d31dac9d-943c-4e12-8eee-7f7ca9b86129.gif)
+
