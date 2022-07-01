@@ -14,6 +14,26 @@
 
 ## 27.06.2022 - 03.07.2022 (Woche 2)
 
+### Dingen die man Testen kann/nicht testen kann
+
+
+**Sicherheit**
+> Spielstand wird in den Game-Files gespeichert
+> * Also keine Registrierung für eine externe Datenbank
+> User muss sich nicht INGAME anmelden
+> Je nach Webseite (bspw. Itch.IO) muss man sich anmelden um den Kauf zu bestätigen 
+> * Wohnort, Name, Email, etc.
+> * Vielleicht kann der Creator von Spielen darauf zugreifen (?)
+> * Externe Datenbanken (?)
+> Wir kriegen/brauchen keine Daten von Usern
+> Sicherheit der privaten Daten ist in der Hinsicht vorhanden, da wir keine Daten sammeln wollen/brauchen
+> Sicherheit gegen Copyright ist nicht vorhanden
+> Wenn unser Spiel runtergeladen wird und weitergegeben wird, können wir das nicht verfolgen, noch verhindern
+> Einfach herunterladen (Wenn frei, dann muss man sich nicht komplett registrieren)
+> Keine Extra Anmeldung nötig
+
+
+
 ### Custodia Kampfsystem
 
 Beginnt ein Kampf hat der Spieler die Möglichkeit zwischen 4 Aktionen auszuwählen. _**Attack Time Item Escape**_
@@ -44,4 +64,7 @@ _Beispiel: Nemos Attack-Schaden liegt bei 5. Der Gegner hat 2 Verteidigungspunkt
 
 
 ![Screenshot 2022-07-01 214147](https://user-images.githubusercontent.com/103375187/176959402-b77c851b-0098-4b11-8136-9cf22724eb6a.jpg)
+
+
+***
 
