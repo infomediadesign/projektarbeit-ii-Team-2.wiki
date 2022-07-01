@@ -20,16 +20,24 @@
 **Sicherheit**
 > Spielstand wird in den Game-Files gespeichert
 > * Also keine Registrierung für eine externe Datenbank
+
 > User muss sich nicht INGAME anmelden
+
 > Je nach Webseite (bspw. Itch.IO) muss man sich anmelden um den Kauf zu bestätigen 
 > * Wohnort, Name, Email, etc.
 > * Vielleicht kann der Creator von Spielen darauf zugreifen (?)
 > * Externe Datenbanken (?)
+
 > Wir kriegen/brauchen keine Daten von Usern
+
 > Sicherheit der privaten Daten ist in der Hinsicht vorhanden, da wir keine Daten sammeln wollen/brauchen
+
 > Sicherheit gegen Copyright ist nicht vorhanden
+
 > Wenn unser Spiel runtergeladen wird und weitergegeben wird, können wir das nicht verfolgen, noch verhindern
+
 > Einfach herunterladen (Wenn frei, dann muss man sich nicht komplett registrieren)
+
 > Keine Extra Anmeldung nötig
 
 
