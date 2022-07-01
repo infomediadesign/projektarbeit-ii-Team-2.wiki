@@ -43,7 +43,10 @@
 
 
 **Übertragbarkeit**
+> Schwierig bis gar nicht auf andere PC-Systeme (Alias Linux, Mac, etc.)
+> * Der Zeit und Skills geschuldet
 
+> Beschränkung NUR auf Windows (XP, Vista 7, 8 oder 10/11 (64bit))
 
 
 ### Custodia Kampfsystem
