@@ -22,6 +22,7 @@ In jeder Runde kann der Spieler nur einer dieser Aktionen ausführen, außer dur
 
 
 ![176473209-e259a278-b553-4430-a881-a4fa84aed4a6](https://user-images.githubusercontent.com/103375187/176958905-685381b7-987b-4796-9e58-f69bae32d0ba.png)
+![176473269-310617e1-ae2e-425b-a1f1-ed9d242f8d67](https://user-images.githubusercontent.com/103375187/176959472-d0cd4d00-cab6-44fe-9cea-23981e1948ae.png)
 
 
 Wenn der Zeiger auf 0 steht, führt der Nemo die Aktion aus, die der Spieler ausgewählt hat, oder der Gegner greift an. Ist der Zeiger auf 3 Uhr, muss Nemo oder der Gegner 3 Aktionen/ Runden aushalten Ist der Zeiger auf 6 Uhr, muss Nemo oder der Gegner 2 Aktionen/ Runden aushalten Ist der Zeiger auf 9 Uhr, muss Nemo oder der Gegner 1 Aktion/ Runde aushalten
