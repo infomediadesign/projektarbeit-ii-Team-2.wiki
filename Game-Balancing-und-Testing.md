@@ -58,6 +58,13 @@
 > Nur das Windows Betriebssystem wird funktionieren
 
 
+**Performance Efficiency**
+> Arbeitsspeicher: 2GB RAM
+
+> Grafik: 128MB
+
+> Speicherplatz: 200MB verfügbarer Speicherplatz
+
 ***
 
 
