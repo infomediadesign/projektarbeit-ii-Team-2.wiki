@@ -49,6 +49,18 @@
 > Beschränkung NUR auf Windows (XP, Vista 7, 8 oder 10/11 (64bit))
 
 
+**Kompatibilität**
+> Nur auf Windowsgeräten (Siehe Übertragbarkeit)
+> * Alias nur PC und deren Grafikkarten
+
+> ()Excel Downloadfile (Siehe Programmierer Dokument)
+
+> Nur das Windows Betriebssystem wird funktionieren
+
+
+***
+
+
 ### Custodia Kampfsystem
 
 Beginnt ein Kampf hat der Spieler die Möglichkeit zwischen 4 Aktionen auszuwählen. _**Attack Time Item Escape**_
