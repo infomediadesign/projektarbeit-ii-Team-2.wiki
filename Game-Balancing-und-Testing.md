@@ -14,8 +14,6 @@
 
 ## 27.06.2022 - 03.07.2022 (Woche 2)
 
-### Dingen die man Testen kann/nicht testen kann
-
 
 **Sicherheit**
 > Spielstand wird in den Game-Files gespeichert
