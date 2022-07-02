@@ -154,3 +154,120 @@ Pause zur Verschuldung meiner Mental Health
 * * * Stichpunktartig runter gebrochen
 * * * Wände und Böden des Pyramiden Levels analysiert
 * * * * Verbesserungen werden benötigt!
+
+***
+
+## 15.06.2022
+* Treffen mit Michelle (Artist) in VR-Lab
+* * Wände und Böden verbessert (Punkt von Dienstag)
+* * Docs kontrolliert und Fehler ausgebessert
+
+***
+
+## 16.06.2022
+* Artist Team treffen
+* * Nachkontrolle von Dokumenten
+* * Tile Atlas erstellen
+* * Githubpflege
+
+***
+
+## 17.06.2022
+* Mit Artist Michelle Githubpflege betrieben
+* * Ausbessern von Fehlern für die Prüfung
+* * Angefangen ein Dokument für die Prüfung zu erstellen
+* * * Für Sicherheit und Veranschaulichung
+
+***
+
+## 18.06.2022
+* Lead-Progammierer Görkem beim Ausbessern des Prototypen geholfen
+* Dokument von Level und Content fertiggestellt
+* Präsentation Vorbereitung für Montag
+
+***
+
+## 19.06.2022
+* Alle Dokumente/Tilesets/etc. kontrolliert wegen Prüfungsabgabe
+* Präsentationsfertigstellung für Montag (Publisher Pitch)
+
+***
+
+## 21.06.2022
+* Artist Treffen, erste Besprechung wann Tilesets fertig sein sollten
+* * Siehe Planung Tiles in One Note
+* * * Datum (Wochen) festgelegt
+* * Aufgaben an Artist und Game Designer weitergegeben
+
+***
+
+## 23.06.2022
+* Artist Treffen
+* Inspirationen weitergegeben
+* * Siehe Discord
+* Art Team soll fertig werden, wenn es an den Programmierern scheitert sollte, ist das Artist Team bereit zu helfen
+
+***
+
+## 24.06.2022
+* Pyramiden Tilesets komplett Verbesserung
+* * Perspektiven verbessert (alias Vase)
+
+***
+
+## 26.06.2022
+* Pyramiden Tilesets in Tiled eingefügt
+* * Weitergegeben an die Programmierer und Artist Michelle
+* Erste Skizze für Wikinger-Schiff
+* * Inspiriert bei 2 Pixel-Art Schiffen
+
+
+<img width="206" alt="Shep" src="https://user-images.githubusercontent.com/103375187/177015705-dab79695-8570-470c-ac4f-b637ff56e756.png">
+
+
+***
+
+## 27.06.2022
+* Planung des Tilesets für das Wikinger Schiff
+* * 6x32 Pixel
+* Dokumente kontrollieren
+* * Script geschrieben von Michelle
+
+***
+
+## 29.06.2022
+* Start von Pixeln des Wikinger Schiff
+* * Beendet
+
+![Meh](https://user-images.githubusercontent.com/103375187/177015764-62c692f0-25a9-4473-8289-f54076486480.png)
+
+***
+
+## 30.06.2022
+* Zusammenstellung des Game Testing und Balancing Plan
+* * Siehe Page Game Testing und Balancing
+* Wasser Animation begonnen (Test)
+* * Verbesserung noch nötig damit es flüßiger ist
+
+
+![Wasser_Animation_Test](https://user-images.githubusercontent.com/103375187/177015791-e70e48e3-42cd-4103-b616-59188fa2b53f.gif)
+
+***
+
+## 01.07.2022
+* Githubpflege
+* * Game Testing und Balancing Einarbeitung der ersten Ergebnisse/Erkenntnisse
+* Steine für das Wikinger-Level begonnen zu skizzieren
+* * Felsen die asu dem Wasser ragen
+* * Spieler muss denen ausweichen
+* * ver. Varianten
+
+***
+
+## 02.07.2022
+* Githubpflege
+* * Protokoll aktualsieren
+* Erster Test durchgeführt mit einem Tester
+* * Testergebnisse in Game Balancing und Testing
+* Game Test Sheet in InDesign erstellt
+* * Inspiriert anhand dem Test von Montag
