@@ -101,3 +101,56 @@ Wegend mangelnder Motivation wegen psyschicher Probleme und zum Teil fehlender A
 ## 11.05.2022
 * Art-Bible aktualiseren und verbessern
 * Zusammenstellung von Skizzen, Bildern, etc. für die Art-Bible
+
+
+***
+
+## 12.05.2022
+* Erster Prototype für das 1 Level (Ägypten)
+* * Erste Verbesserungen
+* * * Mehr Steinvariationen
+* * * Weg Tiles
+* * * Etc.
+
+
+***
+
+Woche der Artbible 
+* Als Lead-Artist habe ich das komplette Layout der Artbible übernommen + meinem Inhalt
+
+
+***
+
+## 19.05.2022
+* Verbesserung der Assets von Mika
+* Bearbeitung der Tiles für Ägypten
+
+***
+
+Pause zur Verschuldung meiner Mental Health
+
+***
+
+## 24.05.2022
+* Leader gibt Artist eine weitere Liste zum Ausbessern von Tiles und Assets
+* Dokumente von Game Designer Mika verbessert und abgeändert
+* Bestimmung was Nemo kann (Alias Skilltree)
+
+***
+
+Pause zur Verschuldung meiner Mental Health
+
+***
+
+## 13.06.2022
+* Stats für Nemo bestimmen
+* * An Artist Michelle weitergegeben für ihre Vorarbeit an Dokument
+
+***
+
+## 14.06.2022
+* Level und Content Design Doc überarbeitet
+* * Leveldramatugien und Abfolge definiert
+* * * Stichpunktartig runter gebrochen
+* * * Wände und Böden des Pyramiden Levels analysiert
+* * * * Verbesserungen werden benötigt!
