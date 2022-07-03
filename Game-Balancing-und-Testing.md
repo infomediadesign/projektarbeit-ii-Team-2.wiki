@@ -111,3 +111,15 @@ _Beispiel: Nemos Attack-Schaden liegt bei 5. Der Gegner hat 2 Verteidigungspunkt
 
 ***
 
+
+### Test 02.07.2022
+Vision Statement, Unique Selling Point, Weitere Informationen zur Story, Narrative (Script)
+
+
+Informationen zum Tester:
+> First Name: Ryn
+> Age: 21
+> Bartle Test: Explorer
+
+![image](https://user-images.githubusercontent.com/103375187/177044082-5409a509-8089-4b95-b490-cbb9adc64b29.png)
+
