@@ -617,10 +617,15 @@ Versucht der Spieler wieder gegen diesen Gegner zu Kämpfen, sind die HP des Geg
 
 ![EpanoxBossSkribble](https://user-images.githubusercontent.com/99967950/176763351-effe0491-d736-481c-bd72-06e01f6fdfde.png)
 
-01.07
+## 01.07
 * In der Schlacht von Shiroyama bekämpften sich die Samurai und das Japanische Militär. Somit müssen sich auf dem Schlachtfeld beide Partein befinden. Jedoch werden im Spiel sowohl die Samurai als auch das Militär Nemo angreifen, da die Zeitschatten diese kontrollieren und somit verusachen das Nemo angegriffen wird.
 
 Es gibt zwei Designs der Soldaten. Der Admiral mit dem rotem Band und der normale Soldat mit dem Weißen Band. Im Spiel selber werden diese jedoch gleichstark sein um Zeit zu sparen. 
 
 ![MilitärAdmiralt1 07](https://user-images.githubusercontent.com/99967950/176884280-0c1b7c93-8dcd-4d47-a3bd-e7c34bbd6886.gif) ![MilitärSoldat1 07](https://user-images.githubusercontent.com/99967950/176884294-d31dac9d-943c-4e12-8eee-7f7ca9b86129.gif)
+
+## 02.07
+* Ich habe die Samurai neu gestaltet da ich durch eine weitere Internetrecherche erkannt habe, dass die Samurai in dieser Schlacht nicht eine Rüstung trugen sondern Farbenfrohe ähnliche Kimonos.
+![SamuraiKorrekt2 7](https://user-images.githubusercontent.com/99967950/177043513-e728abc1-b5a6-4ee5-974b-39689233684e.gif)
+
 
