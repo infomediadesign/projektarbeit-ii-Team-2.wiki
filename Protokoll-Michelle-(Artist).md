@@ -641,7 +641,7 @@ Es gibt zwei Designs der Soldaten. Der Admiral mit dem rotem Band und der normal
 ![Fliegende Pfeile2 7](https://user-images.githubusercontent.com/99967950/177043656-d148a910-b7b9-4776-b26e-3d9aea3e1771.gif)
 
 
-03.07
+## 03.07
 * Die Skizze von Epanox-Boss habe ich in Pixel umgewandelt und Animiert, nachdem ich Zuspruch zur Skizze bekommen habe. Es ist jedoch noch nicht fertig da Schatten usw. noch fehlen.
 
 ![Epanox_Battle3 7](https://user-images.githubusercontent.com/99967950/177043707-aa4229e8-30a6-4897-8cc3-188da9b4b022.gif)
