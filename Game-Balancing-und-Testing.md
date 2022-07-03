@@ -190,3 +190,51 @@ _Der Tester wird nun von Level zu Level schreiten. Dieser wird pro Level eine Be
 
 
 **2 Level - Wikinger Script 2 (Schiff)**
+> Gute Einführung in die Welt. Andere Game-Mechanik zu den Pyramide, guter Eindruck. Tester empfindet es als was "anderes".
+
+> Überraschende Vorstellung des ersten Trio-Mitglied (Callidus). Durch sein Verhalten ist die Neugierde geweckt, wie die anderen des Trios sind. Tester stellt sich die Frage warum Callidus so aussieht, bspw. warum trägt er ein Laborkittel? Wieso kennt er Nemo? Woher hat Callidus das Wissen? Offene Frage kommen auf
+
+> Tester mag den Umschwung, dass Callidus die Krake tötet, obwohl es ihn aufregt, da er Energie in den Kampf gesteckt hat und es am Ende unnütz war....
+
+> Tester nimmt Callidus Charakter direkt als energisch und laut wahr. Findet ihn nervig auf eine gute Weise.
+
+> Mechaniken mit den Ausweichen der Felsen werden positiv aufgenommen, da das Risiko besteht, das Schiff zu zerstören.
+
+**3 Level - Maya Script 3**
+> Gutes Erwachen in dem Tempel. Tester mag, dass Nemo Hintergrundcharakter bekommt durch das Wissen der Mayatempel (alias Character Development).
+
+> Tester mag den Nutzen der Fallen, da es die Lebensanzeige beeinflusst und später im Kampf dadurch zu dem Risiko kommen kann, dass man früher stirbt, wenn keine Health Potions mehr vorhanden sind. 
+
+> Der Charakter Segnis kommt gut beim Tester an, weil er sehr anders ist zu Callidus, vor allem durch die Kennenlern-Scene. Callidus wurde eher groß und mächtig dargestellt, durch das töten der Riesenkrake und Segnis ist ein komplettes Gegenteil, da er hinter dem Podest schläft.
+
+> Der Charakter Segnis wird wie von den Game Devs. erwartet gut erkannt. Ein sehr schläfriger Typ, der nur schnell seine Arbeit machen will.
+
+> Das Character Development gibt mehr Einblick auf das Trio, Tester ist nun noch mehr aufgeregt wie der letzte Gegner sein wird.
+
+**4 Level - Japan Script 4**
+> Hier ist das Interesse des Testers am größten, da dieses Spiel-Scenario direkt in einem historischen Ereignis stattfindet und nicht nur in einer Epoche/Zeit/Welt.
+
+> Mechanik von den Pfeilen die vom Himmel regnen, ist sehr gut, da der Tester es mag herausgefordert zu werden wie im Maya Tempel, da auch hier wieder Nemos Leben auf dem Spiel steht.
+
+> Plot Development (Story) wie die Zeitschatten nun offensichtlich Menchen kontrollieren können, spiegelt dem Tester die Macht dieser Wesen wieder. Die Testperson ist sehr angetan davon.
+
+> Tester lernt Gravis kennen und erkennt auch direkt seinen ernsten und dramatischen Charakter. Gravis gibt dem Spieler direkt einen Denkanstoß von den Dingen, die dieser durchgehend getan hat (alias Butterfly-Effect).
+
+> Durch die Interaktion zwischen Gravis und Epanox, wird der Tester verunsichert. Außerdem bekommt der Tester größeres Interesse an Epanox, da es hier zu einem Einblick in seine Vergangenheit kommt und Epanox einen durchgehend im dunklen tappen ließ.
+
+> Das weitere Character Development von Nemo gibt dem Tester Hoffnung, dass dieser Nachhause kommt und weitere Freundschaften schließt, da Epanox ihn als Freund bezeichnet.
+
+**5 Level - Zukunft Script 5 (Letztes Level)**
+> Tester ist schockiert, wie die Geschichte sich gewendet hat. Die Verunsicherung zwischen Gravis und Epanox hatte dem Tester von einige Zweifel hinterlassen, jedoch hatte dieser die Veränderung der Geschichte nicht vorausgesehen. 
+
+> Set-Up wurde gelobt, von der Idee die alten Tiles in das neue Setting einzubauen. 
+
+> Die neue Form von Epanox führte dazu, dass der Tester Epanox direkt nicht erkannt hat.
+
+> Das Story Development ist sehr überraschend und aufregend auf den Tester, er sympathisiert nun für das Trio.
+
+> Ende wurde gut aufgenommen. Der Tester denkt, dass Spieler sich vielleicht dann die Frage stellt, ob alles nur ein Traum war.
+
+
+> Am ende konnte der Tester sagen, dass Nemo ein Niemand war, der sich alleine gefühlt hat. Durch die Story gab es einen guten Turn-around von nemo, vor allem zu sehen an den letzten Worten von Nemo zu Epanox.
+> _"Nemo came out of the shell, they not gonna be the same person."_
