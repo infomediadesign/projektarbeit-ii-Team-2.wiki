@@ -118,8 +118,15 @@ Vision Statement, Unique Selling Point, Weitere Informationen zur Story, Narrati
 
 Informationen zum Tester:
 > First Name: Ryn
+
 > Age: 21
+
 > Bartle Test: Explorer
 
 ![image](https://user-images.githubusercontent.com/103375187/177044082-5409a509-8089-4b95-b490-cbb9adc64b29.png)
 
+
+**Gedanken zum Vision Statement:**
+
+Testperson mag es. Ist interessiert durch den Vergleich zu _"Pokemon"_.
+Kindheit wird durch Pokemon angesprochen. Durch den Explorer Part im Tester ist er interessiert an den historischen Ereignissen im Spiel. Er findet das Vision Statement einfach zu verstehen, er weiß worauf er sich einlässt. _"I Know what i'm getting"_
