@@ -14,6 +14,16 @@
 
 ## 27.06.2022 - 03.07.2022 (Woche 2)
 
+Erste Test mit Testern am Montag den 27.06.2022
+Ergebnisse:
+
+
+![Test_Amelie](https://user-images.githubusercontent.com/103375187/177043019-cdc30ef9-a31a-4fb3-96c8-1f9d62c73864.jpg)
+![Test_Lucas](https://user-images.githubusercontent.com/103375187/177043022-7f54a500-1592-43b4-991d-faf35431e480.jpg)
+
+
+***
+
 
 **Sicherheit**
 > Spielstand wird in den Game-Files gespeichert
