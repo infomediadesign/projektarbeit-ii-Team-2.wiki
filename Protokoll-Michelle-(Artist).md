@@ -626,6 +626,24 @@ Es gibt zwei Designs der Soldaten. Der Admiral mit dem rotem Band und der normal
 
 ## 02.07
 * Ich habe die Samurai neu gestaltet da ich durch eine weitere Internetrecherche erkannt habe, dass die Samurai in dieser Schlacht nicht eine Rüstung trugen sondern Farbenfrohe ähnliche Kimonos.
+
 ![SamuraiKorrekt2 7](https://user-images.githubusercontent.com/99967950/177043513-e728abc1-b5a6-4ee5-974b-39689233684e.gif)
+
+
+* Ebenso habe ich das Zeitportal gepixelt, in welches Nemo hineinlaufen muss, um in das nächste Level zu kommen.
+
+![Zeitportal2 07](https://user-images.githubusercontent.com/99967950/177043582-828dcfad-5b18-4121-969e-1af1e119b898.gif)
+
+* Für das Maya Level habe ich einen Wandschmuck ausprobiert und fliegende Pfeile Animiert. Diese werden so jedoch nicht ins Spiel kommen, sondern sind nur zum Testen da.
+
+![Wandschmuck](https://user-images.githubusercontent.com/99967950/177043644-93deeaeb-9908-4a71-a982-f82b9cfd61ff.png)
+
+![Fliegende Pfeile2 7](https://user-images.githubusercontent.com/99967950/177043656-d148a910-b7b9-4776-b26e-3d9aea3e1771.gif)
+
+
+03.07
+* Die Skizze von Epanox-Boss habe ich in Pixel umgewandelt und Animiert, nachdem ich Zuspruch zur Skizze bekommen habe. Es ist jedoch noch nicht fertig da Schatten usw. noch fehlen.
+
+![Epanox_Battle3 7](https://user-images.githubusercontent.com/99967950/177043707-aa4229e8-30a6-4897-8cc3-188da9b4b022.gif)
 
 
