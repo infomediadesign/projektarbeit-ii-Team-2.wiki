@@ -112,8 +112,8 @@ _Beispiel: Nemos Attack-Schaden liegt bei 5. Der Gegner hat 2 Verteidigungspunkt
 ***
 
 
-### Test 02.07.2022
-Vision Statement, Unique Selling Point, Weitere Informationen zur Story, Narrative (Script)
+## Test 02.07.2022
+### Vision Statement, Unique Selling Point, Weitere Informationen zur Story, Narrative (Script)
 
 
 Informationen zum Tester:
@@ -150,7 +150,7 @@ _"Du bist ein Zeitreisender, gefangen in der Vergangenheit auf der Suche nach ei
 **Gedanken zum unique Selling Point:**
 > Erster Gedanke: "That is interesting to me, because it is unique and that is what i like / It is a Subject i enjoy" Durch das Interesse an historischen Elementen
 
-Frage gestellt ob der Tester Interesse hat es zu kaufen:
+**Frage gestellt ob der Tester Interesse hat es zu kaufen:**
 > Das Interesse es zu kaufen besteht. "Character seem interesting" Fragt sich selbst direkt Dinge zur Story. Bspw. Wie kommt Nemo zurück in seine Welt?
 
 > Selling Point Beschreibung weckt Neugier an der Geschichte INNERHALB des Games.
@@ -159,4 +159,34 @@ Frage gestellt ob der Tester Interesse hat es zu kaufen:
 
 
 **Reaktion auf die weiteren Informationen zu dem Game:**
+> Keyfeatures werden hier heraus genommen und die Testperson ist nun mehr interessiert, da Informationen herausgepickt werden, um das Game tiefer zu beschreiben. Bspw.: Es ist ein Single-Player
 
+> Durch die weitere Beschreibung des Games, kann der Spieler eine größere Sympathie entwickeln, da hier genauer beschrieben wird was im Game vorkommt.
+
+
+
+***
+
+
+### Script
+
+_Der Tester wird nun von Level zu Level schreiten. Dieser wird pro Level eine Beschreibung seiner Gedanken und Meinung wiedergeben. Das Script wurde bereit gelegt von Michelle (Artist, Writer)_
+
+
+**Story Anfang:**
+> Der Anfang weckt Neugier beim Tester, vor allem da Epanox (ein Unbekannter) der Testperson ins Auge springt, da er direkt als Begleiter implementiert.
+
+> Tester fände eine Anfangsanimation schön, da der Spieler nur mit Dialogbox zu Beginn interagiert. Bspw.: Dass man Nemo durch das Labor laufen sieht
+
+
+**1 level - Ägypten Script 1 (Tutorial Level)**
+> Tester sympathisiert mit Epanox, da er ihn an Bill Cipher von Gravity Falls erinnert, durch seine Sprache und Humor. Außerdem erinnert Epanox ihn auch an Wheatly von Portal, durch seine sneacky sarkastischen Charakter.
+
+> Die Steuerung-Erklärung ist sehr gut in den Dialog verpackt. Generell empfindet der Tester die Menge von Dialogen gut, nicht zu viel und der Humor empfindet der Tester entspannt und lustig.
+
+> Diese Testperson möchte gern ein Tutorial wie unseres haben, da er Spiele kennt in dem man einfach rein geworfen wird mit wenig Anleitung. 
+
+> Informationen und Lore von Gegner wurden gut in Dialogen eingebaut. Bspw.: Tester findet es gut, dass erklärt wird warum die Mumien sich bewegen können, durch die Zeitschatten
+
+
+**2 Level - Wikinger Script 2 (Schiff)**
