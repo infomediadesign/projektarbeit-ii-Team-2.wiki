@@ -130,3 +130,17 @@ Informationen zum Tester:
 
 Testperson mag es. Ist interessiert durch den Vergleich zu _"Pokemon"_.
 Kindheit wird durch Pokemon angesprochen. Durch den Explorer Part im Tester ist er interessiert an den historischen Ereignissen im Spiel. Er findet das Vision Statement einfach zu verstehen, er weiß worauf er sich einlässt. _"I Know what i'm getting"_
+
+
+**Gedanken zum unique Selling Point:**
+
+Wir haben dem Tester ein Scenario beschrieben.
+
+Der Tester geht in einen Gamestop (generell ein Laden, in dem man Games kaufen kann) und findet die Spielebox mit unserem Spiel. Darauf zu sehen ist das Custodia Cover Bild (gezeichnet von unserem Lead Artist Jamey) und der Beschreibung zu unserem Unique Selling Point + weitere Informationen.
+
+
+Rücken der Spielebox:
+
+_"Entdecke uralte Welten. Tauche ein in die noch lebende historische Welt, löse Rätsel und bekämpfe uralte Monster der alten Zeit in geschichtlichen Umgebungen. Erforsche die dunkle Welt um dich herum und begegne den Bossen der Vergangenheit. Besiege sie und nimm ihre Beute deines Sieges mit, um zurück in deine Zeit zu reisen. All das verpackt in einer interessanten Geschichte, in der du die Rolle von Nemo, den unbekannten Helden einnimmst und Gegenstände der Zeit einsammelst, die dir helfen in deine Welt zurückzukeheren."_
+
+_"Du bist ein Zeitreisender, gefangen in der Vergangenheit auf der Suche nach einem Weg um in die Zukunft zu reisen, dort wanderst du durch uralten Dungeons voller Monster und Fallen.Sammelst Ausrüstung und Items, um zu überleben, kämpfst gegen Monster, lüftest verborgene Geheimnisse und erkundest eine längst vergangene Welt in einem Single-Player-Abenteuer."_
