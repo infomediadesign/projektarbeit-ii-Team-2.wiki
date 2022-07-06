@@ -646,4 +646,32 @@ Es gibt zwei Designs der Soldaten. Der Admiral mit dem rotem Band und der normal
 
 ![Epanox_Battle3 7](https://user-images.githubusercontent.com/99967950/177043707-aa4229e8-30a6-4897-8cc3-188da9b4b022.gif)
 
+## 04.07
+* Mit dem letzten Gespräch mit Christoph hat sich herausgestellt, dass wir nicht mehr die Maya, Japan und Zukunft Pixeln müssen. Im Team haben wir dann entschieden, Ägypten weiter zu verbessern und das Wikinger Level schöner zu gestalten, da wir nun mehr Zeit dafür haben. Dabei wollen wir in dieser Woche mit dem meisten fertig werden und haben uns erstmal darauf geeinigt, was wir verbessern wollen.
+
+Meine Aufgaben für Ägypten:
+> Gegner schöner Gestalten wenn Notwendig -> Aufjedenfall Mumie
+> Schatztruhe zum Environment gestalten. Wir haben nun die Zeit für jedes Level eine eigene Schatztruhe zu gestalten.
+> Der Sandweg, welcher in die Pyramide führt verbessern
+
+Meine Aufgaben für Wikinger:
+> Wasseranimation von Jamey verbessern
+> Schatzkisten erstellen die aussehen wie Fässer, welche im Wasser treiben. 
+> Kraken Körper verbessern
+
+* Begonnen habe ich mit der Schatztruhe. Die Funktion das die verschlossene Truhe Rot aufleuchtet und wenn sie offen Grün, habe ich beibehalten.
+
+![Schatztruhe_Ägypten04 07](https://user-images.githubusercontent.com/99967950/177626605-e7eb9f00-a3e5-48b8-b7dc-b1bf2c0df384.gif)
+
+
+## 05.07
+* Teambesprechung mit Jamey
+* Testflow Diagramme auf Word runtergeschrieben und dem Team geschickt
+* Mumien Animation neu gemacht. Dabei ist sie 1 Pixel Dicker geworden, damit die Beinbewegungen besser aussehen. Beim nächsten Mal versuche ich jedoch, sie wieder Schlanker zu gestalten.
+
+![MumieNew05 07](https://user-images.githubusercontent.com/99967950/177627118-f5c438bd-6233-491a-a2c5-3c49d0755b51.gif)
+
+
+## 06.07
+
 
