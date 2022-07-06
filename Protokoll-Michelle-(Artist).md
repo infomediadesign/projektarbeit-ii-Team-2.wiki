@@ -650,14 +650,14 @@ Es gibt zwei Designs der Soldaten. Der Admiral mit dem rotem Band und der normal
 * Mit dem letzten Gespräch mit Christoph hat sich herausgestellt, dass wir nicht mehr die Maya, Japan und Zukunft Pixeln müssen. Im Team haben wir dann entschieden, Ägypten weiter zu verbessern und das Wikinger Level schöner zu gestalten, da wir nun mehr Zeit dafür haben. Dabei wollen wir in dieser Woche mit dem meisten fertig werden und haben uns erstmal darauf geeinigt, was wir verbessern wollen.
 
 Meine Aufgaben für Ägypten:
-> Gegner schöner Gestalten wenn Notwendig -> Aufjedenfall Mumie
-> Schatztruhe zum Environment gestalten. Wir haben nun die Zeit für jedes Level eine eigene Schatztruhe zu gestalten.
-> Der Sandweg, welcher in die Pyramide führt verbessern
+* Gegner schöner Gestalten wenn Notwendig -> Aufjedenfall Mumie
+* Schatztruhe zum Environment gestalten. Wir haben nun die Zeit für jedes Level eine eigene Schatztruhe zu gestalten.
+* Der Sandweg, welcher in die Pyramide führt verbessern
 
 Meine Aufgaben für Wikinger:
-> Wasseranimation von Jamey verbessern
-> Schatzkisten erstellen die aussehen wie Fässer, welche im Wasser treiben. 
-> Kraken Körper verbessern
+* Wasseranimation von Jamey verbessern
+* Schatzkisten erstellen die aussehen wie Fässer, welche im Wasser treiben.
+* Kraken Körper verbessern
 
 * Begonnen habe ich mit der Schatztruhe. Die Funktion das die verschlossene Truhe Rot aufleuchtet und wenn sie offen Grün, habe ich beibehalten.
 
@@ -673,5 +673,32 @@ Meine Aufgaben für Wikinger:
 
 
 ## 06.07
+* Nick den Pyramiden Eingang neu in Tiled geschickt. Es gab wieder ein paar Probleme und wir haben versucht dies zu lösen. Dabei habe ich ihm den Eingang in mehrern Ebenen gepixelt, mit Hintergrund, Objekte, Collision. Das war nämlich mein Fehler, da ich daran nicht beim ersten Mal daran gedacht habe. 
 
+![Screenshot (1499)](https://user-images.githubusercontent.com/99967950/177629220-83da2abd-5cd4-4956-aaec-27a6e1ce88e1.png)
+
+
+* Neuen Weg in die Pyramide gepixelt. Dabei wollen wir Steinsandkacheln nehmen, welcher schöner aussieht, als den Sand der in der Wüste ist, nur dunkler.
+
+![Screenshot (1465)](https://user-images.githubusercontent.com/99967950/177629280-8637ffb2-38af-45e0-b865-2eda04629805.png)
+
+* Verworfen
+
+![Screenshot (1468)](https://user-images.githubusercontent.com/99967950/177629328-e0714d2f-dc17-42c4-b020-d09285e5249c.png)
+
+* An der Wasseranimation gearbeitet. Jamey wollte, dass das Wasser von oben nach unten läuft, da das Schiff auch nur nach oben geht. Jedoch sahen die Animationen immer so aus, als würden sie am einem Stand abprallen und wieder zurück gehen. Durch das weitere Recherchieren von Pixel Wasser in Pokemon spielen, habe ich herausgefunden, das in jedem Pokemon spiel die Wellen seitlich gehen und nie von vorne nach Hinten (Außer Standanimationen). Durch diese Erkennung haben wir uns entschieden, dass das Wasser von der Seite läuft.
+
+![Screenshot (1488)](https://user-images.githubusercontent.com/99967950/177629372-2fb346a1-729a-4856-96fc-fab4d21d836a.png)
+
+* Verworfen
+
+![Screenshot (1487)](https://user-images.githubusercontent.com/99967950/177629413-5af07b20-0fd3-4326-a2ef-0c5ca3a4e06c.png)
+
+
+* Fässer für die Wikinger gepixelt.
+
+![Asset_Fass](https://user-images.githubusercontent.com/99967950/177629574-4ac10b4b-bb0d-483f-b80e-d1e87c1d8bf6.png)
+
+
+![Asset_Fass2](https://user-images.githubusercontent.com/99967950/177629595-2477b367-6d24-403c-889a-dab36c2462e5.png)
 
