@@ -238,3 +238,20 @@ _Der Tester wird nun von Level zu Level schreiten. Dieser wird pro Level eine Be
 
 > Am ende konnte der Tester sagen, dass Nemo ein Niemand war, der sich alleine gefühlt hat. Durch die Story gab es einen guten Turn-around von nemo, vor allem zu sehen an den letzten Worten von Nemo zu Epanox.
 > _"Nemo came out of the shell, they not gonna be the same person."_
+
+
+
+
+## 08.07.2022
+* Erstellung von Testkombinationstabellen, Test Trees, Test Flow Diagrammen
+
+### Testkombinationstabellen
+
+### Test Trees
+
+![Screenshot (1506)](https://user-images.githubusercontent.com/99967950/178048802-9ef79a79-b066-4ff1-ad05-c195e3c7320f.png)
+
+![Screenshot (1505)](https://user-images.githubusercontent.com/99967950/178048826-9a1eb507-dd76-4fbf-af1c-5c3e666d3cef.png)
+
+
+### Test Flow Diagrammen
