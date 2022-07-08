@@ -242,7 +242,7 @@ _Der Tester wird nun von Level zu Level schreiten. Dieser wird pro Level eine Be
 
 
 
-## 04.07.2022 - 10.07.2022
+## 04.07.2022 - 10.07.2022 (Woche 3)
 * Erstellung von Testkombinationstabellen, Test Trees, Test Flow Diagrammen
 
 ### Testkombinationstabellen
