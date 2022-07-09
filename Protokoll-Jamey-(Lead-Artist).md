@@ -271,3 +271,53 @@ Pause zur Verschuldung meiner Mental Health
 * * Testergebnisse in Game Balancing und Testing
 * Game Test Sheet in InDesign erstellt
 * * Inspiriert anhand dem Test von Montag
+
+
+***
+
+## 04.07.2022
+* Doc. aufbereitung
+* * Fragebogen erstellt und verbessert
+
+
+***
+
+## 05.07.2022
+* Säulen für das Pyramiden-Level verbessert
+* * Hyroglyphen heraus gesucht
+
+![Säule1](https://user-images.githubusercontent.com/103375187/178116240-1d3563ed-1cb3-419e-9f30-0e6458154e77.png)
+![Säule3](https://user-images.githubusercontent.com/103375187/178116243-f72212c7-0125-47e3-8c9e-4e97e17440d4.png)
+
+* Sand für das Pyramiden-Level bearbeitet
+* * Wird sich nicht mehr bewegen 
+
+![Sand](https://user-images.githubusercontent.com/103375187/178116281-4318ca6e-0cc9-447c-b9e3-064a715e60d5.png)
+
+
+***
+
+## 06.07.2022
+* Steine für das Wikinger-Level begonnen
+
+
+![Stein4](https://user-images.githubusercontent.com/103375187/178116329-34f594e2-ec50-4bbf-8e86-dbbccc5f040f.png)
+![Stein2](https://user-images.githubusercontent.com/103375187/178116333-0309df95-98e9-4fd0-b555-ad0fb4d41d02.png)
+
+
+***
+
+## 07.07.2022
+* Vorbereitung für das 1. Game Testing am 07.07.2022
+* * Doc. gedruckt, Game-Demo getestet, Ablauf geplant
+* Fertige bearbeitung der Säulen
+* Kampfsystem mit Michelle bearbeitet und berechnet
+* Kurze Besprechung mit den Programmierern
+
+***
+
+## 08.07.2022
+* 1. Game Testing durchgeführt
+* * 4 Tester (Auswertung folgt)
+* Ausarbeitung der Flow-Charts, etc. angefangen
+* Moderation für das erste 
