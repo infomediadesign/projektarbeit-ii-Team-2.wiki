@@ -721,6 +721,8 @@ Meine Aufgaben für Wikinger:
 
 * Wasser für die Wikinger Fertig gemacht
 
+![WasserAnimationen09 07](https://user-images.githubusercontent.com/99967950/178111740-31efbec6-8e8f-430a-8f49-a1fb9f0c835e.gif)
+
 * Im Wikingerlevel sind Schatztruhen in Form von Fässern, welche im Wasser treiben. Ich habe mit dem größten Fass verschiedene Animationen im Wasser versucht, indenen Wasser ans Fass knallen. Alles sah jedoch komisch aus und nach einem Gespräch mit Jamey haben wir uns überlegt die Wellen um das Fass aussehen zu lassen, wie bei ihren Steinen.
 
 ![FassMITWasser09 07](https://user-images.githubusercontent.com/99967950/178111476-26a0868d-6d0d-47bb-8d43-68b0b4d148bd.gif)
