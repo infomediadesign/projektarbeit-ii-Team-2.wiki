@@ -710,5 +710,29 @@ Meine Aufgaben für Wikinger:
 
 ## 09. 07
 * Durch das Feedback am 08.07 Epanox etwas gestättigt, damit die Farben stimmen.
+
+![Epanox_New Color9 7](https://user-images.githubusercontent.com/99967950/178111200-5efebcc3-e4f1-4666-9e82-61201d6e0e11.gif)
+
 * Ebenso durch das Feedback den Timeshadow etwas mehr sichtbar gemacht. Dabei habe ich die Seiten Transparent gemacht. Jetzt muss man nur noch Ingame schauen, ob es so passt.
+
+![Timeshadow_Unsichtbar9 7](https://user-images.githubusercontent.com/99967950/178111211-3809768e-e3d4-402c-88f8-3709fdda8154.gif)
+
 * Das Script nach dem Feedback angepasst. Dabei haben wir eine Option eingesetzt, die dem Spieler die Chance gibt, den Text zu überspringen.
+
+* Wasser für die Wikinger Fertig gemacht
+* Im Wikingerlevel sind Schatztruhen in Form von Fässern, welche im Wasser treiben. Ich habe mit dem größten Fass verschiedene Animationen im Wasser versucht, indenen Wasser ans Fass knallen. Alles sah jedoch komisch aus und nach einem Gespräch mit Jamey haben wir uns überlegt die Wellen um das Fass aussehen zu lassen, wie bei ihren Steinen.
+
+* Verworfen
+![FassHalbWasser-Sheet](https://user-images.githubusercontent.com/99967950/178111296-1e632576-81b1-4c45-96e2-8ef7146743c9.png)
+
+![FassImWasser-Sheet](https://user-images.githubusercontent.com/99967950/178111303-6bce274c-c641-4571-8741-b9cc16b80f8d.png)
+
+![FassIWasser2-Sheet](https://user-images.githubusercontent.com/99967950/178111309-150d1e8f-922e-4c0b-b5a2-31f8a89bed6c.png)
+
+![FassohneWasser-Sheet](https://user-images.githubusercontent.com/99967950/178111317-557fd907-4776-41ed-8bcb-31cff8a3d34d.png)
+
+
+
+
+
+
