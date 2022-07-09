@@ -715,7 +715,8 @@ Meine Aufgaben für Wikinger:
 
 * Ebenso durch das Feedback den Timeshadow etwas mehr sichtbar gemacht. Dabei habe ich die Seiten Transparent gemacht. Jetzt muss man nur noch Ingame schauen, ob es so passt.
 
-![Timeshadow_Unsichtbar9 7](https://user-images.githubusercontent.com/99967950/178111211-3809768e-e3d4-402c-88f8-3709fdda8154.gif)
+![Timeshadow_Unsichtbar9 7](https://user-images.githubusercontent.com/99967950/178111839-5b9f5079-63c0-4b59-9b77-dc00786846c9.gif)
+
 
 * Das Script nach dem Feedback angepasst. Dabei haben wir eine Option eingesetzt, die dem Spieler die Chance gibt, den Text zu überspringen.
 
