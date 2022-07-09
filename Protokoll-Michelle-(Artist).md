@@ -708,7 +708,7 @@ Meine Aufgaben für Wikinger:
 ## 08.07
 * In der Uni das erste Playtesting gemacht und fragen für Grafik gestellt.
 
-09. 07
+## 09. 07
 * Durch das Feedback am 08.07 Epanox etwas gestättigt, damit die Farben stimmen.
 * Ebenso durch das Feedback den Timeshadow etwas mehr sichtbar gemacht. Dabei habe ich die Seiten Transparent gemacht. Jetzt muss man nur noch Ingame schauen, ob es so passt.
 * Das Script nach dem Feedback angepasst. Dabei haben wir eine Option eingesetzt, die dem Spieler die Chance gibt, den Text zu überspringen.
