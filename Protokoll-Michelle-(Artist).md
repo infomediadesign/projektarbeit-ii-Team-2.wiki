@@ -720,16 +720,18 @@ Meine Aufgaben für Wikinger:
 * Das Script nach dem Feedback angepasst. Dabei haben wir eine Option eingesetzt, die dem Spieler die Chance gibt, den Text zu überspringen.
 
 * Wasser für die Wikinger Fertig gemacht
+
 * Im Wikingerlevel sind Schatztruhen in Form von Fässern, welche im Wasser treiben. Ich habe mit dem größten Fass verschiedene Animationen im Wasser versucht, indenen Wasser ans Fass knallen. Alles sah jedoch komisch aus und nach einem Gespräch mit Jamey haben wir uns überlegt die Wellen um das Fass aussehen zu lassen, wie bei ihren Steinen.
 
+![FassMITWasser09 07](https://user-images.githubusercontent.com/99967950/178111476-26a0868d-6d0d-47bb-8d43-68b0b4d148bd.gif)
+
 * Verworfen
-![FassHalbWasser-Sheet](https://user-images.githubusercontent.com/99967950/178111296-1e632576-81b1-4c45-96e2-8ef7146743c9.png)
 
-![FassImWasser-Sheet](https://user-images.githubusercontent.com/99967950/178111303-6bce274c-c641-4571-8741-b9cc16b80f8d.png)
+![FassHalbWasser500-Sheet](https://user-images.githubusercontent.com/99967950/178111454-cca61ff7-4971-4b1c-9a5f-61aa550dade3.png)
+![FassIWasser500-Sheet](https://user-images.githubusercontent.com/99967950/178111463-add33a67-526e-4a6d-a54d-925eb7c0b73a.png)
+![FassohneWasser500-Sheet](https://user-images.githubusercontent.com/99967950/178111486-73df7453-547a-4fc0-8f18-be2b6e709706.png)
+![FassssssImWasser500-Sheet](https://user-images.githubusercontent.com/99967950/178111492-a4e508f0-9749-4094-859b-7d68ca15b43c.png)
 
-![FassIWasser2-Sheet](https://user-images.githubusercontent.com/99967950/178111309-150d1e8f-922e-4c0b-b5a2-31f8a89bed6c.png)
-
-![FassohneWasser-Sheet](https://user-images.githubusercontent.com/99967950/178111317-557fd907-4776-41ed-8bcb-31cff8a3d34d.png)
 
 
 
