@@ -321,3 +321,11 @@ Pause zur Verschuldung meiner Mental Health
 * * 4 Tester (Auswertung folgt)
 * Ausarbeitung der Flow-Charts, etc. angefangen
 * Moderation für das erste 
+
+
+***
+
+## 09.07.2022
+* Github pflege
+* Präsentation für Montag vorbereitet
+* Kampfsystem aufbereitet 
