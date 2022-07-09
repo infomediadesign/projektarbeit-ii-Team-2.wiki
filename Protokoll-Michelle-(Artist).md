@@ -702,3 +702,13 @@ Meine Aufgaben für Wikinger:
 
 ![Asset_Fass2](https://user-images.githubusercontent.com/99967950/177629595-2477b367-6d24-403c-889a-dab36c2462e5.png)
 
+## 07.07
+* In der Uni Level 1 gebalanct. Dabei Nemos Stats festgelegt und welche Stats Rüstungen und Helm geben. Ebenso für Mumie, Timeshadow und Pharao alle Stats festgelegt.
+
+## 08.07
+* In der Uni das erste Playtesting gemacht und fragen für Grafik gestellt.
+
+09. 07
+* Durch das Feedback am 08.07 Epanox etwas gestättigt, damit die Farben stimmen.
+* Ebenso durch das Feedback den Timeshadow etwas mehr sichtbar gemacht. Dabei habe ich die Seiten Transparent gemacht. Jetzt muss man nur noch Ingame schauen, ob es so passt.
+* Das Script nach dem Feedback angepasst. Dabei haben wir eine Option eingesetzt, die dem Spieler die Chance gibt, den Text zu überspringen.
