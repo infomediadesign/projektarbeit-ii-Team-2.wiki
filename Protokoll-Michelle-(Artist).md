@@ -736,6 +736,14 @@ Meine Aufgaben für Wikinger:
 ![FassssssImWasser500-Sheet](https://user-images.githubusercontent.com/99967950/178111492-a4e508f0-9749-4094-859b-7d68ca15b43c.png)
 
 
+## 10.07
+* Zeitportal weiter bearbeitet, damit dieses noch Dynamischer aussieht
+
+![Zeitportal10 07](https://user-images.githubusercontent.com/99967950/178147297-f4c332c1-bc8f-48ac-9f02-679b9ad2c957.gif)
+
+* Licht und Schatten beim Fass nochmal verbessert, da es kein Sinn macht, das sich die Schatten nicht bewegen, wenn sich ein Objekt bewegt.
+
+![FassMITWasser10 07](https://user-images.githubusercontent.com/99967950/178147302-e77c2fec-986f-4a40-b047-49b54bcf2e29.gif)
 
 
 
