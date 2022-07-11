@@ -748,12 +748,9 @@ Meine Aufgaben für Wikinger:
 
 
 ## 11.07
-* Da der UI Test letzte Woche nicht stattfinden konnte, habe ich nochmal die Schatten in der Uhr selber verbessert.
+* Da der UI Test letzte Woche nicht stattfinden konnte, habe ich nochmal die Schatten und Farben geändert.
 
-![UI_ItemsArmor](https://user-images.githubusercontent.com/99967950/178280989-ab4bce12-28eb-4c54-8f98-64a0f0871b1b.png)
-![UI_Stats](https://user-images.githubusercontent.com/99967950/178280993-79804a0e-503d-4599-9d8e-9a7c4cf93b6c.png)
-![UI_KonfigurationNeu-export](https://user-images.githubusercontent.com/99967950/178281041-5e93e08b-2b43-46ea-b3e7-0dfc22a9fb0b.png)
-![UI_armbandtry](https://user-images.githubusercontent.com/99967950/178281824-cbddd088-e4b8-4cbd-a751-225da4a92f59.png)
-
-
-
+![UI_ItemsArmor](https://user-images.githubusercontent.com/99967950/178287115-d4d79acc-a8d6-463b-be7b-699d54874b9d.png)
+![UI_KonfigurationNeu-export](https://user-images.githubusercontent.com/99967950/178287120-b4ccbd09-783d-43ef-b2ab-fd2920d499a5.png)
+![UI_Stats](https://user-images.githubusercontent.com/99967950/178287122-71182cc3-9468-4b47-afc5-b1dd55e94969.png)
+![UI_armbandtry](https://user-images.githubusercontent.com/99967950/178287124-1d3a6459-f804-4851-bc74-a4328a5a8f85.png)
