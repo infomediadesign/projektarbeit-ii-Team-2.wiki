@@ -1,5 +1,7 @@
 Wegend mangelnder Motivation wegen psyschicher Probleme und zum Teil fehlender Aufmerksamkeit sind einige Lücken im Protokoll entstanden. Dies mag ich zu entschuldigen! 
 
+_P.S.: Ich war noch sehr stark für die Github pflege und die Dokument Aufbereitung zuständing._
+
 ## 23.04.2022
 * Team Scribble erstellt
 * (Für die Teamvorstellung in Pitches/Präsentationen)
@@ -312,6 +314,7 @@ Pause zur Verschuldung meiner Mental Health
 * * Doc. gedruckt, Game-Demo getestet, Ablauf geplant
 * Fertige bearbeitung der Säulen
 * Kampfsystem mit Michelle bearbeitet und berechnet
+* * Berechnung aufbereitet (Siehe Game Balancing und Testing)
 * Kurze Besprechung mit den Programmierern
 
 ***
