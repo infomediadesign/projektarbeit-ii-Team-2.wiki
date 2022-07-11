@@ -320,7 +320,9 @@ Pause zur Verschuldung meiner Mental Health
 * 1. Game Testing durchgeführt
 * * 4 Tester (Auswertung folgt)
 * Ausarbeitung der Flow-Charts, etc. angefangen
-* Moderation für das erste 
+* Moderation für das erste Game Testing
+* Team-Meeting
+* * Schnelle Update Besprechung des weiteren Testing
 
 
 ***
@@ -329,3 +331,16 @@ Pause zur Verschuldung meiner Mental Health
 * Github pflege
 * Präsentation für Montag vorbereitet
 * Kampfsystem aufbereitet 
+
+
+****
+
+## 10.07.2022
+* Flow Charts
+* * Überarbeitet und verbessert 
+* Github pflege
+* * Game Balancing und Testing aufbereitet
+* * Flow Charts aktualisiert
+* Ägypten-Level 
+* * Außenbereich polishing
+* * Steine und Säulen erstellt (müssen noch verbessert werden...)
