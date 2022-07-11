@@ -752,7 +752,8 @@ Meine Aufgaben für Wikinger:
 
 ![UI_ItemsArmor](https://user-images.githubusercontent.com/99967950/178280989-ab4bce12-28eb-4c54-8f98-64a0f0871b1b.png)
 ![UI_Stats](https://user-images.githubusercontent.com/99967950/178280993-79804a0e-503d-4599-9d8e-9a7c4cf93b6c.png)
-![UI_armbandtry](https://user-images.githubusercontent.com/99967950/178281036-6f9218f2-28da-4bfc-a73d-6f771e4b228e.png)
 ![UI_KonfigurationNeu-export](https://user-images.githubusercontent.com/99967950/178281041-5e93e08b-2b43-46ea-b3e7-0dfc22a9fb0b.png)
+![UI_armbandtry](https://user-images.githubusercontent.com/99967950/178281824-cbddd088-e4b8-4cbd-a751-225da4a92f59.png)
+
 
 
