@@ -754,3 +754,13 @@ Meine Aufgaben für Wikinger:
 ![UI_KonfigurationNeu-export](https://user-images.githubusercontent.com/99967950/178287120-b4ccbd09-783d-43ef-b2ab-fd2920d499a5.png)
 ![UI_Stats](https://user-images.githubusercontent.com/99967950/178287122-71182cc3-9468-4b47-afc5-b1dd55e94969.png)
 ![UI_armbandtry](https://user-images.githubusercontent.com/99967950/178287124-1d3a6459-f804-4851-bc74-a4328a5a8f85.png)
+
+* Der Sandweg, welcher in die Pyramide führt, hat Schatten, Highlight und für die Seiten, Sand bekommen. Wie beim Alten weg soll es aussehen, als würde Sand auf dem Weg liegen, damit der Übergang in die Wüste besser passt.
+
+![SandwegPhyramideFinal-Sheet](https://user-images.githubusercontent.com/99967950/178317211-10762a25-6b29-4298-9d5e-05674a8fd1f2.png)
+
+ * Wir haben gemerkt, dass die Farben des Wassers noch nicht ganz zum Wasser passen. Somit haben wir entschieden, die Hellen Blautöne in Blau-Grau Töne umzufärben, damit es mehr nach Unwetter aussieht. Somit mussten wir von der vorgegebenen Farbpalette, welche in der Artbible steht, abweichen, da diese nur Teilweiße zum Unwetter passte.
+
+![WasserAnimationen11 07](https://user-images.githubusercontent.com/99967950/178317703-8f74b2a7-0762-4809-b8de-f3a8cbf605e7.gif)
+
+
