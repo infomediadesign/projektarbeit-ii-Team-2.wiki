@@ -352,4 +352,26 @@ Pause zur Verschuldung meiner Mental Health
 ****
 
 ## 11.07.2022
+* Umfragen-Tools ausprobiert
+* * Microsoft Forms ist am besten
+* * Wurde an das Team empfohlen
+* UI vorbereitet für einen Test
+* * UI-Design von Michelle bearbeitet
+* * Font und Bilder eingefügt
+* Attrakdiff ausprobiert
+* * Leider nicht funktioniert
+* * Tests müssen leider manuell ausgewertet werden
 
+![UI_Fonting4](https://user-images.githubusercontent.com/103375187/178518275-36625134-35a6-4b30-ba24-a1a34220bf96.png)
+![UI_Fonting1](https://user-images.githubusercontent.com/103375187/178518309-8ae2d287-6dc0-4e42-9ca6-1b6d9c8eb10d.png)
+
+
+***
+
+## 12.07.2022
+* Dokumentation bei Artist-Treffen
+* Testing-Tool dem Team vorgestellt
+* * Einführung in Microsoft Forms Part 2 
+* Mechaniken gestestet und dokumentiert
+* * Laufen, Rennen, Idle, etc.
+* Support bei Kampfsystem 2.Level Berechnung
