@@ -1,12 +1,16 @@
-**_Unser Team hat über mehrere Wochen hinweg verschiedene Tests geplant. Unter anderem auch mit Testpersonen, die nichts mit dem Spiel zu tun haben, damit können wir Fehler INGAME feststellen, die für unsere Game Devs und Artist nicht offensichtlich ist._**
-
-
-**_Hier werden wir alles dokumentieren. Zuerst einmal der Testplan für die Wochen. (Siehe PDF oder JPEG)_**
-
 ## WICHTIG
 **Dies war eine große Gruppenarbeit. Jeder hat die Aufgaben zusammen bearbeitet, überarbeitet, erstellt und verbessert!**
 **Michelle hat für unser Team die Leitung übernommen, damit die Organisation eingehalten wird. Jamey hat die Aufbereitung von Github, Dokumente, Präsentation übernommen und war eine Hilfestellung für die Leitung. Mika hat vor allem als Support für die Tests agiert und Rechnungen erstellt.**
 **Wenn ein Gruppenmitglied Probleme hatte oder Aufgaben, die nicht erledigt werden konnten, war ein anderes Mitglied da um Probleme zu lösen oder diese Arbeit zu erledigen.**
+
+
+***
+
+
+**_Unser Team hat über mehrere Wochen hinweg verschiedene Tests geplant. Unter anderem auch mit Testpersonen, die nichts mit dem Spiel zu tun haben, damit können wir Fehler INGAME feststellen, die für unsere Game Devs und Artist nicht offensichtlich ist._**
+
+
+**_Hier werden wir alles dokumentieren. Zuerst einmal der Testplan für die Wochen. (Siehe PDF oder JPEG)_**
 
 
 [Game_Testing_Plan_Custodia.pdf](https://github.com/infomediadesign/projektarbeit-ii-team2/files/9021141/Game_Testing_Plan_Custodia.pdf)
