@@ -347,3 +347,9 @@ Pause zur Verschuldung meiner Mental Health
 * Ägypten-Level 
 * * Außenbereich polishing
 * * Steine und Säulen erstellt (müssen noch verbessert werden...)
+
+
+****
+
+## 11.07.2022
+
