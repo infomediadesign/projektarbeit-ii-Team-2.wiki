@@ -764,3 +764,10 @@ Meine Aufgaben für Wikinger:
 ![WasserAnimationen11 07](https://user-images.githubusercontent.com/99967950/178317703-8f74b2a7-0762-4809-b8de-f3a8cbf605e7.gif)
 
 
+## 12.07
+* In der Uni haben wir einen Teil unseres Testplans erledigt. Dabei haben wir in Raylib Laufanimationen, Kollision und Kampfsystem angeschaut und aufgeschrieb was gut und was verbessert werden muss. Außerdem haben wir uns an das Kampfbalancing für Level 2 gesetzt und dort die Krake, Callidus, und die Restlichen Items und Rüstungen gebalanct.
+
+* Das Zeitportal gepixelt, welches sich öffnet damit Nemo hineinlaufen kann, und damit es sich wieder schließt, nachdem Nemo das Portal betreten hat.
+
+![ZeitportalOpenClose12 07](https://user-images.githubusercontent.com/99967950/178595208-6c538e5d-89bd-4a6e-97d7-77cacd4a7d9b.gif)
+
