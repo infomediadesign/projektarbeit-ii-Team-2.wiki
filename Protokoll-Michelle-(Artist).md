@@ -771,3 +771,41 @@ Meine Aufgaben für Wikinger:
 
 ![ZeitportalOpenClose12 07](https://user-images.githubusercontent.com/99967950/178595208-6c538e5d-89bd-4a6e-97d7-77cacd4a7d9b.gif)
 
+
+## 13.07
+* Da die Mumie, die ich neu gepixelt habe, für eine Mumie zu Dick ist, habe ich sie um einen Pixel "Dünner" gemacht. So sieht man immer noch alle Bewegungen und sie ist als Mumie erkennbar.
+
+![MumieMergeDown13 07](https://user-images.githubusercontent.com/99967950/179252724-53a887bb-d542-4813-a401-919b601b9d0a.gif)
+
+
+## 15.07
+* Es gibt Momente im Spiel, indenen man im Kampf nicht alle Aktionen auswählen kann. Im Tutorial Kampf gegen die Mumie kann man z.B nicht die Ability Time einsetzten. Ebenso kann man im ersten Kampf nicht flüchten, da es noch nicht notwendig ist. Jedoch kann man, wenn man gegen Bosse kämpft, ebenso nicht aus dem Kampf flüchten.
+Um dem Spieler klar zu machen, das dieser diese bestimmte Funktionen nicht einsetzten kann, habe ich die Kästen umgefärbt, damit man erkennt, das diese nicht nutzbar sind.
+
+
+* Ich habe nach dem Feedback des Testings und auch nach den Gruppengesprächen, die HP Leisten für Nemo und alle Enemys gestaltet. Da wird nun alle Stats festgelegt haben, konnte ich nun auch die HP Anzeigen Richtig Animieren. So verliert jede HP Leiste 1 Punkt, und je nachdem geht sie so lange um 1 Runter, bis sie auf Null ist. Ich glaube das ist so auch einfacher für die Programmierer, da man so flexiebler sein kann, wenn es um die Schadensberechnung geht. Dabei mussten einige Leisten größer oder kleiner sein, damit die Pixel richtig passen.
+
+* Nemo HP 25
+
+![Nemo25HP15 07](https://user-images.githubusercontent.com/99967950/179253969-1b6fb8ca-fe10-4dbe-b847-8df58b7c20c9.gif)
+
+* Nemo HP 30
+
+![Nemo30HP](https://user-images.githubusercontent.com/99967950/179254008-f388a280-c0be-4645-aafb-58d01432bc41.gif)
+
+* Enemy (Mumie) HP 15
+
+![Enemy_15HP15 07](https://user-images.githubusercontent.com/99967950/179254027-74215a79-cc9a-465d-beb5-4ae1cb1a42c9.gif)
+
+* Enemy (Timeshadow) HP 20
+
+![Enemy_20HP15 07](https://user-images.githubusercontent.com/99967950/179254046-6b6d0bca-4373-40cf-8d80-3a25c766ab89.gif)
+
+* Enemy (Pharaoh u. Krake) HP 25
+
+![Enemy_25HP15 07](https://user-images.githubusercontent.com/99967950/179254111-15d42876-7a79-4e7a-8727-5315e931d01c.gif)
+
+Enemy (Callidus) HP 30
+
+![Enemy_30HP15 07](https://user-images.githubusercontent.com/99967950/179254130-939a822d-f4d0-406e-b9c5-db1b26aa6f45.gif)
+
