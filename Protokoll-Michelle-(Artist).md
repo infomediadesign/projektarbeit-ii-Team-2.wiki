@@ -782,6 +782,9 @@ Meine Aufgaben für Wikinger:
 * Es gibt Momente im Spiel, indenen man im Kampf nicht alle Aktionen auswählen kann. Im Tutorial Kampf gegen die Mumie kann man z.B nicht die Ability Time einsetzten. Ebenso kann man im ersten Kampf nicht flüchten, da es noch nicht notwendig ist. Jedoch kann man, wenn man gegen Bosse kämpft, ebenso nicht aus dem Kampf flüchten.
 Um dem Spieler klar zu machen, das dieser diese bestimmte Funktionen nicht einsetzten kann, habe ich die Kästen umgefärbt, damit man erkennt, das diese nicht nutzbar sind.
 
+![Screenshot (1534)](https://user-images.githubusercontent.com/99967950/179255406-79014c7a-1ec4-444f-8a6d-64e99fce56d8.png)
+
+
 
 * Ich habe nach dem Feedback des Testings und auch nach den Gruppengesprächen, die HP Leisten für Nemo und alle Enemys gestaltet. Da wird nun alle Stats festgelegt haben, konnte ich nun auch die HP Anzeigen Richtig Animieren. So verliert jede HP Leiste 1 Punkt, und je nachdem geht sie so lange um 1 Runter, bis sie auf Null ist. Ich glaube das ist so auch einfacher für die Programmierer, da man so flexiebler sein kann, wenn es um die Schadensberechnung geht. Dabei mussten einige Leisten größer oder kleiner sein, damit die Pixel richtig passen.
 
