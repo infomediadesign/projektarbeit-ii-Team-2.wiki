@@ -777,6 +777,11 @@ Meine Aufgaben für Wikinger:
 
 ![MumieMergeDown13 07](https://user-images.githubusercontent.com/99967950/179252724-53a887bb-d542-4813-a401-919b601b9d0a.gif)
 
+* Eine Übergangsanimation gemacht, wenn der Spieler einen Kampf beginnt. Dabei muss noch im Team besprochen werden, was besser ist.
+
+![BattleStart213 07](https://user-images.githubusercontent.com/99967950/179366237-553b9380-c61f-41ff-86ff-cd4dba60c335.gif)
+![StartBattle13 07](https://user-images.githubusercontent.com/99967950/179366249-957e114e-58f4-49dc-93f2-59e3a402bb48.gif)
+
 
 ## 15.07
 * Es gibt Momente im Spiel, indenen man im Kampf nicht alle Aktionen auswählen kann. Im Tutorial Kampf gegen die Mumie kann man z.B nicht die Ability Time einsetzten. Ebenso kann man im ersten Kampf nicht flüchten, da es noch nicht notwendig ist. Jedoch kann man, wenn man gegen Bosse kämpft, ebenso nicht aus dem Kampf flüchten.
