@@ -94,7 +94,6 @@ _Ergebnisse:_
 
 ### Custodia Kampfsystem
 
-Custodia Kampfsystem
 Startet ein Kampf, so wird zuerst entschieden, wer zuerst angreifen darf. Dazu dient ein Würfelsystem, welches mit Werten von 1 bis 6 rechnet. Derjenige, mit dem höchsten Wert, darf anfangen.
 Wie gut jemand würfelt, hängt ebenso vom Glückswert ab. Wie in bekannten PnP Spielen, haben alle Charaktere wie Gegner einen gesetzten Glückswert. Nemo hat, zum Beispiel, einen Glückswert von +1. Würfelt Nemo nun eine 5 wird sein Glückswert dazugerechnet und hat nun als Endwert eine 6.
 _Beispiel: Nemo (Spieler) würfelt eine (5 +1) 6 und der Gegner eine (2 +2) 4, so beginnt Nemo und darf in der Runde zuerst angreifen. Der Glückswert ist bei allen Gegnern fest, Nemo kann seinen Glückswert jedoch durch Rüstungen erhöhen.
@@ -110,7 +109,10 @@ _Beispiel: Nemos Attack-Schaden liegt bei 5. Der Gegner hat 2 Verteidigungspunkt
 
 **Time**: Durch das Zeitarmband hat Nemo die Fähigkeit, die Zeit zu manipulieren. Dabei werden die Zeiger der Uhren von Nemo und seines Gegners manipuliert. 
 _Beispiel: Setzt Nemo seine Fähigkeit am Anfang einer Runde ein, so wird der Zeiger seines Gegners um 1 nach hinten gesetzt. Also von 9 Uhr auf 6 Uhr. Nemos Zeiger bleibt für 2 Aktionen auf 0 Uhr. Mit jeder Aktion, die dann Nemo ausführt, bewegt sich der Zeiger des Gegners 1 nach vorne.
-   
+
+![image](https://user-images.githubusercontent.com/99967950/179365580-c58a2cea-702d-4f2d-84f4-e80d54b213b6.png) 
+![image](https://user-images.githubusercontent.com/99967950/179365586-e2cd5c29-1c97-4ece-9e15-dfd393c3b0c9.png)
+
 Tätigt Nemo seine Fähigkeit nach dem Angriff seines Gegners, so „friert“ er die Zeit ein und verhindert für 2 Aktionen, dass die neue Runde beginnt. 
 Nemo kann diese Fähigkeit nur 1 Mal pro Runde einsetzten.
 Wie oft Nemo Time im gesamten Kampf einsetzten kann, liegt an der Batterieleiste des Armbandes, welche unter der HP-Leiste von Nemo zu sehen ist. Ist diese verbraucht, kann Nemo im Kampf kein Time mehr einsetzten. Innerhalb eines Kampfes kann jedoch Nemo einen Trank benutzen, der eine Batterie auflädt. Nach dem Kampf laden sich die Batterien automatisch wieder auf.
