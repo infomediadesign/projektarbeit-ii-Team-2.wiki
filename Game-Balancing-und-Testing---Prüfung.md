@@ -94,31 +94,31 @@ _Ergebnisse:_
 
 ### Custodia Kampfsystem
 
-Beginnt ein Kampf hat der Spieler die Möglichkeit zwischen 4 Aktionen auszuwählen. _**Attack Time Item Escape**_
+Custodia Kampfsystem
+Startet ein Kampf, so wird zuerst entschieden, wer zuerst angreifen darf. Dazu dient ein Würfelsystem, welches mit Werten von 1 bis 6 rechnet. Derjenige, mit dem höchsten Wert, darf anfangen.
+Wie gut jemand würfelt, hängt ebenso vom Glückswert ab. Wie in bekannten PnP Spielen, haben alle Charaktere wie Gegner einen gesetzten Glückswert. Nemo hat, zum Beispiel, einen Glückswert von +1. Würfelt Nemo nun eine 5 wird sein Glückswert dazugerechnet und hat nun als Endwert eine 6.
+_Beispiel: Nemo (Spieler) würfelt eine (5 +1) 6 und der Gegner eine (2 +2) 4, so beginnt Nemo und darf in der Runde zuerst angreifen. Der Glückswert ist bei allen Gegnern fest, Nemo kann seinen Glückswert jedoch durch Rüstungen erhöhen.
+Um zu veranschaulichen, wer zuerst angreifen darf, gibt es auf dem Bildschirm zwei Uhren. 
+Nemo = Blau Gegner = Rot
+Würfelt Nemo eine höhere Zahl als sein Gegner, so zeigt seine Uhr, 0 Uhr an und die des Gegners 9 Uhr. Hat Nemo angegriffen, geht die Uhr vom Gegner auf 0 Uhr und dieser kann angreifen. Haben beide Seiten ihre Aktionen betätigt, sozusagen beide stehen auf 0 Uhr, ist die Runde vorbei und es wird neu gewürfelt.
 
-In jeder Runde kann der Spieler nur _**einer**_ dieser Aktionen ausführen, außer durch bestimmte Bedingungen kann der Spieler zwei Aktionen hintereinander ausführen. Wann der Spieler angreifen kann und wann der Gegner angreift, sieht der Spieler an den Uhren. 
+Insgesamt besitzt Nemo vier verschiedene Aktionen, die zur Auswahl stehen.
 
-Blau = Nemo Rot = Gegner
+**Attack**: Der Spieler greift den Gegner an. 
+Der Schaden rechnet sich Attacke (Angreifer) – Verteidigung (Angegriffener) aus. 
+_Beispiel: Nemos Attack-Schaden liegt bei 5. Der Gegner hat 2 Verteidigungspunkte. So macht Nemo insgesamt 3 Schaden.
 
+**Time**: Durch das Zeitarmband hat Nemo die Fähigkeit, die Zeit zu manipulieren. Dabei werden die Zeiger der Uhren von Nemo und seines Gegners manipuliert. 
+_Beispiel: Setzt Nemo seine Fähigkeit am Anfang einer Runde ein, so wird der Zeiger seines Gegners um 1 nach hinten gesetzt. Also von 9 Uhr auf 6 Uhr. Nemos Zeiger bleibt für 2 Aktionen auf 0 Uhr. Mit jeder Aktion, die dann Nemo ausführt, bewegt sich der Zeiger des Gegners 1 nach vorne.
+   
+Tätigt Nemo seine Fähigkeit nach dem Angriff seines Gegners, so „friert“ er die Zeit ein und verhindert für 2 Aktionen, dass die neue Runde beginnt. 
+Nemo kann diese Fähigkeit nur 1 Mal pro Runde einsetzten.
+Wie oft Nemo Time im gesamten Kampf einsetzten kann, liegt an der Batterieleiste des Armbandes, welche unter der HP-Leiste von Nemo zu sehen ist. Ist diese verbraucht, kann Nemo im Kampf kein Time mehr einsetzten. Innerhalb eines Kampfes kann jedoch Nemo einen Trank benutzen, der eine Batterie auflädt. Nach dem Kampf laden sich die Batterien automatisch wieder auf.
 
-![176473209-e259a278-b553-4430-a881-a4fa84aed4a6](https://user-images.githubusercontent.com/103375187/176958905-685381b7-987b-4796-9e58-f69bae32d0ba.png)
-![176473269-310617e1-ae2e-425b-a1f1-ed9d242f8d67](https://user-images.githubusercontent.com/103375187/176959472-d0cd4d00-cab6-44fe-9cea-23981e1948ae.png)
+**Item**: Wie in allen Rollenspielen öffnet sich mit der Aktion Item sich das Inventar. In diesem befinden sich Tränke, die Nemo heilen, die Defence für einen bestimmten Zeitraum erhöhen oder Batterien aufladen.
 
+**Escape**: Drückt der Spieler Escape, flüchtet Nemo aus dem Kampf. Dies kann der Spieler nur bei normalen Gegnern und nicht bei Bossen. Flüchtet der Spieler aus dem Kampf, verschwindet jedoch nicht der Gegner aus der Map, sondern bleibt an seiner Position. Versucht der Spieler wieder gegen diesen Gegner zu kämpfen, sind die HP des Gegners voll aufgefüllt.
 
-Wenn der Zeiger auf 0 steht, führt Nemo die Aktion aus, die der Spieler ausgewählt hat, oder der Gegner greift an. Ist der Zeiger auf 3 Uhr, muss Nemo oder der Gegner 3 Aktionen/Runden aushalten. Ist der Zeiger auf 6 Uhr, muss Nemo oder der Gegner 2 Aktionen/Runden aushalten. Ist der Zeiger auf 9 Uhr, muss Nemo oder der Gegner 1 Aktion/Runde aushalten
-
-_Beispiel: Wenn der Zeiger bei Nemo auf 0 Uhr zeigt und der Zeiger beim Gegner auf 9 Uhr, greift Nemo an. Nachdem Nemo angegriffen hat, bewegt sich der Zeiger vom Gegner auf 0 und dieser führt eine Aktion aus._
-
-Wenn beide Uhren das gleiche Anzeigen, wird das Würfelsystem entscheiden wer zuerst angreifen kann. Der Würfel wird mit dem Glück des Charakters zusammengerechnet. Alle Gegner haben einen festen Glückswert. Nemo hat ebenso einen festen Glückwert, kann dieses jedoch durch Tränke und Rüstungen verbessern.
-
-**Attack:** Der Spieler greift den Gegner an. Der Schaden rechnet sich Attacke (Angreifer) – Verteidigung (Angegriffener) aus. 
-_Beispiel: Nemos Attack-Schaden liegt bei 5. Der Gegner hat 2 Verteidigungspunkte. So macht Nemo insgesamt 3 Schaden._
-
-**Time:** Durch das Zeitarmband hat Nemo die Fähigkeit die Zeit zu **manipulieren**. Dabei werden die Zeiger der Uhr manipuliert. Mit der Fähigkeit kann Nemo seine Uhr so verändern, dass er mehrmals angreift oder verursacht, dass der Gegner nach einem Angriff bei 3 oder 6 Uhr landet. Wie oft Nemo "Time" einsetzen kann, liegt an der Batterie des Armbandes, welche unter der HP leiste von Nemo zu sehen ist. Ist dieser verbraucht, kann Nemo im Kampf kein "Time" mehr einsetzten. Die Batterie lädt sich automatisch nach dem Kampf wieder auf.
-
-**Item:** Wie in allen Rollenspielen öffnet sich mit der Aktion Item sich das Inventar. In diesem befinden sich Tränke, die Nemo heilen/verstärken oder Batterien, die das Armband wieder auffüllen.
-
-**Escape:** Drückt der Spieler Escape, flüchtet Nemo aus dem Kampf. Dies kann der Spieler nur bei normalen Gegnern und nicht bei Bossen anwenden. Flüchtet der Spieler aus dem Kampf, verschwindet jedoch nicht der Gegner aus der Map, sondern bleibt an seiner Position. Versucht der Spieler wieder gegen diesen Gegner zu Kämpfen, sind die HP des Gegners wieder voll aufgefüllt.
 
 
 ![Screenshot 2022-07-01 214147](https://user-images.githubusercontent.com/103375187/176959402-b77c851b-0098-4b11-8136-9cf22724eb6a.jpg)
