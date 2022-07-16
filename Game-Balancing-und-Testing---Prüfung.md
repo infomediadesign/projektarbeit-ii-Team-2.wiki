@@ -262,7 +262,7 @@ _Der Tester wird nun von Level zu Level schreiten. Dieser wird pro Level eine Be
 
 Hier haben wir alles was wir am 07.07.2022 berechnet haben in eine PDF zusammen gefasst.
 
-[Kampfsystem_Berechnung.pdf](https://github.com/infomediadesign/projektarbeit-ii-team2/files/9077841/Kampfsystem_Berechnung.pdf)
+[Kampfsystem_Berechnung.pdf](https://github.com/infomediadesign/projektarbeit-ii-Team-2/files/9126167/Kampfsystem_Berechnung.pdf)
 
 
 ***
