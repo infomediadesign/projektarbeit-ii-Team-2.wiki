@@ -817,3 +817,8 @@ Enemy (Callidus) HP 30
 
 ![Enemy_30HP15 07](https://user-images.githubusercontent.com/99967950/179254130-939a822d-f4d0-406e-b9c5-db1b26aa6f45.gif)
 
+## 18.07
+* Nachdem Jamey den Battle Start angeschaut hat, gab es neue Ideen. Dabei soll die Uhr nur ins Bild Fallen und verschwinden, dabei taucht dann der Battlescreen auf.
+
+![BattleStart31807](https://user-images.githubusercontent.com/99967950/179521346-d03e10ca-3b35-4999-9559-99582c49e4b1.gif)
+
