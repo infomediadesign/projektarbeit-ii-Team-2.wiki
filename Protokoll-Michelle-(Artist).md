@@ -822,4 +822,11 @@ Enemy (Callidus) HP 30
 
 ![BattleStart31807](https://user-images.githubusercontent.com/99967950/179521698-41469c55-a0dc-452d-bb50-0275849a01a3.gif)
 
+* Durch das UI- Testing, haben wir herausgefunden, dass die Farben des UIs nicht ganz optimal war, da die Farben zu grell wirkten. So habe ich es etwas dunkler gemacht, damit die Schrift, die Später eingefügt wird, besser zu lesen ist.
+
+![Dunkel_UI_Armband1807](https://user-images.githubusercontent.com/99967950/179597085-f26c322e-9ef4-4593-b05c-02e990e19f5b.png)
+![Dunkel_UI_ItemArmor1807](https://user-images.githubusercontent.com/99967950/179597322-4fc2c119-d730-44b8-8a4c-f93d2ee59869.png)
+![Dunkel_UI_Konfiguration1807](https://user-images.githubusercontent.com/99967950/179597442-7a50e871-5a3b-4606-94e8-0c72a471dfe6.png)
+![Dunkel_UI_Stats1807](https://user-images.githubusercontent.com/99967950/179597546-a12fc249-675c-4aee-86f0-c1aac52eb307.png)
+
 
