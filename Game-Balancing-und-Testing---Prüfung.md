@@ -336,3 +336,12 @@ Hier haben wir alles was wir am 07.07.2022 berechnet haben in eine PDF zusammen 
 
 
 ***
+
+### Test 1 Prototyp
+
+Am 08.07.22 haben wir mit 4 Testern einen kleinen Gameplay-Test gemacht. Dazu haben wir ein Fragebogen erstellt und diesen ausgewertet. 
+* Die Fragebögen und Ergebnisse sehen sie hier
+
+
+[Fragebogen_u_Ergebnisse_08_07_22.pdf](https://github.com/infomediadesign/projektarbeit-ii-Team-2/files/9159180/Fragebogen_u_Ergebnisse_08_07_22.pdf)
+
