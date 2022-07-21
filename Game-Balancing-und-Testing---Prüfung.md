@@ -343,6 +343,18 @@ Am 08.07.22 haben wir mit 4 Testern einen kleinen Gameplay-Test gemacht. Dazu ha
 
 ### Spielwelt - Ordnung
 
+
+**Überprüfen, ob die Spielwelt, die angegebenen oder implizierten Bedürfnissen erfüllt (Level 1- 5)**
+
+
+* In der Woche, in denen wir den Testplan geschrieben haben, dachten wir noch, dass wir alle Level schaffen würden, jedoch wurde dies dann geändert, weshalb nur noch Level 1 und 2 getestet werden müssen.
+
+* Am Freitag den _(08.07.2022)_, haben wir einen Grafiktest mit vier Testern durchgeführt, dabei haben sie nicht nur die Grafik getestet, sondern haben uns ebenso Feedback gegeben, ob das Level stimmig ist.
+* Das Feedback über, wie das Level im Allgemeinen aufgebaut ist, war sehr positiv. Was jedoch die größten Probleme gab, waren die Kollision-Boxen von Objekten, die im Weg standen. Diese haben oft den flüssigen Lauf durch das Level gestört, weshalb wir entweder die Kollision-Boxen besser platzieren müssen oder die Objekte anders geschoben werden sollten, damit diese nicht allzu sehr im Weg stehen. 
+
+* Aus Zeitmangel konnten wir noch nicht Level 2 testen, ob die Platzierungen der Objekte passen. Dies wird in den Sommerferien und danach noch intensiv getestet, da es hier wichtig ist, dass man Objekten bzw. Felsen gut ausweichen kann, da diese Schaden geben. Ebenso müssen wir währenddessen testen, ob Fässer im Wasser, die als Schatztruhen dienen, gut mit dem Schiff erreichbar sind, ohne dass das Risiko zu groß ist, während des Aufsammelns, gegen Felsen zu stoßen. 
+
+
 ***
 
 ## 11.07.2022 - 17.07.2022 (Woche 4)
