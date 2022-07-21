@@ -396,6 +396,14 @@ Das Feedback über, wie das Level im Allgemeinen aufgebaut ist, war sehr positiv
 
 _Aus Zeitmangel konnten wir noch nicht Level 2 testen, ob die Platzierungen der Objekte passen. Dies wird in den Sommerferien und danach noch intensiv getestet, da es hier wichtig ist, dass man Objekten bzw. Felsen gut ausweichen kann, da diese Schaden geben. Ebenso müssen wir währenddessen testen, ob Fässer im Wasser, die als Schatztruhen dienen, gut mit dem Schiff erreichbar sind, ohne dass das Risiko zu groß ist, während des Aufsammelns, gegen Felsen zu stoßen._
 
+***
+
+## Side-Note
+
+UI Testing Woche 3
+Durch Zeitmangel konnten wir keinen UI Test machen und mussten ihn so auf Woche 4 verschieben.
+
+
 
 ***
 
@@ -465,6 +473,9 @@ https://user-images.githubusercontent.com/103375187/180217073-252f3362-d671-42d9
 
 ### UI Test 1.0
 
+_Der UI Test, welcher in Woche 3 auf Papier stattfinden sollte, haben wir in Woche 4 Online gemacht, um so effektiveres Feedback zu bekommen, mit mehreren Testern im gleichen Zeitraum._
+
+
 [UI_Test1_Testergebnis.pdf](https://github.com/infomediadesign/projektarbeit-ii-Team-2/files/9159259/UI_Test1_Testergebnis.pdf)
 
 ***
@@ -473,6 +484,20 @@ https://user-images.githubusercontent.com/103375187/180217073-252f3362-d671-42d9
 
 
 [Kampfsystem_Berechnung_2.pdf](https://github.com/infomediadesign/projektarbeit-ii-Team-2/files/9159263/Kampfsystem_Berechnung_2.pdf)
+
+
+***
+
+
+## Side-Note
+
+**Playtesting mit Studenten Woche 4**
+
+
+Es hat kein weiteres Playtesting mehr stattgefunden, da wir noch an den Verbesserungen zum Playtesting 1 saßen. Wir wollten erst alle Kritikpunkte, die an uns weitergegeben wurde verbessern, bevor ein zweites Testing stattfindet. 
+Währenddessen saßen wir an der verbesserten Grafik und fügten alle Tiles, welche für Level 1 notwendig waren in einen Atlas, um in Tiled die finale Map zu bauen. Somit wird der nächste Test nicht mehr in Game Maker stattfinden, sondern in Raylib. Somit können wir testen, ob die Grafik in Raylib funktioniert und gleichzeitig auch die Mechaniken kontrollieren.
+
+
 
 ***
 
@@ -500,3 +525,16 @@ https://user-images.githubusercontent.com/103375187/180217311-85af7c1c-abd9-4dbd
 ***
 
 ### UI Test 2.0
+
+
+***
+
+## Sommerferien
+
+> Da wir nun das komplette Level 1 in Tiled haben und die Programmierer daran arbeiten, wollen wir in den Sommerferien schauen, was in Raylib alles funktioniert und was noch Probleme gibt.
+
+> Außerdem wollen wir Sounds erstellen und versuchen, diese ebenfalls in Raylib zu implementieren.
+> Je nachdem wie weit die Programmierer mit dem Level in Raylib kommen, wollen wir Playtestings durchführen. Im besten Fall in Raylib und ansonsten noch in Game Maker. Da in den Ferien die meisten zu Hause sind, können wir so an Eltern und Freunden testen, die das Spiel nicht kennen, um so noch besseres Feedback zu bekommen. 
+
+> Wenn die Zeit ausreicht, wollen wir noch das UI, welches wir getestet haben, ins Spiel einbauen, um zu schauen, ob das UI nicht nur in der Theorie, sondern auch in der Praxis funktioniert. Wenn wir dies nicht in den Ferien schaffen, wollen wir das in der ersten Woche nach den Ferien nachholen. 
+> Nach den Ferien wollen wir uns vor allem nur noch ums Bug Fixing kümmern und Playtestings durchführen, um so die letzten Fehler zu verbessern.
