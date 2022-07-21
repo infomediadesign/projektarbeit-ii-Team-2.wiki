@@ -219,13 +219,13 @@ _Der Tester wird nun von Level zu Level schreiten. Dieser wird pro Level eine Be
 
 > Diese Testperson möchte gern ein Tutorial wie unseres haben, da er Spiele kennt in dem man einfach rein geworfen wird mit wenig Anleitung. 
 
-> Informationen und Lore von Gegner wurden gut in Dialogen eingebaut. Bspw.: Tester findet es gut, dass erklärt wird warum die Mumien sich bewegen können, durch die Zeitschatten
+> Informationen und Lore von Gegner wurden gut in Dialogen eingebaut. Bspw.: Tester findet es gut, dass erklärt wird warum die Mumien sich bewegen können, durch die Zeitschatten.
 
 
 **2 Level - Wikinger Script 2 (Schiff)**
 > Gute Einführung in die Welt. Andere Game-Mechanik zu den Pyramide, guter Eindruck. Tester empfindet es als was "anderes".
 
-> Überraschende Vorstellung des ersten Trio-Mitglied (Callidus). Durch sein Verhalten ist die Neugierde geweckt, wie die anderen des Trios sind. Tester stellt sich die Frage warum Callidus so aussieht, bspw. warum trägt er ein Laborkittel? Wieso kennt er Nemo? Woher hat Callidus das Wissen? Offene Frage kommen auf
+> Überraschende Vorstellung des ersten Trio-Mitglied (Callidus). Durch sein Verhalten ist die Neugierde geweckt, wie die anderen des Trios sind. Tester stellt sich die Frage warum Callidus so aussieht, bspw. warum trägt er ein Laborkittel? Wieso kennt er Nemo? Woher hat Callidus das Wissen? Offene Frage kommen auf.
 
 > Tester mag den Umschwung, dass Callidus die Krake tötet, obwohl es ihn aufregt, da er Energie in den Kampf gesteckt hat und es am Ende unnütz war....
 
