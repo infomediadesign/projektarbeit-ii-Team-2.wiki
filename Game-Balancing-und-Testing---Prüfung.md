@@ -313,7 +313,7 @@ Jeder Gegner hat einen gesetzten HP-Wert. Ist dieser auf 0, ist der Kampf vorbei
 Erreicht jedoch Nemo die 0 HP, erscheint Game Over und der Spieler kann entscheiden, ob er einen Neustart tätigen, oder das Spiel schließen möchte. 
 
 
-
+***
 
 ![Testflow2](https://user-images.githubusercontent.com/103375187/178153196-4bb869e3-cc1e-4d39-97e7-ba2a769a3fb9.png)
 
@@ -324,25 +324,29 @@ Das Schiff hat, wie in Zelda, eine bestimmte HP-Anzeige, die aus 3 Balken besteh
 Überlebt das Schiff das Level, mit mind. 1 Balken, erreicht der Spieler das Ende des Levels und kann den Level-Boss bekämpfen. 
 
 
-
+***
 
 ![Testflow3](https://user-images.githubusercontent.com/103375187/178702719-77a6b5f5-fd8e-4303-83c0-087bfc4c8c8c.png)
 
 
-
+***
 
 ![Testflow4](https://user-images.githubusercontent.com/103375187/178158611-3a7e999d-ec13-4e87-81b1-01dddabed1cc.png)
 
 
-
+***
 
 ![Testflow5](https://user-images.githubusercontent.com/103375187/178159667-4f9b5d53-4b5c-4a33-ba55-810a4351deb6.png)
 
 
+Für die Steuerung des Charakters hat das Artist-Team unserer Gruppe die übliche WASD-Kombination gewählt, da diese die Standardeinstellung in den meistens Computerspielen ist. So müssen sich die Spieler nicht an eine extra Tastenkombination gewöhnen und können direkt spielen. Für neue Spieler auf dem PC wird die Steuerung ausführlich im Tutorial-Level erklärt. Um das Spiel zu pausieren und eine einfache Flucht aus diesem zu ermöglichen, wurde die Escape-Taste zum Verlassen des Spiels festgelegt. Das Team hat sich weiterhin darauf geeinigt, mit der Belegung der I-Taste, die am einfachsten für den Spieler zu merkende Taste zu belegen, um das Inventar zu öffnen. So muss der Spieler sich nicht immer eine extra Taste merken, sondern kann mit der einfachen Abkürzung, I für Inventar, jeder Zeit das Inventory öffnen und schließen. Das Interagieren mit Gegenständen, Truhen zum Looten sowie Gegnern hat das Team letztendlich auf die F-Taste gelegt, da der Player an dieser den einfachsten Zugang hat und in hektischen Situationen schnell seinen Loot aufsammeln und verschwinden, oder zum nächsten Gegner gehen kann.  
 
+***
 
 ![Testflow6](https://user-images.githubusercontent.com/103375187/178160082-7c8d90d2-96e9-4527-99f3-f9c9fd3576c5.png)
 
+
+Die Steuerung des Schiffs unterscheidet sich dabei nicht grundlegen von der des Spielers. So kann ein Wikinger-Schiff, da es von seinem Segel und dem Wind stetig weiter vorangetrieben wird, normalerweise nicht so einfach auf offener See anhalten. Das Design-Team hat sich daher dazu entschieden dieses Feature auch im Spiel einzubauen und das Schiff nicht anhalten zu lassen. So kann der Player das Schiff zwar mit der W-Taste beschleunigen und mit dem Drücken der S-Taste etwas abbremsen, falls ihm die Geschwindigkeit zu hoch sein sollte, allerdings kann das Schiff nicht gestoppt werden und setzt seine Fahrt über den Ozean stetig fort. Zusätzlich kann der Spieler mit dem Drücken der A-, sowie D-Taste das Schiff nach links und rechts lenken, um den Hindernissen im Level auszuweichen und zu verhindern, dass das Schiff sinkt.  
 
 ***
 
@@ -357,7 +361,7 @@ Das Schiff hat, wie in Zelda, eine bestimmte HP-Anzeige, die aus 3 Balken besteh
 
 ### Test 1 Prototyp
 
-Am 08.07.22 haben wir mit 4 Testern einen kleinen Gameplay-Test gemacht. Dazu haben wir ein Fragebogen erstellt und diesen ausgewertet. 
+Am Freitag, den 08.07.2022, hat das Artist-Team des Spiels Custodia einen ersten Gametest durchgeführt. Dazu wurde eine Gruppe aus 4 Teilnehmer, nach einer kurzen Begrüßung, vor den angefertigten Prototypen gesetzt und sollte erstmals die bis dahin entstandene Welt erkunden. Die Tester hatten dafür 10 Minuten Zeit. Das Team stand während dieser Zeit beratend zur Seite und hat bei technischen Problemen ausgeholfen. Abschließend, nach den 10 Minuten Spielzeit, bekamen die Tester einen schriftlichen Fragebogen, welchen sie gemeinsam mit einem Teammitglied beantworteten. Die Fragen waren dabei Spielspezifisch und sollten einen kritischen Blick auf das bis dahin entstandene Spiel werfen. Zum Abschluss wurden die Fragebögen eingesammelt und zur Auswertung mitgenommen.  
 * Die Fragebögen und Ergebnisse sehen sie hier
 
 
