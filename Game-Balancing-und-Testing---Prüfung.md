@@ -274,6 +274,10 @@ Hier haben wir alles was wir am 07.07.2022 berechnet haben in eine PDF zusammen 
 
 ### Testkombinationstabellen
 
+
+![Tastenkombi](https://user-images.githubusercontent.com/103375187/180205904-edbbb924-dcb3-41b0-95de-56c03ee26a30.png)
+
+
 ### Test Trees
 
 ![Testtree1](https://user-images.githubusercontent.com/103375187/178149318-983c10c0-ffab-4f6d-9e19-f6809d4f1d9b.png)
