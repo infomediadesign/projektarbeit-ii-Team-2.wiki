@@ -294,9 +294,34 @@ Hier haben wir alles was wir am 07.07.2022 berechnet haben in eine PDF zusammen 
 ![Testflow1](https://user-images.githubusercontent.com/103375187/179360595-874016f0-bc61-4c74-b52f-c2dc43fde19f.png)
 
 
+Als Team haben wir uns von vorne hinein entschieden, dass das Kampfsystem, dem von Final Fantasy und Pokémon ähnlich aussehen soll. So soll der Spieler aus 4 verschiedenen Aktionen auswählen können. 
+
+Attack: Das direkte Angreifen des Gegners, um ihm Schaden zuzufügen
+
+Item: Das Öffnen des Inventars, um Items zu nutzen, die Nemo heilen oder unterstützen.
+
+Escape: Die Flucht aus dem Kampf, wenn dieser zu schwierig ist.
+ 
+Um das Kampfsystem aber unserem Spiel anzupassen, haben wir einen „Zauberspruch“ eingesetzt, wie es typisch in Final Fantasy ist.
+
+Time: Ermöglicht dem Spieler, 2 Aktionen innerhalb von 1 Runde auszuführen. Dabei darf der Spieler entscheiden, ob er 2-mal angreifen möchte, oder eine andere Aktion auszuwählen. Innerhalb einer Runde kann der Spieler jedoch nur 1-mal Time einsetzten. Jedes Mal, wenn Time eingesetzt wird, verliert Nemo eine Batterie. Sind alle Batterien verbraucht, kann der Spieler in diesem Kampf kein Time mehr einsetzten. Es gibt jedoch ein Item, welches dem Spieler ermöglicht, eine Batterie wieder aufzufüllen, um nochmal Time einzusetzen.
+
+Pro Runde ist nur eine Aktion möglich.
+Ausnahme: Time. Betätigt der Spieler Time, geltet dies nicht als Aktion und erst die Aktionen innerhalb von Time werden gezählt.  
+ 
+Jeder Gegner hat einen gesetzten HP-Wert. Ist dieser auf 0, ist der Kampf vorbei. Erreicht der Gegner zuerst den Wert von 0 HP, hat der Spieler gewonnen und er kann den Dungeon/ Welt weiter erkunden.
+Erreicht jedoch Nemo die 0 HP, erscheint Game Over und der Spieler kann entscheiden, ob er einen Neustart tätigen, oder das Spiel schließen möchte. 
+
+
 
 
 ![Testflow2](https://user-images.githubusercontent.com/103375187/178153196-4bb869e3-cc1e-4d39-97e7-ba2a769a3fb9.png)
+
+
+Das zweite Level ist das einzige Level, in welchen man außerhalb eines Kampfes Schaden nehmen kann. Das liegt daran, dass die Spieler ein Schiff auf einem Meer steuern und wir dem Spieler eine weitere Herausforderung geben, in dem sie Steine ausweichen müssen.
+ 
+Das Schiff hat, wie in Zelda, eine bestimmte HP-Anzeige, die aus 3 Balken besteht. Berührt das Schiff einen Felsen, verliert dieses 1 Balken. Berührt der Spieler insgesamt 3-mal einen Felsen, so ist Game Over und der Spieler muss es von vorne versuchen.
+Überlebt das Schiff das Level, mit mind. 1 Balken, erreicht der Spieler das Ende des Levels und kann den Level-Boss bekämpfen. 
 
 
 
