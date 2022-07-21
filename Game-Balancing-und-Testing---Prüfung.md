@@ -363,3 +363,16 @@ Am 08.07.22 haben wir mit 4 Testern einen kleinen Gameplay-Test gemacht. Dazu ha
 [Kampfsystem_Berechnung_2.pdf](https://github.com/infomediadesign/projektarbeit-ii-Team-2/files/9159263/Kampfsystem_Berechnung_2.pdf)
 
 ***
+
+## 18.07.2022 - 22/24.07.2022 (Woche 5)
+
+
+### Teststrategien
+
+***
+
+### Kampfsystem-Test
+
+***
+
+### Software-Test
