@@ -318,3 +318,12 @@ Hier haben wir alles was wir am 07.07.2022 berechnet haben in eine PDF zusammen 
 
 ![Testflow6](https://user-images.githubusercontent.com/103375187/178160082-7c8d90d2-96e9-4527-99f3-f9c9fd3576c5.png)
 
+
+***
+
+### Kampfberechnung und Balancing Level 1 (Ägypten)
+
+
+[Kampfsystem_Berechnung.pdf](https://github.com/infomediadesign/projektarbeit-ii-Team-2/files/9159013/Kampfsystem_Berechnung.pdf)
+
+***
