@@ -367,9 +367,6 @@ Am 08.07.22 haben wir mit 4 Testern einen kleinen Gameplay-Test gemacht. Dazu ha
 ## 18.07.2022 - 22/24.07.2022 (Woche 5)
 
 
-### Teststrategien
-
-***
 
 ### Kampfsystem-Test
 
