@@ -398,7 +398,7 @@ _Aus Zeitmangel konnten wir noch nicht Level 2 testen, ob die Platzierungen der 
 
 ***
 
-## Side-Note
+### Side-Note
 
 UI Testing Woche 3
 Durch Zeitmangel konnten wir keinen UI Test machen und mussten ihn so auf Woche 4 verschieben.
@@ -489,7 +489,7 @@ _Der UI Test, welcher in Woche 3 auf Papier stattfinden sollte, haben wir in Woc
 ***
 
 
-## Side-Note
+### Side-Note
 
 **Playtesting mit Studenten Woche 4**
 
