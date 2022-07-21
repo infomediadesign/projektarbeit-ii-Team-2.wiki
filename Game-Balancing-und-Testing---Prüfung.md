@@ -472,7 +472,7 @@ Testen der Renn-Animation
 
 
 **Idle-Animation:**
-* Die Idle-Animation besteht aus 4 Frames. Das Team hat sich auf diese Zahl geeinigt, damit der natürliche Touch des "Mütze richten" beibehalten wird. Insgesamt stellt die Animation allerdings nur ein extra Feature dar, das der SPieler entdecken kann.
+* Die Idle-Animation besteht aus 4 Frames. Das Team hat sich auf diese Zahl geeinigt, damit der natürliche Touch des "Mütze richten" beibehalten wird. Insgesamt stellt die Animation allerdings nur ein extra Feature dar, das der Spieler entdecken kann.
 
 
 
