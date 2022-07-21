@@ -362,6 +362,28 @@ Die Steuerung des Schiffs unterscheidet sich dabei nicht grundlegen von der des 
 
 ***
 
+
+### Balancingansätze
+
+Um zu entscheiden, was im Kampfsystem gerechnet werden soll, wurde gemeinsam mit den Programmierern eine Entscheidung getroffen. Dabei wurde vom Design-Team erklärt, dass der Hauptcharakter nicht levelt, sondern sich mit Rüstungen stärkt, indem er Rüstungen und Helme auswählt, welche seine Attack verbessern und ihn besser vor Angriffen schützen.
+
+So kam es, dass sich dazu entschieden wurde, die Kampfrechenvorschrift Attack – Defence = Schaden, zu nehmen. Dadurch konnten mit Attack- und Defence-Werten experimentiert werden, ohne dass die Berechnungen allzu kompliziert werden.
+
+Für die Level und Content Prüfung mussten anschließend die ersten Stats angegeben werden. So hat sich das Design-Team für das Testing und Balancing zuerst einmal diese Werte angeschaut. Besonders positiv dabei war, dass die Werte ziemlich gering ausgefallen sind, da man so nicht allzu viel und kompliziert rechnen musste. Allerdings musste aufgrund der Rechenvorschrift so geplant werden, dass der Wert der Attack bei jedem Charakter höher ist als der Defence-Wert. Deshalb wurden die Stats aller Gegner und die Stats des Hauptcharakters dementsprechend verändert. Ansonsten wurde mit den bereits existenten Werten experimentiert, um das bestmögliche Ergebnis zu erzielen. 
+
+Um im Kampf zu entscheiden, wer zuerst angreifen darf, wurde vom Team ein 6-Seitiges Würfelsystem, wie bei herkömmlichen Brettspielen ins Kampfsystem implementiert. Der Charakter mit dem höchsten Wert darf anschließend in dieser Runde zuerst angreifen. Um die Chance zu erhöhen, dass bestimmte Charaktere zuerst angreifen, wurde noch ein Glückswert hinzugefügt, welcher immer auf den erzielten Würfelwert gerechnet wird.
+
+***
+
+### Auswirkungen auf die Mechanik
+
+Das Balancing selbst hatte keine Auswirkungen auf die Mechanik, jedoch mussten verschiedene Kämpfe berechnet werden. Dabei wurden Kämpfe, in denen der Charakter ausschließlich nur angreift, nur eine Fähigkeit einsetzt oder nur einen Trank in einem Kampf einsetzten durfte, berechnet. So hat das Design-Team versucht möglichst alle Wege zu berechnen, die die Spieler am Schluss ausprobieren könnten.
+
+Ebenso mussten Berechnungen gemacht werden, in denen Rüstung getragen wurde, oder nicht, da es sein könnte, dass die Spieler diese nicht tragen wollen, um den Schwierigkeitsgrad zu erhöhen. Da der Spieler jedoch nur mit Rüstung stärker wird, wurde im Team entschieden, dem Spieler immer die erste Rüstung des Levels so offensichtlich wie möglich zu geben. Somit kann der Spieler diese nicht übersehen, und hat am Schluss immer noch die Wahl, die Rüstung zu tragen oder nicht. Der Helm dient dabei nur als Zusatz. Dieser erhöht nur leicht die Werte und dient sozusagen als Bonus, um die Kämpfe etwas leichter zu gestalten. Jedoch ist der Helm nicht notwendig, um einen Kampf zu gewinnen.
+
+
+***
+
 ### Kampfberechnung und Balancing Level 1 (Ägypten)
 
 
