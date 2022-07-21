@@ -326,13 +326,6 @@ Hier haben wir alles was wir am 07.07.2022 berechnet haben in eine PDF zusammen 
 
 [Kampfsystem_Berechnung.pdf](https://github.com/infomediadesign/projektarbeit-ii-Team-2/files/9159013/Kampfsystem_Berechnung.pdf)
 
-***
-
-
-### UI-Test 1.0 
-
-
-[UI_Test1_Testergebnis.pdf](https://github.com/infomediadesign/projektarbeit-ii-Team-2/files/9159151/UI_Test1_Testergebnis.pdf)
 
 
 ***
@@ -354,3 +347,19 @@ Am 08.07.22 haben wir mit 4 Testern einen kleinen Gameplay-Test gemacht. Dazu ha
 
 ## 11.07.2022 - 17.07.2022 (Woche 4)
 
+### Spielmechaniken - Funktion
+
+***
+
+### UI Test 1.0
+
+[UI_Test1_Testergebnis.pdf](https://github.com/infomediadesign/projektarbeit-ii-Team-2/files/9159259/UI_Test1_Testergebnis.pdf)
+
+***
+
+### Kampfberechnung und Balancing Level 2 (Wikinger)
+
+
+[Kampfsystem_Berechnung_2.pdf](https://github.com/infomediadesign/projektarbeit-ii-Team-2/files/9159263/Kampfsystem_Berechnung_2.pdf)
+
+***
