@@ -94,13 +94,13 @@ _Ergebnisse:_
 
 ### Custodia Kampfsystem
 
-Startet ein Kampf, so wird zuerst entschieden, wer zuerst angreifen darf. Dazu dient ein Würfelsystem, welches mit Werten von 1 bis 6 rechnet. Derjenige, mit dem höchsten Wert, darf anfangen.
+Startet ein Kampf, so wird zuerst entschieden, wer als erstes angreifen darf. Dazu dient ein Würfelsystem, welches mit Werten von 1 bis 6 rechnet. Derjenige, mit dem höchsten Wert, darf anfangen.
 
 
-Wie gut jemand würfelt, hängt ebenso vom Glückswert ab. Wie in bekannten PnP Spielen, haben alle Charaktere wie Gegner einen gesetzten Glückswert. Nemo hat, zum Beispiel, einen Glückswert von +1. Würfelt Nemo nun eine 5 wird sein Glückswert dazugerechnet und hat nun als Endwert eine 6.
+Wie gut jemand würfelt, hängt ebenso vom Glückswert ab. Wie in bekannten PnP-Spielen, haben alle Charaktere wie Gegner einen gesetzten Glückswert. Nemo hat, zum Beispiel, einen Glückswert von +1. Würfelt Nemo nun eine 5 wird sein Glückswert dazugerechnet und hat als Endwert eine 6.
 
 
-_Beispiel: Nemo (Spieler) würfelt eine (5 +1) 6 und der Gegner eine (2 +2) 4, so beginnt Nemo und darf in der Runde zuerst angreifen. Der Glückswert ist bei allen Gegnern fest, Nemo kann seinen Glückswert jedoch durch Rüstungen erhöhen._
+_Beispiel: Nemo (Spieler) würfelt eine (5 +1) 6 und der Gegner (Glückswert abhängig von Gegner) eine (2 +2) 4, so beginnt Nemo und darf in der Runde zuerst angreifen. Der Glückswert ist bei allen Gegnern fest, Nemo kann seinen Glückswert jedoch durch Rüstungen erhöhen._
 
 
 Um zu veranschaulichen, wer zuerst angreifen darf, gibt es auf dem Bildschirm zwei Uhren. 
@@ -114,7 +114,7 @@ Insgesamt besitzt Nemo vier verschiedene Aktionen, die zur Auswahl stehen.
 
 
 **Attack**: Der Spieler greift den Gegner an. 
-Der Schaden rechnet sich Attacke (Angreifer) – Verteidigung (Angegriffener) aus. 
+Der Schaden rechnet sich Attacke (Angreifer) – Verteidigung (Verteidiger) aus. 
 
 
 _Beispiel: Nemos Attack-Schaden liegt bei 5. Der Gegner hat 2 Verteidigungspunkte. So macht Nemo insgesamt 3 Schaden._
@@ -130,8 +130,8 @@ _Beispiel: Setzt Nemo seine Fähigkeit am Anfang einer Runde ein, so wird der Ze
 
 
 Tätigt Nemo seine Fähigkeit nach dem Angriff seines Gegners, so „friert“ er die Zeit ein und verhindert für 2 Aktionen, dass die neue Runde beginnt. 
-Nemo kann diese Fähigkeit nur 1 Mal pro Runde einsetzten.
-Wie oft Nemo Time im gesamten Kampf einsetzten kann, liegt an der Batterieleiste des Armbandes, welche unter der HP-Leiste von Nemo zu sehen ist. Ist diese verbraucht, kann Nemo im Kampf kein Time mehr einsetzten. Innerhalb eines Kampfes kann jedoch Nemo einen Trank benutzen, der eine Batterie auflädt. Nach dem Kampf laden sich die Batterien automatisch wieder auf.
+Nemo kann diese Fähigkeit nur **1 Mal pro Runde** einsetzten.
+Wie oft Nemo Time im gesamten Kampf einsetzten kann, liegt an der Batterieleiste des Armbandes, welche unter der HP-Leiste von Nemo zu sehen ist. Ist diese verbraucht, kann Nemo im Kampf kein Time mehr einsetzten. Innerhalb eines Kampfes kann jedoch Nemo einen Trank benutzen, der eine Batterie auflädt. **_Nach dem Kampf laden sich die Batterien automatisch wieder auf._**
 
 **Item**: Wie in allen Rollenspielen öffnet sich mit der Aktion Item sich das Inventar. In diesem befinden sich Tränke, die Nemo heilen, die Defence für einen bestimmten Zeitraum erhöhen oder Batterien aufladen.
 
@@ -162,7 +162,7 @@ Informationen zum Tester:
 **Gedanken zum Vision Statement:**
 
 Testperson mag es. Ist interessiert durch den Vergleich zu _"Pokemon"_.
-Kindheit wird durch Pokemon angesprochen. Durch den Explorer Part im Tester ist er interessiert an den historischen Ereignissen im Spiel. Er findet das Vision Statement einfach zu verstehen, er weiß worauf er sich einlässt. _"I Know what i'm getting"_
+Kindheit wird durch Pokemon angesprochen. Durch den Explorer Part im Tester ist er interessiert an den historischen Ereignissen im Spiel. Er findet das Vision Statement einfach zu verstehen, er weiß worauf er sich einlässt. _"I Know what i'm getting."_
 
 
 ***
@@ -181,18 +181,18 @@ _"Du bist ein Zeitreisender, gefangen in der Vergangenheit auf der Suche nach ei
 
 
 **Gedanken zum unique Selling Point:**
-> Erster Gedanke: "That is interesting to me, because it is unique and that is what i like / It is a Subject i enjoy" Durch das Interesse an historischen Elementen
+> Erster Gedanke: "That is interesting to me, because it is unique and that is what i like / It is a Subject i enjoy" Durch das Interesse an historischen Elementen.
 
 **Frage gestellt ob der Tester Interesse hat es zu kaufen:**
 > Das Interesse es zu kaufen besteht. "Character seem interesting" Fragt sich selbst direkt Dinge zur Story. Bspw. Wie kommt Nemo zurück in seine Welt?
 
 > Selling Point Beschreibung weckt Neugier an der Geschichte INNERHALB des Games.
 
-> Tester zeigt großes Interesse, da die Devs. erst das Historische herausgehoben haben und nicht, dass es um Nemo einen unbekannten Held geht. Außerdem empfindet der Tester Nemo als interessanter, da er nicht grelle Farben hat und nicht offensichtlich wie ein Held aussieht
+> Tester zeigt großes Interesse, da die Devs. erst das Historische herausgehoben haben und nicht, dass es um Nemo einen unbekannten Held geht. Außerdem empfindet der Tester Nemo als interessanter, da er nicht grelle Farben hat und nicht offensichtlich wie ein Held aussieht.
 
 
 **Reaktion auf die weiteren Informationen zu dem Game:**
-> Keyfeatures werden hier heraus genommen und die Testperson ist nun mehr interessiert, da Informationen herausgepickt werden, um das Game tiefer zu beschreiben. Bspw.: Es ist ein Single-Player
+> Keyfeatures werden hier heraus genommen und die Testperson ist nun mehr interessiert, da Informationen herausgepickt werden, um das Game tiefer zu beschreiben. Bspw.: Es ist ein Single-Player.
 
 > Durch die weitere Beschreibung des Games, kann der Spieler eine größere Sympathie entwickeln, da hier genauer beschrieben wird was im Game vorkommt.
 
@@ -203,13 +203,13 @@ _"Du bist ein Zeitreisender, gefangen in der Vergangenheit auf der Suche nach ei
 
 ### Script
 
-_Der Tester wird nun von Level zu Level schreiten. Dieser wird pro Level eine Beschreibung seiner Gedanken und Meinung wiedergeben. Das Script wurde bereit gelegt von Michelle (Artist, Writer)_
+_Der Tester wird nun von Level zu Level schreiten. Dieser wird pro Level eine Beschreibung seiner Gedanken und Meinung wiedergeben. Das Script wurde bereit gelegt von Michelle (Artist, Writer)._
 
 
 **Story Anfang:**
 > Der Anfang weckt Neugier beim Tester, vor allem da Epanox (ein Unbekannter) der Testperson ins Auge springt, da er direkt als Begleiter implementiert.
 
-> Tester fände eine Anfangsanimation schön, da der Spieler nur mit Dialogbox zu Beginn interagiert. Bspw.: Dass man Nemo durch das Labor laufen sieht
+> Tester fände eine Anfangsanimation schön, da der Spieler nur mit Dialogbox zu Beginn interagiert. Bspw.: Dass man Nemo durch das Labor laufen sieht.
 
 
 **1 level - Ägypten Script 1 (Tutorial Level)**
@@ -304,15 +304,15 @@ _Der Tester wird nun von Level zu Level schreiten. Dieser wird pro Level eine Be
 
 Als Team haben wir uns von vorne hinein entschieden, dass das Kampfsystem, dem von Final Fantasy und Pokémon ähnlich aussehen soll. So soll der Spieler aus 4 verschiedenen Aktionen auswählen können. 
 
-Attack: Das direkte Angreifen des Gegners, um ihm Schaden zuzufügen
+> Attack: Das direkte Angreifen des Gegners, um ihm Schaden zuzufügen
 
-Item: Das Öffnen des Inventars, um Items zu nutzen, die Nemo heilen oder unterstützen.
+> Item: Das Öffnen des Inventars, um Items zu nutzen, die Nemo heilen oder unterstützen.
 
-Escape: Die Flucht aus dem Kampf, wenn dieser zu schwierig ist.
+> Escape: Die Flucht aus dem Kampf, wenn dieser zu schwierig ist.
  
 Um das Kampfsystem aber unserem Spiel anzupassen, haben wir einen „Zauberspruch“ eingesetzt, wie es typisch in Final Fantasy ist.
 
-Time: Ermöglicht dem Spieler, 2 Aktionen innerhalb von 1 Runde auszuführen. Dabei darf der Spieler entscheiden, ob er 2-mal angreifen möchte, oder eine andere Aktion auszuwählen. Innerhalb einer Runde kann der Spieler jedoch nur 1-mal Time einsetzten. Jedes Mal, wenn Time eingesetzt wird, verliert Nemo eine Batterie. Sind alle Batterien verbraucht, kann der Spieler in diesem Kampf kein Time mehr einsetzten. Es gibt jedoch ein Item, welches dem Spieler ermöglicht, eine Batterie wieder aufzufüllen, um nochmal Time einzusetzen.
+> Time: Ermöglicht dem Spieler, 2 Aktionen innerhalb von 1 Runde auszuführen. Dabei darf der Spieler entscheiden, ob er 2-mal angreifen möchte, oder eine andere Aktion auszuwählen. Innerhalb einer Runde kann der Spieler jedoch nur 1-mal Time einsetzten. Jedes Mal, wenn Time eingesetzt wird, verliert Nemo eine Batterie. Sind alle Batterien verbraucht, kann der Spieler in diesem Kampf kein Time mehr einsetzten. Es gibt jedoch ein Item, welches dem Spieler ermöglicht, eine Batterie wieder aufzufüllen, um nochmal Time einzusetzen.
 
 Pro Runde ist nur eine Aktion möglich.
 Ausnahme: Time. Betätigt der Spieler Time, geltet dies nicht als Aktion und erst die Aktionen innerhalb von Time werden gezählt.  
@@ -337,7 +337,11 @@ Das Schiff hat, wie in Zelda, eine bestimmte HP-Anzeige, die aus 3 Balken besteh
 ![Testflow3](https://user-images.githubusercontent.com/103375187/178702719-77a6b5f5-fd8e-4303-83c0-087bfc4c8c8c.png)
 
 
-Um den Loot anwenden zu können gibt es zwei verschiedene Faktoren zu beachten. Zum einen, ob man sich innerhalb eines Kampfes und zum andern, ob man sich außerhalb eines Kampfes befindet. Der Einfachheit halber hat sich unser Team dazu entschieden die I-Taste für das Inventar außerhalb eines Kampfes zu besetzen, da sich die Spieler diese Taste hier eher merken können. Wenn das Inventar offen ist, hat der Spieler die Möglichkeit Items auszuwählen oder Armor anzuziehen bzw. diese auszutauschen. Bei Armor gibt es sowohl die Helm-Option, als auch die Rüstungs-Option. In dieser Kategorie hat der Spieler auch eine gewisse Auswahl an Waffen, die er je nach bereits gefunden Loot, anwenden kann. Außerhalb eines Kampfes ist es auch möglich seine Defence oder Health-Points, mit gewissen Items, aufzustocken. Innerhalb eines Kampfes kann das Inventar als eine Runden-Option gewählt werde, um sowohl seine Health als auch seine Defence wiederherzustellen. Hier ist die Besonderheit, dass nur innerhalb eines Kampfes die Chance besteht, wenn die Batterien leer sein sollten, die Ability aufzuladen, da nach jedem Kampf die Ability-Batterie automatisch aufgeladen wird, um bereit für den nächsten Gegner zu sein. 
+Um den Loot anwenden zu können gibt es zwei verschiedene Faktoren zu beachten. 
+
+Zum einen, ob man sich innerhalb eines Kampfes und zum andern, ob man sich außerhalb eines Kampfes befindet. Der Einfachheit halber hat sich unser Team dazu entschieden die I-Taste für das Inventar außerhalb eines Kampfes zu besetzen, da sich die Spieler diese Taste hier eher merken können. Wenn das Inventar offen ist, hat der Spieler die Möglichkeit Items auszuwählen oder Armor anzuziehen bzw. diese auszutauschen. Bei Armor gibt es sowohl die Helm-Option, als auch die Rüstungs-Option. In dieser Kategorie hat der Spieler auch eine gewisse Auswahl an Waffen, die er je nach bereits gefunden Loot, anwenden kann. 
+
+Außerhalb eines Kampfes ist es auch möglich seine Defence oder Health-Points, mit gewissen Items, aufzustocken. Innerhalb eines Kampfes kann das Inventar als eine Runden-Option gewählt werde, um sowohl seine Health als auch seine Defence wiederherzustellen. Hier ist die Besonderheit, dass nur innerhalb eines Kampfes die Chance besteht, wenn die Batterien leer sein sollten, die Ability aufzuladen, da nach jedem Kampf die Ability-Batterie automatisch aufgeladen wird, um bereit für den nächsten Gegner zu sein. 
 
 ***
 
@@ -351,14 +355,20 @@ Unser Team hat sich insgesamt für einen typischen Ablauf beim Loot sammeln ents
 ![Testflow5](https://user-images.githubusercontent.com/103375187/178159667-4f9b5d53-4b5c-4a33-ba55-810a4351deb6.png)
 
 
-Für die Steuerung des Charakters hat das Artist-Team unserer Gruppe die übliche WASD-Kombination gewählt, da diese die Standardeinstellung in den meistens Computerspielen ist. So müssen sich die Spieler nicht an eine extra Tastenkombination gewöhnen und können direkt spielen. Für neue Spieler auf dem PC wird die Steuerung ausführlich im Tutorial-Level erklärt. Um das Spiel zu pausieren und eine einfache Flucht aus diesem zu ermöglichen, wurde die Escape-Taste zum Verlassen des Spiels festgelegt. Das Team hat sich weiterhin darauf geeinigt, mit der Belegung der I-Taste, die am einfachsten für den Spieler zu merkende Taste zu belegen, um das Inventar zu öffnen. So muss der Spieler sich nicht immer eine extra Taste merken, sondern kann mit der einfachen Abkürzung, I für Inventar, jeder Zeit das Inventory öffnen und schließen. Das Interagieren mit Gegenständen, Truhen zum Looten sowie Gegnern hat das Team letztendlich auf die F-Taste gelegt, da der Player an dieser den einfachsten Zugang hat und in hektischen Situationen schnell seinen Loot aufsammeln und verschwinden, oder zum nächsten Gegner gehen kann.  
+Für die Steuerung des Charakters hat das Artist-Team unserer Gruppe die übliche WASD-Kombination gewählt, da diese die Standardeinstellung in den meistens Computerspielen ist. So müssen sich die Spieler nicht an eine extra Tastenkombination gewöhnen und können direkt spielen. 
+
+Für neue Spieler auf dem PC wird die Steuerung ausführlich im Tutorial-Level erklärt. Um das Spiel zu pausieren und eine einfache Flucht aus diesem zu ermöglichen, wurde die Escape-Taste zum Verlassen des Spiels festgelegt. Das Team hat sich weiterhin darauf geeinigt, mit der Belegung der I-Taste, die am einfachsten für den Spieler zu merkende Taste zu belegen, um das Inventar zu öffnen. So muss der Spieler sich nicht immer eine extra Taste merken, sondern kann mit der einfachen Abkürzung, I für Inventar, jeder Zeit das Inventory öffnen und schließen. 
+
+Das Interagieren mit Gegenständen, Truhen zum Looten sowie Gegnern hat das Team letztendlich auf die F-Taste gelegt, da der Player an dieser den einfachsten Zugang hat und in hektischen Situationen schnell seinen Loot aufsammeln und verschwinden, oder zum nächsten Gegner gehen kann.  
 
 ***
 
 ![Testflow6](https://user-images.githubusercontent.com/103375187/178160082-7c8d90d2-96e9-4527-99f3-f9c9fd3576c5.png)
 
 
-Die Steuerung des Schiffs unterscheidet sich dabei nicht grundlegen von der des Spielers. So kann ein Wikinger-Schiff, da es von seinem Segel und dem Wind stetig weiter vorangetrieben wird, normalerweise nicht so einfach auf offener See anhalten. Das Design-Team hat sich daher dazu entschieden dieses Feature auch im Spiel einzubauen und das Schiff nicht anhalten zu lassen. So kann der Player das Schiff zwar mit der W-Taste beschleunigen und mit dem Drücken der S-Taste etwas abbremsen, falls ihm die Geschwindigkeit zu hoch sein sollte, allerdings kann das Schiff nicht gestoppt werden und setzt seine Fahrt über den Ozean stetig fort. Zusätzlich kann der Spieler mit dem Drücken der A-, sowie D-Taste das Schiff nach links und rechts lenken, um den Hindernissen im Level auszuweichen und zu verhindern, dass das Schiff sinkt.  
+Die Steuerung des Schiffs unterscheidet sich dabei nicht grundlegen von der des Spielers. So kann ein Wikinger-Schiff, da es von seinem Segel und dem Wind stetig weiter vorangetrieben wird, normalerweise nicht so einfach auf offener See anhalten. 
+
+Das Design-Team hat sich daher dazu entschieden dieses Feature auch im Spiel einzubauen und das Schiff nicht anhalten zu lassen. So kann der Player das Schiff zwar mit der W-Taste beschleunigen und mit dem Drücken der S-Taste etwas abbremsen, falls ihm die Geschwindigkeit zu hoch sein sollte, allerdings kann das Schiff nicht gestoppt werden und setzt seine Fahrt über den Ozean stetig fort. Zusätzlich kann der Spieler mit dem Drücken der A-, sowie D-Taste das Schiff nach links und rechts lenken, um den Hindernissen im Level auszuweichen und zu verhindern, dass das Schiff sinkt.  
 
 ***
 
@@ -435,11 +445,11 @@ Durch Zeitmangel konnten wir keinen UI Test machen und mussten ihn so auf Woche 
 
 **Laufen:**
 
-Testen der Lauf-Animation
+Testen der Lauf-Animation:
 * Normales Laufen sind 4 Frames, weil wir 4 Bilder für die Lauf-Animation erstellt haben
 * * 4 Bilder pro Sekunde
 
-Wir verändern das Abspielen der Frames um die Animation des Laufens zu testen
+Wir verändern das Abspielen der Frames um die Animation des Laufens zu testen:
 * Stellen wir das Abspielen auf 1 Sekunde, wird 1 Bild pro Sekunde abgespielt, was für das menschliche Auge zu langsam ist und daher als humpeln oder "abgehaktes" Laufen wahrgenommen wird. Deshalb eignet sich diese Einstellung nicht als Laufanimation.
 
 * Wenn die FPS-Zahl auf 6 Frames gestellt wird wirkt der Charakter als ob er sehr zügig durch die Welt laufen würde. Diese Einstellung ist bereits ein wenig zu schnell und wirkt wie ein unnatürlicher Laufstil. Sie eignet sich daher nicht als Grundeinstellung für die Laufanimation.
@@ -450,8 +460,8 @@ Wir verändern das Abspielen der Frames um die Animation des Laufens zu testen
 
 **Rennen:**
 
-Testen der Renn-Animation
-* Normales Rennen sind 6 Frames um eine schnellere Lauf-Animation abzuspielen
+Testen der Renn-Animation:
+* Normales Rennen sind 6 Frames um eine schnellere Lauf-Animation abzuspielen.
 * Siehe Testen Laufen
 * Das Team hat sich auf 6 Frames als Renn-Animation geeinigt, da diese als perfekte Kombination aus nicht zu schnell und nicht zu langsam Laufen enthält.
 
@@ -517,6 +527,7 @@ _Der UI Test, welcher in Woche 3 auf Papier stattfinden sollte, haben wir in Woc
 
 
 Es hat kein weiteres Playtesting mehr stattgefunden, da wir noch an den Verbesserungen zum Playtesting 1 saßen. Wir wollten erst alle Kritikpunkte, die an uns weitergegeben wurde verbessern, bevor ein zweites Testing stattfindet. 
+
 Währenddessen saßen wir an der verbesserten Grafik und fügten alle Tiles, welche für Level 1 notwendig waren in einen Atlas, um in Tiled die finale Map zu bauen. Somit wird der nächste Test nicht mehr in Game Maker stattfinden, sondern in Raylib. Somit können wir testen, ob die Grafik in Raylib funktioniert und gleichzeitig auch die Mechaniken kontrollieren.
 
 
