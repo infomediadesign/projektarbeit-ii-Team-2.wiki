@@ -375,6 +375,7 @@ Die Steuerung des Schiffs unterscheidet sich dabei nicht grundlegen von der des 
 
 [Kampfsystem_Berechnung.pdf](https://github.com/infomediadesign/projektarbeit-ii-Team-2/files/9159013/Kampfsystem_Berechnung.pdf)
 
+***
 
 
 ***
