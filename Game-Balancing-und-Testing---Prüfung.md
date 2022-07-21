@@ -269,7 +269,7 @@ _Der Tester wird nun von Level zu Level schreiten. Dieser wird pro Level eine Be
 > Ende wurde gut aufgenommen. Der Tester denkt, dass Spieler sich vielleicht dann die Frage stellt, ob alles nur ein Traum war.
 
 
-> Am ende konnte der Tester sagen, dass Nemo ein Niemand war, der sich alleine gefühlt hat. Durch die Story gab es einen guten Turn-around von nemo, vor allem zu sehen an den letzten Worten von Nemo zu Epanox.
+> Am Ende konnte der Tester sagen, dass Nemo ein Niemand war, der sich alleine gefühlt hat. Durch die Story gab es einen guten Turn-around von Nemo, vor allem zu sehen an den letzten Worten von Nemo zu Epanox.
 > _"Nemo came out of the shell, they not gonna be the same person."_
 
 
