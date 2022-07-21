@@ -429,6 +429,29 @@ Wir verändern das Abspielen der Frames um die Animation des Laufens zu testen
 **Rennen:**
 
 Testen der Renn-Animation
+* Normales Rennen sind 6 Frames um eine schnellere Lauf-Animation abzuspielen
+* Siehe Testen Laufen
+* Das Team hat sich auf 6 Frames als Renn-Animation geeinigt, da diese als perfekte Kombination aus nicht zu schnell und nicht zu langsam Laufen enthält.
+
+
+**Agiert (Mit einer Hitbox / oder Gegner):**
+* Sowohl der Spieler, als auch der Gegner besitzen eine Hitbox. Kollidiert Nemo mit der Hitbox des Gegners, so wird er automatisch in den "Battlescreen" transferiert und der Kampf beginnt.
+
+
+
+**Kollision:**
+* Mit Wänden und Objekten in den Räumen kann der Charakter auch kollidieren. Um zu verhindern, dass Nemo auf oder in diese Objekte gehen kann, hat das Programmierer-Team dafür gesorgt, dass Nemo nur im unteren Teil mit den Säulen kollidieren kann und hinter diesen entlang laufen kann, um unnötige Bugs und Glitches zu verhindern.
+
+
+
+**Battlescreen:**
+* Im aktuellen Battlescreen sind verschiedenste Stats bereits testbar. Dabei kann der Spieler bereits eine Vorschau des eigentlichen Screens sehen und verschiedene Stats austauschen und probieren. Zur Fertigstellung fehlt dem Screen noch das eigentliche Design, welches vom Design-Team geplant und entworfen wurde.
+
+
+
+**Idle-Animation:**
+* Die Idle-Animation besteht aus 4 Frames. Das Team hat sich auf diese Zahl geeinigt, damit der natürliche Touch des "Mütze richten" beibehalten wird. Insgesamt stellt die Animation allerdings nur ein extra Feature dar, das der SPieler entdecken kann.
+
 
 
 
