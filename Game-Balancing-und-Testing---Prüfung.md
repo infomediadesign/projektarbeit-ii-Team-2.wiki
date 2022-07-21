@@ -276,14 +276,6 @@ _Der Tester wird nun von Level zu Level schreiten. Dieser wird pro Level eine Be
 
 
 ## 04.07.2022 - 10.07.2022 (Woche 3)
-* Kampfsystem-Berechnung
-
-Hier haben wir alles was wir am 07.07.2022 berechnet haben in eine PDF zusammen gefasst.
-
-[Kampfsystem_Berechnung.pdf](https://github.com/infomediadesign/projektarbeit-ii-Team-2/files/9126167/Kampfsystem_Berechnung.pdf)
-
-
-***
 
 
 * Erstellung von Testkombinationstabellen, Test Trees, Test Flow Diagrammen
