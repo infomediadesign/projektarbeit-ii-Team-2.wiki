@@ -482,9 +482,11 @@ https://user-images.githubusercontent.com/103375187/180217073-252f3362-d671-42d9
 
 ### Kampfsystem-Test
 
+Der erste Test für das Kampfsystem konnte schon erstellt werden. Unsere Programmierer schafften es in einem simplen Layout, die ersten Funktionen darzustellen. Das Design wird nun nach und nach implementiert und die einzelnen Mechaniken zugewiesen. 
 
 
-**Erster Test für das Kampfsystem**
+_**Im Video sieht man verschiedene Stats. HP (Health Points), STR = Stärke/Attack und DEF = Defence sind unsere Standart-Stats. Speed ist das Würfelsystem, das festlegt wer zuerst angreifen darf. Hier wurden mit Stats von Nemo und einen unserer Gegner gearbeitet.**_
+
 
 
 https://user-images.githubusercontent.com/103375187/180217311-85af7c1c-abd9-4dbd-afba-95ad512afba2.mp4
