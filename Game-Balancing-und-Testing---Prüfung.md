@@ -411,6 +411,26 @@ _Aus Zeitmangel konnten wir noch nicht Level 2 testen, ob die Platzierungen der 
 
 ### Spielmechaniken - Funktion
 
+**Laufen:**
+
+Testen der Lauf-Animation
+* Normales Laufen sind 4 Frames, weil wir 4 Bilder für die Lauf-Animation erstellt haben
+* * 4 Bilder pro Sekunde
+
+Wir verändern das Abspielen der Frames um die Animation des Laufens zu testen
+* Stellen wir das Abspielen auf 1 Sekunde, wird 1 Bild pro Sekunde abgespielt, was für das menschliche Auge zu langsam ist und daher als humpeln oder "abgehaktes" Laufen wahrgenommen wird. Deshalb eignet sich diese Einstellung nicht als Laufanimation.
+
+* Wenn die FPS-Zahl auf 6 Frames gestellt wird wirkt der Charakter als ob er sehr zügig durch die Welt laufen würde. Diese Einstellung ist bereits ein wenig zu schnell und wirkt wie ein unnatürlicher Laufstil. Sie eignet sich daher nicht als Grundeinstellung für die Laufanimation.
+
+* Auf 8 Frames pro Sekunde sieht der Charakter aus als ob er durch die Welt sprinten würde. Ähnlich wie in einem Cartoon. Diese Einstellung würde sich als extra Speed, beispielweise beim drücken der Shift-Taste eignen und könnte ein extra Feature im Spiel darstellen. Als Grundeinstellung zum laufen eignet sie sich allerdings nicht, da sie deutlich zu schnell ist.
+
+
+
+**Rennen:**
+
+Testen der Renn-Animation
+
+
 
 **Kollision mit Gegner**
 
