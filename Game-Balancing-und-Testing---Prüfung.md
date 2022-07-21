@@ -329,10 +329,14 @@ Das Schiff hat, wie in Zelda, eine bestimmte HP-Anzeige, die aus 3 Balken besteh
 ![Testflow3](https://user-images.githubusercontent.com/103375187/178702719-77a6b5f5-fd8e-4303-83c0-087bfc4c8c8c.png)
 
 
+Um den Loot anwenden zu können gibt es zwei verschiedene Faktoren zu beachten. Zum einen, ob man sich innerhalb eines Kampfes und zum andern, ob man sich außerhalb eines Kampfes befindet. Der Einfachheit halber hat sich unser Team dazu entschieden die I-Taste für das Inventar außerhalb eines Kampfes zu besetzen, da sich die Spieler diese Taste hier eher merken können. Wenn das Inventar offen ist, hat der Spieler die Möglichkeit Items auszuwählen oder Armor anzuziehen bzw. diese auszutauschen. Bei Armor gibt es sowohl die Helm-Option, als auch die Rüstungs-Option. In dieser Kategorie hat der Spieler auch eine gewisse Auswahl an Waffen, die er je nach bereits gefunden Loot, anwenden kann. Außerhalb eines Kampfes ist es auch möglich seine Defence oder Health-Points, mit gewissen Items, aufzustocken. Innerhalb eines Kampfes kann das Inventar als eine Runden-Option gewählt werde, um sowohl seine Health als auch seine Defence wiederherzustellen. Hier ist die Besonderheit, dass nur innerhalb eines Kampfes die Chance besteht, wenn die Batterien leer sein sollten, die Ability aufzuladen, da nach jedem Kampf die Ability-Batterie automatisch aufgeladen wird, um bereit für den nächsten Gegner zu sein. 
+
 ***
 
 ![Testflow4](https://user-images.githubusercontent.com/103375187/178158611-3a7e999d-ec13-4e87-81b1-01dddabed1cc.png)
 
+
+Unser Team hat sich insgesamt für einen typischen Ablauf beim Loot sammeln entschieden. Hier unterschieden wir zwischen Loot, der außerhalb eines Kampfes gefunden werden kann und von Loot, der von Gegnern fallen gelassen wird. Items, wie Heal-Potions, Defence-Potions und Ability-Potions können mehrfach in Schatztruhen gefunden werden. Genauso wie Rüstungsteile. Hierbei geht es vor allem darum Glück zu haben, wann und wo, welche Items gefunden werden. Die Gegner besitzen vor allem Artefakte, welche für die Story wichtig sind. Jedoch werden ab Level 2 von den Endgegnern Waffen fallen gelassen, die Nemo ausrüsten kann, um einen verstärkten Angriff zu haben.
 
 ***
 
