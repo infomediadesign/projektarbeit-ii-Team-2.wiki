@@ -249,7 +249,7 @@ _Der Tester wird nun von Level zu Level schreiten. Dieser wird pro Level eine Be
 
 > Mechanik von den Pfeilen die vom Himmel regnen, ist sehr gut, da der Tester es mag herausgefordert zu werden wie im Maya Tempel, da auch hier wieder Nemos Leben auf dem Spiel steht.
 
-> Plot Development (Story) wie die Zeitschatten nun offensichtlich Menchen kontrollieren können, spiegelt dem Tester die Macht dieser Wesen wieder. Die Testperson ist sehr angetan davon.
+> Plot Development (Story) wie die Zeitschatten nun offensichtlich Menschen kontrollieren können, spiegelt dem Tester die Macht dieser Wesen wieder. Die Testperson ist sehr angetan davon.
 
 > Tester lernt Gravis kennen und erkennt auch direkt seinen ernsten und dramatischen Charakter. Gravis gibt dem Spieler direkt einen Denkanstoß von den Dingen, die dieser durchgehend getan hat (alias Butterfly-Effect).
 
