@@ -95,23 +95,33 @@ _Ergebnisse:_
 ### Custodia Kampfsystem
 
 Startet ein Kampf, so wird zuerst entschieden, wer zuerst angreifen darf. Dazu dient ein Würfelsystem, welches mit Werten von 1 bis 6 rechnet. Derjenige, mit dem höchsten Wert, darf anfangen.
+
+
 Wie gut jemand würfelt, hängt ebenso vom Glückswert ab. Wie in bekannten PnP Spielen, haben alle Charaktere wie Gegner einen gesetzten Glückswert. Nemo hat, zum Beispiel, einen Glückswert von +1. Würfelt Nemo nun eine 5 wird sein Glückswert dazugerechnet und hat nun als Endwert eine 6.
-_Beispiel: Nemo (Spieler) würfelt eine (5 +1) 6 und der Gegner eine (2 +2) 4, so beginnt Nemo und darf in der Runde zuerst angreifen. Der Glückswert ist bei allen Gegnern fest, Nemo kann seinen Glückswert jedoch durch Rüstungen erhöhen.
+_Beispiel: Nemo (Spieler) würfelt eine (5 +1) 6 und der Gegner eine (2 +2) 4, so beginnt Nemo und darf in der Runde zuerst angreifen. Der Glückswert ist bei allen Gegnern fest, Nemo kann seinen Glückswert jedoch durch Rüstungen erhöhen._
+
+
 Um zu veranschaulichen, wer zuerst angreifen darf, gibt es auf dem Bildschirm zwei Uhren. 
-Nemo = Blau Gegner = Rot
+* Nemo = Blau 
+* Gegner = Rot
+
 Würfelt Nemo eine höhere Zahl als sein Gegner, so zeigt seine Uhr, 0 Uhr an und die des Gegners 9 Uhr. Hat Nemo angegriffen, geht die Uhr vom Gegner auf 0 Uhr und dieser kann angreifen. Haben beide Seiten ihre Aktionen betätigt, sozusagen beide stehen auf 0 Uhr, ist die Runde vorbei und es wird neu gewürfelt.
 
+
 Insgesamt besitzt Nemo vier verschiedene Aktionen, die zur Auswahl stehen.
+
 
 **Attack**: Der Spieler greift den Gegner an. 
 Der Schaden rechnet sich Attacke (Angreifer) – Verteidigung (Angegriffener) aus. 
 _Beispiel: Nemos Attack-Schaden liegt bei 5. Der Gegner hat 2 Verteidigungspunkte. So macht Nemo insgesamt 3 Schaden.
 
 **Time**: Durch das Zeitarmband hat Nemo die Fähigkeit, die Zeit zu manipulieren. Dabei werden die Zeiger der Uhren von Nemo und seines Gegners manipuliert. 
-_Beispiel: Setzt Nemo seine Fähigkeit am Anfang einer Runde ein, so wird der Zeiger seines Gegners um 1 nach hinten gesetzt. Also von 9 Uhr auf 6 Uhr. Nemos Zeiger bleibt für 2 Aktionen auf 0 Uhr. Mit jeder Aktion, die dann Nemo ausführt, bewegt sich der Zeiger des Gegners 1 nach vorne.
+_Beispiel: Setzt Nemo seine Fähigkeit am Anfang einer Runde ein, so wird der Zeiger seines Gegners um 1 nach hinten gesetzt. Also von 9 Uhr auf 6 Uhr. Nemos Zeiger bleibt für 2 Aktionen auf 0 Uhr. Mit jeder Aktion, die dann Nemo ausführt, bewegt sich der Zeiger des Gegners 1 nach vorne._
+
 
 ![image](https://user-images.githubusercontent.com/99967950/179365580-c58a2cea-702d-4f2d-84f4-e80d54b213b6.png) 
 ![image](https://user-images.githubusercontent.com/99967950/179365586-e2cd5c29-1c97-4ece-9e15-dfd393c3b0c9.png)
+
 
 Tätigt Nemo seine Fähigkeit nach dem Angriff seines Gegners, so „friert“ er die Zeit ein und verhindert für 2 Aktionen, dass die neue Runde beginnt. 
 Nemo kann diese Fähigkeit nur 1 Mal pro Runde einsetzten.
