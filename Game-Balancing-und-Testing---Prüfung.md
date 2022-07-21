@@ -522,11 +522,14 @@ https://user-images.githubusercontent.com/103375187/180217311-85af7c1c-abd9-4dbd
 
 ### Software-Test
 
-> Die Programmierer konnten schon viele Funktionen in das Spiel implementieren. So kann Nemo schon einwandfrei Laufen und Sprinten. Kollisionen mit Objekten und Gegnern wurden auch schon eingebaut, somit kann bspw. der Battlescreen getriggert werden. 
-> Kampfmechaniken sind auch so weit eingefügt, dass man theoretisch ein simples und funktionsfähiges Kampfsystem besitzt, jedoch ist das Design noch nicht implementiert worden, woran die Programmierer gerade arbeiten.
-> Außerdem wird die erste Map gerade von den Programmierern eingesetzt, damit die ersten Tests in Raylib stattfinden können. 
-> Uns ist im Moment wichtig, dass am Battlescreen gearbeitet wird, da dieser einer der wichtigsten Punkte in unserem Game ist. Weshalb das unbedingt verbessert werden muss. 
-> Dazu kommt die Funktionalität des ersten Levels. Wir sind uns bewusst, dass früher oder später Buggs auftreten werden, jedoch können wir diese nur feststellen, wenn das Minimum von unserem Level steht. Die Programmierer haben zurzeit alles für das erste Level, weswegen wir als Designer-Team gerade zukünftige Tests planen um die Software zu verbessern. 
+Die Programmierer konnten schon viele Funktionen in das Spiel implementieren. So kann Nemo schon einwandfrei Laufen und Sprinten. Kollisionen mit Objekten und Gegnern wurden auch schon eingebaut, somit kann bspw. der Battlescreen getriggert werden. 
+
+Kampfmechaniken sind auch so weit eingefügt, dass man theoretisch ein simples und funktionsfähiges Kampfsystem besitzt, jedoch ist das Design noch nicht implementiert worden, woran die Programmierer gerade arbeiten.
+
+Außerdem wird die erste Map gerade von den Programmierern eingesetzt, damit die ersten Tests in Raylib stattfinden können. 
+Uns ist im Moment wichtig, dass am Battlescreen gearbeitet wird, da dieser einer der wichtigsten Punkte in unserem Game ist. Weshalb das unbedingt verbessert werden muss. 
+
+Dazu kommt die Funktionalität des ersten Levels. Wir sind uns bewusst, dass früher oder später Buggs auftreten werden, jedoch können wir diese nur feststellen, wenn das Minimum von unserem Level steht. Die Programmierer haben zurzeit alles für das erste Level, weswegen wir als Designer-Team gerade zukünftige Tests planen um die Software zu verbessern. 
 
 
 ***
