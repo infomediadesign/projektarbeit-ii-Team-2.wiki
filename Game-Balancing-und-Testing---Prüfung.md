@@ -345,3 +345,7 @@ Am 08.07.22 haben wir mit 4 Testern einen kleinen Gameplay-Test gemacht. Dazu ha
 
 [Fragebogen_u_Ergebnisse_08_07_22.pdf](https://github.com/infomediadesign/projektarbeit-ii-Team-2/files/9159180/Fragebogen_u_Ergebnisse_08_07_22.pdf)
 
+
+***
+
+## 11.07.22 - 17.07.22
