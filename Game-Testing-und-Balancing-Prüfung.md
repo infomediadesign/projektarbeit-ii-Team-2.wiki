@@ -146,6 +146,8 @@ Wie oft Nemo Time im gesamten Kampf einsetzten kann, liegt an der Batterieleiste
 ![Screenshot_1555](https://user-images.githubusercontent.com/103375187/180448456-f0634920-33ff-4cc2-8589-d0c480f2b64c.png)
 
 
+![Screenshot 2022-07-22 152351](https://user-images.githubusercontent.com/103375187/180448580-1671bcea-0ac3-4361-a8d2-775dc0223dc2.jpg)
+
 
 ***
 
