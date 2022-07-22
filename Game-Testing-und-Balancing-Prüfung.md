@@ -286,10 +286,16 @@ _Der Tester wird nun von Level zu Level schreiten. Dieser wird pro Level eine Be
 
 ![Tastenkombi](https://user-images.githubusercontent.com/103375187/180205904-edbbb924-dcb3-41b0-95de-56c03ee26a30.png)
 
+***
 
 ### Test Trees
 
 ![Testtree1](https://user-images.githubusercontent.com/103375187/178149318-983c10c0-ffab-4f6d-9e19-f6809d4f1d9b.png)
+
+
+Der Test-Tree um das ganze Spiel „Custodia“ ist so aufgebaut, dass man die einzelnen Inhalte erkennt. Darunter hat unser Team Optionen, UI, Charakter und Screens aufgeteilt. Bei den Optionen werden Unterpunkte wie Sound und Help bestimmt, um einem Außenstehenden erkenntlich zu machen, was an Konfigurationen in unserem Spiel vorhanden sind. Im UI werden übliche Elemente, wie beispielsweise die Dialogbox und das Inventory Icon angegeben. Bei den Charakteren werden unser Main-Charakter, Sidekick und Gegner vorgestellt, und anschließend noch einmal nach in Level unterteilt. Da wir verschiedene Screen-Layouts haben, stellen wir im Test-Tree auch noch einmal die einzelnen vorhandenen und nötigen Screens, wie Titel Screen, Game Screen und mehr. 
+
+***
 
 ![Testtree2](https://user-images.githubusercontent.com/103375187/178149909-ae358ea8-c484-4e6c-b05a-3b6ff860bdf0.png)
 
