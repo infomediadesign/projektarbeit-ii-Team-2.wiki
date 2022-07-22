@@ -134,13 +134,17 @@ Tätigt Nemo seine Fähigkeit nach dem Angriff seines Gegners, so „friert“ e
 Nemo kann diese Fähigkeit nur **1 Mal pro Runde** einsetzten.
 Wie oft Nemo Time im gesamten Kampf einsetzten kann, liegt an der Batterieleiste des Armbandes, welche unter der HP-Leiste von Nemo zu sehen ist. Ist diese verbraucht, kann Nemo im Kampf kein Time mehr einsetzten. Innerhalb eines Kampfes kann jedoch Nemo einen Trank benutzen, der eine Batterie auflädt. **_Nach dem Kampf laden sich die Batterien automatisch wieder auf._**
 
+![Screenshot_1556](https://user-images.githubusercontent.com/103375187/180448425-1b3f46f8-534e-4723-a0f7-e54748a939e7.png)
+
+
+
 **Item**: Wie in allen Rollenspielen öffnet sich mit der Aktion Item sich das Inventar. In diesem befinden sich Tränke, die Nemo heilen, die Defence für einen bestimmten Zeitraum erhöhen oder Batterien aufladen.
 
 **Escape**: Drückt der Spieler Escape, flüchtet Nemo aus dem Kampf. Dies kann der Spieler nur bei normalen Gegnern und nicht bei Bossen. Flüchtet der Spieler aus dem Kampf, verschwindet jedoch nicht der Gegner aus der Map, sondern bleibt an seiner Position. Versucht der Spieler wieder gegen diesen Gegner zu kämpfen, sind die HP des Gegners voll aufgefüllt.
 
 
+![Screenshot_1555](https://user-images.githubusercontent.com/103375187/180448456-f0634920-33ff-4cc2-8589-d0c480f2b64c.png)
 
-![Screenshot 2022-07-01 214147](https://user-images.githubusercontent.com/103375187/176959402-b77c851b-0098-4b11-8136-9cf22724eb6a.jpg)
 
 
 ***
