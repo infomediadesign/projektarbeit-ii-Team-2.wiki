@@ -31,7 +31,7 @@
 
 **Erste Tests von unserem Prototypen (1 Level) mit Testern am Montag den 27.06.2022**
 
-_Ergebnisse:_
+_Tests:_
 
 
 ![Test_Amelie](https://user-images.githubusercontent.com/103375187/177043019-cdc30ef9-a31a-4fb3-96c8-1f9d62c73864.jpg)
