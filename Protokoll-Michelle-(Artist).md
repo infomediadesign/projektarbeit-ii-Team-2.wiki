@@ -830,3 +830,9 @@ Enemy (Callidus) HP 30
 ![Dunkel_UI_Stats1807](https://user-images.githubusercontent.com/99967950/179597546-a12fc249-675c-4aee-86f0-c1aac52eb307.png)
 
 
+## 21.07
+Nachdem das Artist- Team alle neuen Tiles für das Ägypten-Level zusammen hatte, hat Jamey daraus einen Atlas gemacht und ich habe damit in Tiled das Ägypten- Level zusammengebaut.
+
+![Screenshot (1551)](https://user-images.githubusercontent.com/99967950/180807437-d07b4fb5-0794-422f-9d7d-7cf6683a4242.png)
+![Screenshot (1552)](https://user-images.githubusercontent.com/99967950/180807441-197e7f5c-cf30-48a3-8329-50f5d82468ca.png)
+
