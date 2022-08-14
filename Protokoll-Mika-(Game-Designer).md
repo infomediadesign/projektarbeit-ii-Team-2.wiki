@@ -8,13 +8,19 @@
 07. Mai 2022
 08. Mai 2022
 10. bis 17 Mai 2022
+In der Zeit vom 10ten bis 17ten Mai 2022 habe ich 2 Animationen (Slice-Animation für Schwertkämpfe und Explosions-Animation für Bogentreffer) für die Kämpfe in unserem Spiel "Custodia" erstellt. Da ich in dieser Hinsicht noch keinerlei Erfahrung hatte, war es schwierig die Animation realitätsgetreu darzustellen. Ich hatte erst nach mehreren Versuchen (siehe "verworfene Versuche") die Slice-Animation so erstellt, dass sie einen Schwertschwung darstellte und als solch eine erkannt werden konnte. Die Explosions-Animation stellte anschließend weniger Schwierigkeiten dar, da ich nun eine Vorstellung hatte, wie solch eine Animation perspektivisch aussehen musste, und sie nach wenigen Anpassungen abschlißen konnte. 
+     
 18. Mai 2022
 18. bis 21. Mai 2022
 23. bis 26. Mai 2022
 30. bis 31. Mai 2022
 01. bis 02. Juni 2022
 03. Juni 2022
-04. bis 06. Juni 2022 
+Am dritten Juni 2022 habe ich eine Feuerachale  als Lichtquelle für das Pyramiden Level erstellt, da die Fackel (siehe "verworfene Versuche"), welche ich für dieses Level bereits erstellt hatte, nicht in das Ambiente der Pyramide gepasst hat. 
+
+04. bis 06. Juni 2022
+Am vierten und sechsten Juni 2022 habe ich eine Animation für das Feuer der Feuerschale erstellt. Schwierigkeit hierbei war, wie bei den Animationen vorher die fehlende Erfahurng und das realistische darstellen des Feuers. Trotz dieser Schwierigkeiten habe ich es beim ersten Versuch geschafft das Feuer relalistisch und in nur vier Frames korrekt darzuatellen. Zusätzlich habe ich für die Pyramide als Asset noch einnige Knochen von toten Tieren/Menschen erstellt, welche als "Dekoration" dienen. 
+
 09. bis 13. Juni 2022
 16. Juni 2022
 20. bis 25. Juni 2022
