@@ -1,6 +1,11 @@
 ## 26. April 2022
+Zu Beginn des Projektes, nach der Einigung auf die Reihenfolge der Level, sowie der Aufteilung der Designaufgaben, habe ich als Artist, mit Zuständigkeit für die Assets des Spiels, mit einem Helm begonnen. Da ich zu Beginn des Projektes noch keinerlei Erfahrung mit Pixelart hatte, musste ich bei meinen ersten Assets ein simples Desgin anwenden, um das richtige erstellen solcher Pixelart-Assets zu lernen. Der Helm ist eine Mischung aus römischen Legionärs- und ägyptischen Kampfhelmes, welche in der Zeit um ca. 50 v.Chr. verwendet wurden. Das Design ist sehr einfach gehalten und auch habe ich zu diesem Zeitpunkt noch nicht in Layern gearbeitet, sondern alle Schattierungen und farbliche Anpassungen in einem Frame gemacht. Die Schwierigkeit bei diesem ersten Asset lag daher darin, den Helm farblich richtig anzupassen und ihm die richtigen Schattierungen sowie Lichtverhältnisse zu geben. Des Weiteren musste ich darauf achten, dass der Helm bei der Farbgebung einen runden und realistischen Eindruck vermittelt und nicht wie 2D und plattgedrückt wirkt. Mit der wachsenden Erfahrung habe ich im Verlauf des Projekts gelernt, unterschiedliche Layer, für die verschiedenen Ebenen, in den Assets zu verwenden, da dies auch für die Schattierungen deutlich einfacher ist. Zu Übungszwecken habe ich den Helm in den folgenden Tagen/Wochen farblich den anderen geplanten Leveln angepasst. Verwendet wurden diese Designa nicht (siehe "verworfene Versuche"), da das Team das Projekt kürzen, und die anderen Level streichen musste. 
+   
 27. April 2022
+Nach dem ersten Helm habe ich mich anschließend an den ersten Waffen für den Hauptcharakter versucht. Designed habe dabei ein Schwert und einen Bogen Schwierigkeit hier war wieder, aufgrund manglender Erfahrung, die beiden Waffen mit einem realistischen Look zu versehen und ihnen die korrekten Schattierungen und Lichtverhältnisse zu geben. Da diese Waffen in den Augen des Teams gut gelungen waren, musste ich sie wenig bis gar nicht anpassen und konnte sie sogar als Vorlage für die später erstellten Waffen des Endgegner verwenden.
+ 
 28. April 2022
+Da das Team vom Spiel "Custodio" auch Heiltränke einbauen wollten, habe ich mich hier an einem Design für diese Tränke versucht. Dargestellt wurden ein Heil-, ein Schadens- und ein Fähigkeitentrank. Inspiriert hat mich dabei ein Youtube-Video, welches mir auch beim designen der Flaschen geholfen hat. Dennoch hatte ich bei den Tränken hatte ich größere Schwierigkeiten, was die korrekte Schattierung und das Darstellen als runde Glasflasche angeht, da das darstellen von runden Gegenständen in einem 2D-Spiel schwieriger war als erwartet. Ich musste das Design im laufe des Projektes anpassen, damit es im Level einen leichten und runden 3D-Effekt hat. 
 01. MAi 2022
 02. MAi 2022
 04. MAi 2022
@@ -29,7 +34,7 @@ Am vierten und sechsten Juni 2022 habe ich eine Animation für das Feuer der Feu
 07. Juli 2022
 08. Juli 2022
 09. Juli 2022
-Am neunten Juli 2022 habe ich für das Wikinger Level unseres Spiels einen Speziellen Helm für die Wikinger erstellt. Er soll eine Maske darstellen, die die gefährlichen, sowie grausamen Wikinger repräsentiert und ihre Feinde bereits beim bloßen Anblick in Angst und Schrecken versetzt. 
+Am neunten Juli 2022 habe ich für das Wikinger Level unseres Spiels einen Speziellen Helm für die Wikinger erstellt. Er soll eine Maske darstellen, die die gefährlichen, sowie grausamen Wikinger repräsentiert und ihre Feinde bereits beim bloßen Anblick in Angst und Schrecken versetzt. Basis für diesen Helm war mein erstes Helm-Asset, welches ich in der Form der Wikinger angepasst und verändert habe. 
 
 10. Juli 2022
 Am 10ten Juli 2022 habe ich, passend zum Wikinger Helm am Vortag, eine Rüstung erstellt,welche extra Schutz an den Schultern und dem Lendenbereich bietet und dennoch nicht zu schwer zu tragen war. 
