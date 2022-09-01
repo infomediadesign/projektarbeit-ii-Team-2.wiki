@@ -836,3 +836,7 @@ Nachdem das Artist- Team alle neuen Tiles für das Ägypten-Level zusammen hatte
 ![Screenshot (1551)](https://user-images.githubusercontent.com/99967950/180807698-f4f53785-627c-4515-865a-db27f50badde.png)
 ![Screenshot (1552)](https://user-images.githubusercontent.com/99967950/180807705-ee40f5f0-754f-421e-b3f1-83263d66ab89.png)
 
+## 31.08
+Uns fehlt noch der Game Over Screen, weshalb ich diesen Gepixelt habe. Es wird noch weiter bearbeitet und ich überlege mir, das Licht, welches herunterscheint, animieren zu lassen. Jedoch soll Jamey erstmal die Schrift einfügen und die Programmierer es schaffen lassen, das dieser Funktioniert.
+
+![GameOverScreen](https://user-images.githubusercontent.com/99967950/187896991-2d1e6496-7b96-43d3-84ce-9f221aaab64c.png)
