@@ -35,8 +35,14 @@ Ich habe mich heute um eine erste Rüstung für das Wikinger-Level unseres Spiel
 Ich habe im Zeitraum vom 18ten bis 21ten Mai die Explosionsanimation für Bogentreffer im Spiel erstellt. Diese Animation hat nach Überlegungen und Planung deutlich weniger Schwierigkeiten gemacht als die Sliceanimation für Schwerter, da ich jetzt mit mehr Erfahrung an dieser Animation arbeiten konnte. Das Team war insgesamt sehr zufrieden mit dieser Animation und rechnet damit die Animation ins Spiel zu integrieren.    
 
 ## 23. bis 26. Mai 2022
+Da das Team für die Pyramide noch weitere Assets benötigte, welche zur reinen Dekoration dienen konnten, habe ich mich die folgenden Tage an einigen Assets versucht, welche die Pyramide zur Unterhaltung der Spieler schmücken könnten. Ich habe mich zu Beginn an einfachen Särgen versucht, welche in der Pyramide hätten stehen können. Ich hatte allerdings zu diesem Zeitpunkt noch keinerlei Erfahrung im Pixeln solcher Perspektivischen Assets, weshalb diese Särge auch nicht verwendet wurden (siehe "verworfene Versuche").
+
 ## 30. bis 31. Mai 2022
+Ich habe mich heute zum ersten Mal an einer Vase versucht, welche Schätz beinhalten oder auch zur Dekoration dienen könnte. Das Design habe ich dabei einfach gehalten, hatte allerdings Schwierigkeiten dabei dem Ganzen einen 3D-Effekt zu geben, wie bereits bei den Särgen zuvor. Daher wurde die Vase auch nicht verwendet.
+  
 ## 01. bis 02. Juni 2022
+In diesen 2 Tagen habe ich eine Grabastätte für den Endboss unseres Tutorial Levels, den Pharao, erstellt. Für das Design habe ich mich an klassischen, mittelalterlichen Steinsärgen orientiert und diesem einen Ägyptischen "Touch" gegeben. Die Schwierigkeit bei dem Design war, wie zuvor bei den anderen Assets auch, das perspektvisch korrekte darstellen, des Ganzen und hat die meiste Zeit in Anspruch genommen. Insgesamt war das Feedback vom Team sehr positiv und der Sarg wurde nach einmaligem Umfärben (siehe "verworfene Versuche") ins Spiel übernommen.
+  
 ## 03. Juni 2022
 Am dritten Juni 2022 habe ich eine Feuerachale  als Lichtquelle für das Pyramiden Level erstellt, da die Fackel (siehe "verworfene Versuche"), welche ich für dieses Level bereits erstellt hatte, nicht in das Ambiente der Pyramide gepasst hat. 
 
@@ -44,6 +50,8 @@ Am dritten Juni 2022 habe ich eine Feuerachale  als Lichtquelle für das Pyramid
 Am vierten und sechsten Juni 2022 habe ich eine Animation für das Feuer der Feuerschale erstellt. Schwierigkeit hierbei war, wie bei den Animationen vorher die fehlende Erfahurng und das realistische darstellen des Feuers. Trotz dieser Schwierigkeiten habe ich es beim ersten Versuch geschafft das Feuer relalistisch und in nur vier Frames korrekt darzuatellen. Zusätzlich habe ich für die Pyramide als Asset noch einnige Knochen von toten Tieren/Menschen erstellt, welche als "Dekoration" dienen. 
 
 ## 09. bis 13. Juni 2022
+In der Zeit vom neunten bis 13ten Juni 2022 hat sich das Team fast ausschließlich auf die Erstellung der Prüfungsdokumente der Level und Content Design Prüfung fokusiert (siehe Level& Content Design Prüfung) und in diesem Zeitraum wenig an dem Spiel an sich gearbeitet. 
+
 ## 16. Juni 2022
 ## 20. bis 25. Juni 2022
 ## 26. bis 30. Juni 2022
