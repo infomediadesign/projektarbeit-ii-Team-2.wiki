@@ -10,10 +10,10 @@ Da das Team vom Spiel "Custodio" auch Heiltränke einbauen wollten, habe ich mic
 ## 01. Mai 2022
 Da ich bereits den Helm für unser erstes Level erstellt habe, fehlt für eine vollständige Rüstung noch ein Brustpanzer, den der Hauptcharakter im Spiel tragen kann, um sich besser gegen Gegner zu verteidigen. Zum designen des Panzers habe ich mich am Stil des Helmes orientiert und diesen im römischen Stil um 50 v.Chr. entworfen. Da ich mittlerweile ein wenig mehr Erfahrung im erstellen von Pixelart-Assets habe, fiel das farbliche Schattieren und Anpassen der Lichtverhälstnisse auf der Rüstung deutlich leichter. Den Brustpanzer habe ich für die anderen Level, im Laufe der folgenden Wochen, häufiger farblich angepasst. Sie wurden allerdings aus den gleichen Gründen verworfen wie die anderen Helme (siehe "verworfene Versuche"). Des Weiteren habe ich die ersten Punkte unserer Artbible verschriftlicht (siehe Artbible 1.0) und in unserem Team für Feedback abgegeben.  
   
-## 02. MAi 2022
+## 02. Mai 2022
 Für die Beleuchtung in der Pyramide habe ich mich heute an einer ersten, nicht animierten, Lichtquelle, in Form einer Fackel, versucht. Sie ist für einen ersten Versuch sehr gut gelungen, wurde allerdings später durch eine besser ins Ambiente passende und animierte Feuerschale ersetzt. 
 
-## 04. MAi 2022
+## 04. Mai 2022
 Am vierten Mai habe ich die erste Waffe der drei großen Endgegner in unserem Spiel erstellt. Das Team hatte sich auf 3 Waffen geeinigt (Kurzschwert, Lanze/Hellebarde, Bogen). Der Einfachheit halber habe ich zuerst das Kurzschwert erstellt, da ich ja bereits ein Schwert für den Helden des Spiels erstellt hatte und deshalb bereits mit der Erfahrung arbeiten konnte. Ich habe das Kurzschwert für den Gegner "Blau" mit seinen farblichen Merkmalen verziert und es deutlich kürzer, fast Dolch ähnlich, gestaltet.
         
 ## 05. Mai 2022
