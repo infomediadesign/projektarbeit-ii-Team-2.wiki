@@ -53,7 +53,8 @@
 ## 28.04 
 * Animation für Widersacher Blau und Pink gemacht und Zeichnungen von Widersacher Blau, Rot und Pink für die Art Bible
 ![Character Animationpink28 04](https://user-images.githubusercontent.com/99967950/171393415-220385b9-0b37-4961-ac3f-a625a3f7fd7d.gif)
-![Blau28 04GIF](https://user-images.githubusercontent.com/99967950/171393460-c7840358-c552-4758-aed0-75920e24b707.gif)
+![Blau Animation 28 04](https://user-images.githubusercontent.com/99967950/188138847-94d60d29-2d90-47b1-b802-c7a7dc5e16cc.gif)
+
 
 ![Character blue](https://user-images.githubusercontent.com/99967950/171394705-98c667c6-a2b6-4dcf-986c-f177b8abfa91.png)
 
