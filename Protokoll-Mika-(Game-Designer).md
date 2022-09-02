@@ -53,12 +53,19 @@ Am vierten und sechsten Juni 2022 habe ich eine Animation für das Feuer der Feu
 In der Zeit vom neunten bis 13ten Juni 2022 hat sich das Team fast ausschließlich auf die Erstellung der Prüfungsdokumente der Level und Content Design Prüfung fokusiert (siehe Level& Content Design Prüfung) und in diesem Zeitraum wenig an dem Spiel an sich gearbeitet. 
 
 ## 16. Juni 2022
+Beim heutigen Treffen der Artists hat das Team beschlossen noch einen speziellen Schlüssel zu erstellen, welchen wir für das Öffnen spezieller Truhen benötigen. Ich habe daher diesen Schlüssel erstellt. Da die Vorgabe für dieses spezielle Asset jedoch 16x16 Pixel waren, anstatt den sonstigen 32x32, war es deutlich schwieriger den Schlüssel gut erkenntlich und gleichzeitig detailreich darzustellen. Insgesamt war das Team mit dem Endprodukt hedoch so zufrieden, dass der Schlüssel direkt ins Spiel übernommen wurde.
+ 
 ## 20. bis 25. Juni 2022
+In dem Zweitraum vom 20ten bis 25ten Juni hat unser Art-Team die Aufgaben in Moodle, welche für das neue Moodul als Vorbereitung gestellt worden waren, bearbeitet. 
+ 
 ## 26. bis 30. Juni 2022
 In diesen Tagen musste ich das Arbeiten am Projekt aufgrund der Infektion mit dem Covid-19 Virus einstellen, da es mir in meinem gesundheitlichen Zustand nicht einmal möglich war das Bett zu verlassen.
   
 ## 31. Juni 2022
+Da wir zu diesem Zeitpunkt im Team noch mit mehr Level gerechnet hatten, habe ich am 31ten Juni eine erste Vase für das Level der Maya erstellt. Ich habe dabei die Fehler aus der ersten Vase des Tutorial-Levels nicht wiederholt und sie mit einem leichten 3D-Effekt designt. Zusätzlich habe ich mich an den vorher erstellten Moodboards orientiert, um die Vase möglichst Detailgetreu dazustellen. 
+ 
 ## 07. Juli 2022
+
 ## 08. Juli 2022
 ## 09. Juli 2022
 Am neunten Juli 2022 habe ich für das Wikinger Level unseres Spiels einen Speziellen Helm für die Wikinger erstellt. Er soll eine Maske darstellen, die die gefährlichen, sowie grausamen Wikinger repräsentiert und ihre Feinde bereits beim bloßen Anblick in Angst und Schrecken versetzt. Basis für diesen Helm war mein erstes Helm-Asset, welches ich in der Form der Wikinger angepasst und verändert habe. 
