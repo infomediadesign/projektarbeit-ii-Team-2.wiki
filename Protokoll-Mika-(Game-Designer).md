@@ -83,7 +83,7 @@ Am 12ten Juli 2022 habe ich für die Pyramide noch eine weitere Schatztruhe erst
 ## 13. Juli 2022
 Am 13ten Juli habe ich die Truhe farblich und formlich an die Pyramide angepasst, um sie besser in das Ambiente einzugliedern und habe begonnen eine Animation zum öffnen und schließen des Deckels zu erstellet. 
  
-14. Juli 2022
+## 14. Juli 2022
 Am 14ten Juli 2022 habe ich die Animation für die Schatztruhe fertig gestellt und noch eine farbliche Markierung eingefügt welche Symbolisiert, ob die Truhe geöffnet ist oder nicht. Das Problem bei der Animation war es, den Deckel perspektivisch korrekt anzupassen. Die Animation sollte die Erscheinung haben, dass sie seitlich aufgeschoben wird und sich auch in der selben Art wieder schließt.  
   
 ## 15. Juli 2022
