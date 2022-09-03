@@ -62,16 +62,20 @@ In dem Zweitraum vom 20ten bis 25ten Juni hat unser Art-Team die Aufgaben in Moo
 In diesen Tagen musste ich das Arbeiten am Projekt aufgrund der Infektion mit dem Covid-19 Virus einstellen, da es mir in meinem gesundheitlichen Zustand nicht einmal möglich war das Bett zu verlassen.
   
 ## 31. Juni 2022
-Da wir zu diesem Zeitpunkt im Team noch mit mehr Level gerechnet hatten, habe ich am 31ten Juni eine erste Vase für das Level der Maya erstellt. Ich habe dabei die Fehler aus der ersten Vase des Tutorial-Levels nicht wiederholt und sie mit einem leichten 3D-Effekt designt. Zusätzlich habe ich mich an den vorher erstellten Moodboards orientiert, um die Vase möglichst Detailgetreu dazustellen. 
+Da wir zu diesem Zeitpunkt im Team noch mit mehr Leveln gerechnet hatten, habe ich am 31ten Juni eine erste Vase für den Abschnitt der Maya erstellt. Ich habe dabei die Fehler aus der ersten Vase des Tutorial-Levels nicht wiederholt und diese Vase mit einem leichten 3D-Effekt designt. Zusätzlich habe ich mich für dieses Asset besonders an den vorher erstellten Moodboards zum Thema der Maya orientiert, um die Vase möglichst Detailgetreu dazustellen. 
  
 ## 07. Juli 2022
+Da ich, noch eine weitere Option zum Heilen von Schaden bieten wollte, habe ich mich an einer kaputten Bandage versucht, die Schaden zu einem geringen Teil wieder hätte heilen können. Ich habe versucht den Stoffetzen mölichst detailiert darzustellen, habe aber perspektivisch nicht ganz korrekt gearbeitet, weshalb die Bandage auch nicht zu 100% erkennbar ist. Da die "Bandage" aber nicht verwendet wird, habe ich auch nicht weiter daran gearbeitet, um sie zu verbessern. 
 
 ## 08. Juli 2022
+Heute habe ich, gemeinsam mit dem gesamten Team, ein erstes Gametesting veranstaltet, um erste Eindrücke auf unser Spiel zu sammeln und wichtige Rückmeldungen zum gelingen, oder nicht gelingen, des Spiels zu bekommen. Abschließend, nach beantworten der Fragebögen durch die Teilnehmer, habe ich diese Fragebögen ausgewertet (siehe "Game-Testing& Balancing-Prüfung) und die Ergebnisse dem Team zukommen lassen. 
+Des Weiteren habe ich eine einfache Sargkiste erstellt, welche für eine Mumie als behälter dienen könnte, und dem Raume einen mystischen Hauch verleihen soll. Ich habe die Kist sehr simpel gehalten und ihr nur einen 3D-Effekt und Verzierungen, mit typisch Pharaonischen Symbolen, verliehen. Die Kiste wurde nach kurzer Überarbeitung und Verbesserung durch Michelle übernommen.    
+    
 ## 09. Juli 2022
-Am neunten Juli 2022 habe ich für das Wikinger Level unseres Spiels einen Speziellen Helm für die Wikinger erstellt. Er soll eine Maske darstellen, die die gefährlichen, sowie grausamen Wikinger repräsentiert und ihre Feinde bereits beim bloßen Anblick in Angst und Schrecken versetzt. Basis für diesen Helm war mein erstes Helm-Asset, welches ich in der Form der Wikinger angepasst und verändert habe. 
+Am neunten Juli 2022 habe ich für das Wikinger Level unseres Spiels einen Speziellen Helm für die Wikinger erstellt. Er soll eine Maske darstellen, die die gefährlichen, sowie grausamen Wikinger repräsentiert und ihre Feinde bereits beim bloßen Anblick in Angst und Schrecken versetzt. Basis für diesen Helm war mein erstes Helm-Asset, welches ich in der Form der Wikinger angepasst und verändert habe. Zusammen mit der späteren Wikingerrüstung, wurde dieses Asset wegen Zeitmangels nicht verwendet.  
 
 ## 10. Juli 2022
-Am 10ten Juli 2022 habe ich, passend zum Wikinger Helm am Vortag, eine Rüstung erstellt,welche extra Schutz an den Schultern und dem Lendenbereich bietet und dennoch nicht zu schwer zu tragen war. 
+Am 10ten Juli 2022 habe ich, passend zum Wikinger Helm am Vortag, eine Rüstung erstellt,welche extra Schutz an den Schultern und dem Lendenbereich bietet und dennoch nicht zu schwer zu tragen war. Diese Rüstung konnte das Team, aufgrunde von Zeitmangel, nicht mehr verwenden. 
 
 ## 12. Juli 2022
 Am 12ten Juli 2022 habe ich für die Pyramide noch eine weitere Schatztruhe erstellt, da noch weitere Assets zum füllen der Räume und als Lootbehälter benötigt wurden.
