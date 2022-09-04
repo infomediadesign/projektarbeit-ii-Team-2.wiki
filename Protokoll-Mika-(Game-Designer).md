@@ -1,6 +1,10 @@
 ## 26. April 2022
-Zu Beginn des Projektes, nach der Einigung auf die Reihenfolge der Level, sowie der Aufteilung der Designaufgaben, habe ich als Artist, mit Zuständigkeit für die Assets des Spiels, mit einem Helm begonnen. Da ich zu Beginn des Projektes noch keinerlei Erfahrung mit Pixelart hatte, musste ich bei meinen ersten Assets ein simples Desgin anwenden, um das richtige erstellen solcher Pixelart-Assets zu lernen. Der Helm ist eine Mischung aus römischen Legionärs- und ägyptischen Kampfhelmes, welche in der Zeit um ca. 50 v.Chr. verwendet wurden. Das Design ist sehr einfach gehalten und auch habe ich zu diesem Zeitpunkt noch nicht in Layern gearbeitet, sondern alle Schattierungen und farbliche Anpassungen in einem Frame gemacht. Die Schwierigkeit bei diesem ersten Asset lag daher darin, den Helm farblich richtig anzupassen und ihm die richtigen Schattierungen sowie Lichtverhältnisse zu geben. Des Weiteren musste ich darauf achten, dass der Helm bei der Farbgebung einen runden und realistischen Eindruck vermittelt und nicht wie 2D und plattgedrückt wirkt. Mit der wachsenden Erfahrung habe ich im Verlauf des Projekts gelernt, unterschiedliche Layer, für die verschiedenen Ebenen, in den Assets zu verwenden, da dies auch für die Schattierungen deutlich einfacher ist. Zu Übungszwecken habe ich den Helm in den folgenden Tagen/Wochen farblich den anderen geplanten Leveln angepasst. Verwendet wurden diese Designs nicht (siehe "verworfene Versuche"), da das Team das Projekt kürzen, und die anderen Level streichen musste. 
-   
+Zu Beginn des Projektes, nach der Einigung auf die Reihenfolge der Level, sowie der Aufteilung der Designaufgaben, habe ich als Artist, mit Zuständigkeit für die Assets des Spiels, mit einem Helm begonnen. Da ich zu Beginn des Projektes noch keinerlei Erfahrung mit Pixelart hatte, musste ich für meinen ersten Assets ein simples Desgin verwenden, um das richtige erstellen solcher Pixelart-Assets zu lernen. Der Helm ist eine Mischung aus römischen Legionärs- und ägyptischen Kampfhelmes, welche in der Zeit um ca. 50 v.Chr. verwendet wurden. Das Design ist sehr einfach gehalten und auch habe ich zu diesem Zeitpunkt noch nicht in Layern gearbeitet, sondern alle Schattierungen und farbliche Anpassungen in einem Frame gemacht. Die Schwierigkeit bei diesem ersten Asset lag daher darin, den Helm farblich richtig anzupassen und ihm die richtigen Schattierungen sowie Lichtverhältnisse zu geben. Des Weiteren musste ich darauf achten, dass der Helm bei der Farbgebung einen runden und realistischen Eindruck vermittelt und nicht wie 2D und plattgedrückt wirkt. Mit der wachsenden Erfahrung habe ich im Verlauf des Projekts gelernt, unterschiedliche Layer, für die verschiedenen Ebenen, in den Assets zu verwenden, da dies auch für die Schattierungen deutlich einfacher ist. Zu Übungszwecken habe ich den Helm in den folgenden Tagen/Wochen farblich den anderen geplanten Leveln angepasst. Verwendet wurden diese Designs nicht (siehe "verworfene Versuche"), da das Team das Projekt kürzen, und die anderen Level streichen musste. 
+
+![Asset Helm Grau](https://user-images.githubusercontent.com/104620848/188316254-8ad568de-abd2-44d9-896a-b0f09f68ab91.png)
+
+
+
 ## 27. April 2022
 Nach dem ersten Helm habe ich mich anschließend an den ersten Waffen für den Hauptcharakter versucht. Designed habe dabei ein Schwert und einen Bogen Schwierigkeit hier war wieder, aufgrund manglender Erfahrung, die beiden Waffen mit einem realistischen Look zu versehen und ihnen die korrekten Schattierungen und Lichtverhältnisse zu geben. Da das Schwert in den Augen des Teams gut gelungen waren, musste ich es wenig bis gar nicht anpassen und konnte es sogar als Vorlage für die später erstellte Waffe des Endgegners "Blau" verwenden. Der Bogen hingegen war etwas zu simpel und muss später von mir überarbeitet werden.  
  
@@ -75,19 +79,20 @@ Des Weiteren habe ich eine einfache Sargkiste erstellt, welche für eine Mumie a
 Am neunten Juli 2022 habe ich für das Wikinger Level unseres Spiels einen Speziellen Helm für die Wikinger erstellt. Er soll eine Maske darstellen, die die gefährlichen, sowie grausamen Wikinger repräsentiert und ihre Feinde bereits beim bloßen Anblick in Angst und Schrecken versetzt. Basis für diesen Helm war mein erstes Helm-Asset, welches ich in der Form der Wikinger angepasst und verändert habe. Zusammen mit der späteren Wikingerrüstung, wurde dieses Asset wegen Zeitmangels nicht verwendet.  
 
 ## 10. Juli 2022
-Am 10ten Juli 2022 habe ich, passend zum Wikinger Helm am Vortag, eine Rüstung erstellt,welche extra Schutz an den Schultern und dem Lendenbereich bietet und dennoch nicht zu schwer zu tragen war. Diese Rüstung konnte das Team, aufgrunde von Zeitmangel, nicht mehr verwenden. 
+Am 10ten Juli 2022 habe ich, passend zum Wikinger Helm am Vortag, eine Rüstung erstellt, welche extra Schutz an den Schultern und dem Lendenbereich bietet und dennoch nicht zu schwer zu tragen war. Diese Rüstung konnte das Team, aufgrunde von Zeitmangel, nicht mehr verwenden. 
 
 ## 12. Juli 2022
-Am 12ten Juli 2022 habe ich für die Pyramide noch eine weitere Schatztruhe erstellt, da noch weitere Assets zum füllen der Räume und als Lootbehälter benötigt wurden.
+Am 12ten Juli 2022 habe ich für die Pyramide eine weitere Schatztruhe erstellt, da noch weitere Assets zum füllen der Räume und als Lootbehälter benötigt wurden. Ziel war es die Schatztruhe mit geschlossenem und geöffnetem Deckel zu zeigen, damit sie als Lootbehälter funktionieren könnte. Im ersten Ansatz hat das noch nicht zu 100% geklappt, da die Animation gefehlt hat und die Schatztruhe auch Designtechnisch nicht in die Pyramide gepasst hat. 
  
 ## 13. Juli 2022
-Am 13ten Juli habe ich die Truhe farblich und formlich an die Pyramide angepasst, um sie besser in das Ambiente einzugliedern und habe begonnen eine Animation zum öffnen und schließen des Deckels zu erstellet. 
+Am 13ten Juli habe ich die Truhe nochmal überarbeitet indem ich sie farblich und formlich an die Pyramide angepasst habe, um sie besser in das Ambiente einzugliedern. Zusätzlich habe ich begonnen eine Animation zum öffnen und schließen des Deckels zu erstellen. 
  
 ## 14. Juli 2022
 Am 14ten Juli 2022 habe ich die Animation für die Schatztruhe fertig gestellt und noch eine farbliche Markierung eingefügt welche Symbolisiert, ob die Truhe geöffnet ist oder nicht. Das Problem bei der Animation war es, den Deckel perspektivisch korrekt anzupassen. Die Animation sollte die Erscheinung haben, dass sie seitlich aufgeschoben wird und sich auch in der selben Art wieder schließt.  
   
 ## 15. Juli 2022
 Am 15ten Juli 2022 habe ich die Herleitung der Flow Charts für die Game-Testing und Balancing Abgabe erstellt. Siehe Prüfung Game Testing und Balancing Prüfung. 
+
 
 ## Verworfene Versuche
 Hier befinden sich noch ein Mal alle Werke, welche nicht im Spiel verwendet wurden. Ich habe sie bereits teilweise im Protokoll aufgezeit, werde sie aber zwecks Übersicht noch ein mal in diesem Abschnitt sortiert auflisten.  
