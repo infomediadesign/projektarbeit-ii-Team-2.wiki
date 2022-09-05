@@ -88,6 +88,7 @@ Am dritten Juni 2022 habe ich eine Feuerschale  als Lichtquelle für das Pyramid
 Am vierten und sechsten Juni 2022 habe ich eine Animation für das Feuer der Feuerschale erstellt. Schwierigkeit hierbei war, wie bei den Animationen vorher die fehlende Erfahurng und das realistische darstellen des Feuers. Trotz dieser Schwierigkeiten habe ich es beim ersten Versuch geschafft das Feuer relalistisch und in nur vier Frames korrekt darzuatellen. Zusätzlich habe ich für die Pyramide als Asset noch einnige Knochen von toten Tieren/Menschen erstellt, welche als "Dekoration" dienen. 
 
 ![Asset Feuerschale-Sheet Animation](https://user-images.githubusercontent.com/104620848/188337993-9b3219e6-f1e6-4529-9e96-5412cc27856f.png)
+![Asset Feuerschale](https://user-images.githubusercontent.com/104620848/188507482-2ea7e29e-1555-43ff-ac19-0c517582521d.gif)
 ![Asset Knochen 1](https://user-images.githubusercontent.com/104620848/188338007-af723e7d-5064-46e0-82c1-b7c680c52f32.png)
 ![Asset Knochen 2](https://user-images.githubusercontent.com/104620848/188338010-115bece2-67ab-4e12-a859-70c3b4ea7614.png)
 
