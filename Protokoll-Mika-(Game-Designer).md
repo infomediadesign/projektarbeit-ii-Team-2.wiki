@@ -49,7 +49,7 @@ Ich habe die Waffen der Endbosse fertig gestellt und mir allgemeines Feedback de
 ## 10. bis 17 Mai 2022
 In der Zeit vom 10ten bis 17ten Mai 2022 habe ich eine Slice-Animation für Schwertkämpfe in unserem Spiel "Custodia" erstellt. Da ich in dieser Hinsicht noch keinerlei Erfahrung hatte, war es sehr schwierig die Animation realitätsgetreu darzustellen. Ich hatte erst nach mehreren Versuchen (siehe "verworfene Versuche") die Slice-Animation so erstellen können, dass sie einen Schwertschwung darstellte und auch als solch einer erkannt werden konnte. Die später erstellte Explosions-Animation stellte anschließend weniger Schwierigkeiten dar, da ich nun eine Vorstellung hatte, wie solch eine Animation perspektivisch aussehen musste, und sie nach wenigen Anpassungen abschlißen konnte. 
 
-![final Sword swing-Sheet](https://user-images.githubusercontent.com/104620848/188337513-e6e8559c-d57d-40f2-b536-44cf4d3c6af1.png)
+![final swing](https://user-images.githubusercontent.com/104620848/188449263-0d8bb2ce-3a7c-4e30-84f5-f3f1f200476d.gif)
      
 ## 18. Mai 2022
 Ich habe mich heute um eine erste Rüstung für das Wikinger-Level unseres Spiels gekümmert. Sie soll eine etwas beschädigte Grundrüstung darstellen, welche mit Seetang bedeckt ist, um die Verbundenheit der Wikinger zum Meer und den Einfluss des Wetters auf Rüstungen darzustellen. Verwendet wurde diese Rüstung nicht, da sie der Allgemeinheit des Teams nicht gefiel.
