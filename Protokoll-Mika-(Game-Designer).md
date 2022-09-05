@@ -50,6 +50,7 @@ Ich habe die Waffen der Endbosse fertig gestellt und mir allgemeines Feedback de
 In der Zeit vom 10ten bis 17ten Mai 2022 habe ich eine Slice-Animation für Schwertkämpfe in unserem Spiel "Custodia" erstellt. Da ich in dieser Hinsicht noch keinerlei Erfahrung hatte, war es sehr schwierig die Animation realitätsgetreu darzustellen. Ich hatte erst nach mehreren Versuchen (siehe "verworfene Versuche") die Slice-Animation so erstellen können, dass sie einen Schwertschwung darstellte und auch als solch einer erkannt werden konnte. Die später erstellte Explosions-Animation stellte anschließend weniger Schwierigkeiten dar, da ich nun eine Vorstellung hatte, wie solch eine Animation perspektivisch aussehen musste, und sie nach wenigen Anpassungen abschlißen konnte. 
 
 ![final swing](https://user-images.githubusercontent.com/104620848/188449263-0d8bb2ce-3a7c-4e30-84f5-f3f1f200476d.gif)
+![final swing-Sheet](https://user-images.githubusercontent.com/104620848/188459923-516b7406-21df-4154-8703-81cf7fbaf401.png)
      
 ## 18. Mai 2022
 Ich habe mich heute um eine erste Rüstung für das Wikinger-Level unseres Spiels gekümmert. Sie soll eine etwas beschädigte Grundrüstung darstellen, welche mit Seetang bedeckt ist, um die Verbundenheit der Wikinger zum Meer und den Einfluss des Wetters auf Rüstungen darzustellen. Verwendet wurde diese Rüstung nicht, da sie der Allgemeinheit des Teams nicht gefiel.
@@ -59,7 +60,8 @@ Ich habe mich heute um eine erste Rüstung für das Wikinger-Level unseres Spiel
 ## 18. bis 21. Mai 2022
 Ich habe im Zeitraum vom 18ten bis 21ten Mai die Explosionsanimation für Bogentreffer im Spiel erstellt. Diese Animation hat nach Überlegungen und Planung deutlich weniger Schwierigkeiten gemacht als die Sliceanimation für Schwerter, da ich jetzt mit mehr Erfahrung an dieser Animation arbeiten konnte. Das Team war insgesamt sehr zufrieden mit dieser Animation und rechnet damit die Animation ins Spiel zu integrieren. 
 
-![Animation Explosion-Sheet](https://user-images.githubusercontent.com/104620848/188337534-0d2ea17a-c5a8-4036-a72b-857ab89950a1.png)
+![Animation Explosion](https://user-images.githubusercontent.com/104620848/188460233-6432ca91-1709-4f00-8226-9ec95822b389.gif)
+![Animation Explosion-Sheet](https://user-images.githubusercontent.com/104620848/188460323-9b5b89d4-0fec-429b-ab45-b9af61ebf174.png)
 
 ## 23. bis 26. Mai 2022
 Da das Team für die Pyramide noch weitere Assets benötigte, welche zur reinen Dekoration dienen konnten, habe ich mich die folgenden Tage an einigen Assets versucht, welche die Pyramide zur Unterhaltung der Spieler schmücken könnten. Ich habe mich zu Beginn an einfachen Särgen versucht, welche in der Pyramide hätten stehen können. Ich hatte allerdings zu diesem Zeitpunkt noch keinerlei Erfahrung im Pixeln solcher Perspektivischen Assets, weshalb diese Särge auch nicht verwendet wurden (siehe "verworfene Versuche"). Auch habe ich eine kaputte Vase erstellt, der aber auch der 3D-Effekt fehlt, weshalb diese auch nicht im Endspiel verwendet wurde. Die beiden besten Versuche habe ich hier aufgelistet. 
