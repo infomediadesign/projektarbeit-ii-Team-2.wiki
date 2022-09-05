@@ -844,3 +844,11 @@ Nachdem das Artist- Team alle neuen Tiles für das Ägypten-Level zusammen hatte
 Uns fehlt noch der Game Over Screen, weshalb ich diesen Gepixelt habe. Es wird noch weiter bearbeitet und ich überlege mir, das Licht, welches herunterscheint, animieren zu lassen. Jedoch soll Jamey erstmal die Schrift einfügen und die Programmierer es schaffen lassen, das dieser Funktioniert.
 
 ![GameOverScreen](https://user-images.githubusercontent.com/99967950/187896991-2d1e6496-7b96-43d3-84ce-9f221aaab64c.png)
+
+## 03.09
+Ich habe den Lichtkegel nochmal neu gestaltet, da ich erst mit der Hilfe der anderen verstanden habe, wie das Licht wirklich fällt. Es wird im Team entschieden, welches Bild wir schlussendlich für den Game Over Screen verwenden werden.
+
+![GameOverScreenKegel1](https://user-images.githubusercontent.com/99967950/188427049-8b1824ea-27a0-4a86-a4cf-0b183fae41b1.png)
+![GameOverScreenKegel2](https://user-images.githubusercontent.com/99967950/188427052-01bd0178-074d-4eb9-adeb-ffa2145d0f47.png)
+![GameOverScreenKegel3](https://user-images.githubusercontent.com/99967950/188427056-ea592b3b-b7cd-496f-a20c-ec47aa8b57c8.png)
+
