@@ -125,7 +125,8 @@ Pixel Blau und Rot verbessert, UI Screen skizziert
 ## 09.05
 * Battle Screen in Pixel Skizziert. 
 
-![Battle ScreenVORLAGE](https://user-images.githubusercontent.com/99967950/171860068-eca622fc-b878-43d6-85ba-65d930ed4f6f.png)
+![Screenshot (1622)](https://user-images.githubusercontent.com/99967950/188417442-475edc79-f274-4089-b6a6-6fc417cecc1b.png)
+
 
 * 4 Beispiele von HP anzeigen gemacht und das Team gefragt, welche sie am besten finden.
 
