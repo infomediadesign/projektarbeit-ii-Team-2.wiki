@@ -116,7 +116,7 @@ Pixel Blau und Rot verbessert, UI Screen skizziert
 
 ![ReCharacter Blaugifgif](https://user-images.githubusercontent.com/99967950/171859356-404199ef-691e-4c19-bf6d-51ec9783249d.gif) ![ReCharacter Rotgifgif](https://user-images.githubusercontent.com/99967950/171859377-1118971e-0e6d-443a-a79f-b31fae74a025.gif)
 
-* UI- System über das Armband. Damit die Inversion die ganze Zeit vorhanden bleibt, soll auch das UI-Sytstem ein bestandteil der Story sein. Da das Armband für den Main- Character ein wichtiger Bestandteil ist, soll dies auch für den Spieler ein wichtiger Bestandteil sein. In dem er mit diesem immer Aggiert. Sowohl im Menü als auch auch als Inventar
+* UI-System über das Armband. Damit die Inversion die gesamte Zeit vorhanden bleibt, soll auch das SI-System ein Bestandteil der Story sein. Da das Armband für den Main-Charakter ein wichtiger Bestandteil ist, soll dies auch für den Spieler ein wichtiger Bestandteil sein. Indem er mit diesem immer agiert. Sowohl im Menü als auch als Inventar.
 
 ![MenüScreen](https://user-images.githubusercontent.com/99967950/171859547-c9a9f358-65c7-4baf-81d8-fb1eb136234e.png)
 ![InventarScreen](https://user-images.githubusercontent.com/99967950/171859567-da978970-1b3e-40d5-a292-527de576a326.png)
@@ -128,14 +128,14 @@ Pixel Blau und Rot verbessert, UI Screen skizziert
 ![Screenshot (1622)](https://user-images.githubusercontent.com/99967950/188417442-475edc79-f274-4089-b6a6-6fc417cecc1b.png)
 
 
-* 4 Beispiele von HP anzeigen gemacht und das Team gefragt, welche sie am besten finden.
+* Vier Beispiele von HP anzeigen gemacht und das Team gefragt, welche sie am besten finden.
 
 ![Screenshot (914)](https://user-images.githubusercontent.com/99967950/171860381-d40dd987-2d35-47e1-9e9b-395789fe69cc.png)
 ![Screenshot (915)](https://user-images.githubusercontent.com/99967950/171860384-4333c850-7a3f-4cc3-958b-c7fd77ed47fe.png)
 ![Screenshot (916)](https://user-images.githubusercontent.com/99967950/171860386-2db5f0dd-6426-41bd-9a63-e16b05dfd64c.png)
 ![Screenshot (917)](https://user-images.githubusercontent.com/99967950/171860388-e1d495b4-5a51-4e73-bc71-6bb8217e4ec1.png)
 
-* Für die Wüste habe ich Assets gemacht. Diese sollen den Weg in die Wüste darstellen
+* Für die Wüste habe ich Assets gemacht. Diese sollen den Weg in die Wüste darstellen.
 
 ![Screenshot (918)](https://user-images.githubusercontent.com/99967950/171860645-b56e9ac7-c076-46af-8456-1d8a9c738e6b.png)
 ![Screenshot (921)](https://user-images.githubusercontent.com/99967950/171860678-7e681ebb-4e0e-4fed-a43b-75d6cdc3a5bb.png)
@@ -148,7 +148,7 @@ Pixel Blau und Rot verbessert, UI Screen skizziert
 ![Screenshot (926)](https://user-images.githubusercontent.com/99967950/171861125-60f75215-91aa-4595-a025-88eaa5709c5a.png)
 
 ## 10.05
-* Kampfbildschirm bearbeitet, da der erste zu Eng aussah und nicht sehr professionell. Dies ist jetzt eher angelegt an den Battle Screen von Final Fantasy, indem der Spieler auswählen kann, welche Tätigkeit er ausüben möchte und wählt dann noch aus, auf Welchen Charakter er die Tätigkeit ausüben möchte.
+* Kampfbildschirm bearbeitet, da der erste zu eng aussah und nicht sehr professionell. Dies ist jetzt eher angelegt an den Battle Screen von Final Fantasy, indem der Spieler auswählen kann, welche Tätigkeit er ausüben möchte und wählt dann noch aus, auf welchen Charakter er die Tätigkeit ausüben möchte.
 
 ![BattleNemoPharaoh](https://user-images.githubusercontent.com/99967950/171861829-a223b884-e047-444b-87df-ce0db4a40ab7.png)
 
@@ -156,15 +156,14 @@ Pixel Blau und Rot verbessert, UI Screen skizziert
 
 ![BattleScreenSoloGegner](https://user-images.githubusercontent.com/99967950/171861839-a8164be7-78da-44c5-9cf0-d1bbdccc1c03.png)
 
-* Assets für die Vertikale der Pyramide gepixelt. Habe Jamey geholfen, die Vertikale der Pyramide zu Pixeln, damit diese in der Art Bible fertig ist.
+* Assets für die Vertikale der Pyramide gepixelt. Habe Jamey geholfen, die Vertikale der Pyramide zu Pixeln, damit diese in der Artbible fertig ist.
 
 ![Ecke4pA](https://user-images.githubusercontent.com/99967950/171862209-e1dd0339-1f0c-40ed-a772-bae772a825bb.png)
 ![Ecke3pA](https://user-images.githubusercontent.com/99967950/171862225-bf86ae87-7319-4fe0-922d-11542134fb53.png)
 ![Ecke2pA](https://user-images.githubusercontent.com/99967950/171862227-400b4280-d42d-4671-ab7d-d158653b91a6.png)
 
 * Pixel Armband
-Das UI wird als das Pixelarmband dargestellt, damit die Immersion immer vorhanden bleibt. Habe nun das Armband in verschiedenen Formaten gepixelt, um sie beliebig ins Spiel einzusetzen. Das große Armband auf 100x60. Das Mittlere auf 64x64 und das kleine Armband auf 32x32
-
+Das UI wird als das Pixelarmband dargestellt, damit die Immersion immer vorhanden bleibt. Ich habe nun das Armband in verschiedenen Formaten gepixelt, um sie beliebig ins Spiel einzusetzen. Das große Armband auf 100x60. Das Mittlere auf 64x64 und das kleine Armband auf 32x32.
 ![PIXELARMBANDARTBIBLEBILDER3](https://user-images.githubusercontent.com/99967950/171862394-1aefa834-63e2-40b2-a0f0-a45324f0c810.png)
 ![PIXELARMBANDARTBIBLEBILDER2](https://user-images.githubusercontent.com/99967950/171862397-ec37d293-5b86-48fb-9ff5-e3bbbaeec94f.png)
 ![PIXELARMBANDARTBIBLEBILDER1](https://user-images.githubusercontent.com/99967950/171862402-b3b250d8-4ae3-4745-9b8f-28ad10cc5559.png)
