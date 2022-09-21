@@ -70,7 +70,7 @@ Animation für Widersacher Pink wie Hauptcharakter (Neu) erstellt, mit seinem en
 ![Nemo29 04](https://user-images.githubusercontent.com/99967950/171394334-86c5bb83-cce4-4320-b208-3b8d061e8398.gif)
 
 
-## 01.05 
+## 01.05.22
 Charakterbeschreibung und Skizzen für Enemies gemacht. Dabei habe ich darauf geachtet, dass es in jeder Welt Unice Charaktere gibt, die zur Epoche passen und gleichzeitig auch einfach gepixelt werden können. Der Krake im Wikinger Level. Der Samurai in Japan. Die Statue im Maya Tempel. Die Mumie wie der Pharao in Ägypten.
 ![Maya Statue Skizze](https://user-images.githubusercontent.com/99967950/171395165-439dd8ba-230b-4932-b70d-2cfc4199039c.png)![MummieSkizze](https://user-images.githubusercontent.com/99967950/171395185-5dcf739a-befc-4714-8c98-2d4206a0918f.png)
 ![PharaohSkizze](https://user-images.githubusercontent.com/99967950/171395232-8c8245d5-97d6-4a86-8719-c776355cb0d1.png)
@@ -78,7 +78,7 @@ Charakterbeschreibung und Skizzen für Enemies gemacht. Dabei habe ich darauf ge
 ![Krake Skizze](https://user-images.githubusercontent.com/99967950/171395374-87769a5c-6e06-4447-810f-88378aa23fe2.png)
 
 
-## 02.05
+## 02.05.22
 * Enemie Design Gepixelt: Krake, Pharaoh. Beim Pharao habe ich keine Normale Mumie genommen, da erstmal 32 x 32 zu klein gewesen ist. Außerdem sieht es, finde ich, besser aus wenn der Pharao ei Geist ist da er so bedrohlicher und mysteriöser aussieht. Außerdem passt dies besser in die Story hinein.
 
 ![KrakePowerPräsentation](https://user-images.githubusercontent.com/99967950/171395925-612a9afe-9375-42f7-a9ac-165958d14836.gif)
@@ -87,12 +87,12 @@ Charakterbeschreibung und Skizzen für Enemies gemacht. Dabei habe ich darauf ge
 
 
 
-## 03.05 
+## 03.05.22
 * Enemie Design gepixelt: Mumie, Maya Statue, Samurai
 
 ![Samurai Pixepräsentationl](https://user-images.githubusercontent.com/99967950/171857396-a105306c-fc02-4d0a-8753-004b48a8755f.gif) ![Mummie Pixellllllllllllllllllllll](https://user-images.githubusercontent.com/99967950/171857539-229cceb9-5361-4817-8f99-9add92f42cfb.gif) ![MayaPräsentation](https://user-images.githubusercontent.com/99967950/171857570-45153b99-5b9d-4150-8291-6a761583faf4.gif)
 
-## 05.05 
+## 05.05.22
 * Pixel Charakter verbessert nach den Tipps in der Vorlesung: Pink, Main Charakter, Skizze vom Zeitwesen gemacht und gepixelt
 
 ![PinkReCharakterPräsentation](https://user-images.githubusercontent.com/99967950/171857892-b9950e19-f75f-4f56-b872-a185f68f9349.gif)
@@ -111,7 +111,7 @@ Charakterbeschreibung und Skizzen für Enemies gemacht. Dabei habe ich darauf ge
 * Boss Phase 2 Idee:
 ![Boss Phase 2](https://user-images.githubusercontent.com/99967950/171858330-0feb1a25-028d-44ff-a43c-2aa004f5318c.png)
 
-## 06.05 
+## 06.05.22
 Pixel Blau und Rot verbessert, UI Screen skizziert 
 
 ![ReCharacter Blaugifgif](https://user-images.githubusercontent.com/99967950/171859356-404199ef-691e-4c19-bf6d-51ec9783249d.gif) ![ReCharacter Rotgifgif](https://user-images.githubusercontent.com/99967950/171859377-1118971e-0e6d-443a-a79f-b31fae74a025.gif)
@@ -122,7 +122,7 @@ Pixel Blau und Rot verbessert, UI Screen skizziert
 ![InventarScreen](https://user-images.githubusercontent.com/99967950/171859567-da978970-1b3e-40d5-a292-527de576a326.png)
 ![Item Screen](https://user-images.githubusercontent.com/99967950/171859579-095c72a7-f78f-4d34-a7c8-f715a11b8d5d.png)
 
-## 09.05
+## 09.05.22
 * Battle Screen in Pixel Skizziert. 
 
 ![Screenshot (1622)](https://user-images.githubusercontent.com/99967950/188417442-475edc79-f274-4089-b6a6-6fc417cecc1b.png)
@@ -147,7 +147,7 @@ Pixel Blau und Rot verbessert, UI Screen skizziert
 ![Screenshot (923)](https://user-images.githubusercontent.com/99967950/171861110-c71126cc-7d4a-4efb-b78f-15ad7cbc76ea.png)
 ![Screenshot (926)](https://user-images.githubusercontent.com/99967950/171861125-60f75215-91aa-4595-a025-88eaa5709c5a.png)
 
-## 10.05
+## 10.05.22
 * Kampfbildschirm bearbeitet, da der erste zu eng aussah und nicht sehr professionell. Dies ist jetzt eher angelegt an den Battle Screen von Final Fantasy, indem der Spieler auswählen kann, welche Tätigkeit er ausüben möchte und wählt dann noch aus, auf welchen Charakter er die Tätigkeit ausüben möchte.
 
 ![BattleNemoPharaoh](https://user-images.githubusercontent.com/99967950/171861829-a223b884-e047-444b-87df-ce0db4a40ab7.png)
@@ -168,7 +168,7 @@ Das UI wird als das Pixelarmband dargestellt, damit die Immersion immer vorhande
 ![PIXELARMBANDARTBIBLEBILDER2](https://user-images.githubusercontent.com/99967950/171862397-ec37d293-5b86-48fb-9ff5-e3bbbaeec94f.png)
 ![PIXELARMBANDARTBIBLEBILDER1](https://user-images.githubusercontent.com/99967950/171862402-b3b250d8-4ae3-4745-9b8f-28ad10cc5559.png)
 
-## 11.05
+## 11.05.22
 Durch Tiled habe ich gemerkt, das meine Assets für die Phyramide nicht passen, also habe ich verbessert und angepasst
 
 ![Phyramide Ecke 11 05](https://user-images.githubusercontent.com/99967950/188420023-ad5100e9-d5e4-4396-9748-580f3b408cdb.png)
@@ -179,7 +179,7 @@ Durch Tiled habe ich gemerkt, das meine Assets für die Phyramide nicht passen, 
 ![Screenshot (956)](https://user-images.githubusercontent.com/99967950/171863351-36d056f8-4201-44f2-acef-bc959159be5e.png)
 
 
-## 12.05
+## 12.05.22
 * Mit Jamey und Görkem versucht die Pyramide in Game Maker zu bauen. Dabei ist uns aufgefallen, dass der Weg nach hinten nicht wirklich abgeschlossen ist. So habe ich nochmal Assets erstellt, die den Weg sozusagen abschließen.
 
 ![SandStoneENdSheet](https://user-images.githubusercontent.com/99967950/171872166-57c75e39-5927-436a-bb4f-0373ce004ca6.png)
@@ -192,29 +192,28 @@ Durch Tiled habe ich gemerkt, das meine Assets für die Phyramide nicht passen, 
 
 ![ARMBANDGAMEOVERR](https://user-images.githubusercontent.com/99967950/171872729-8f50edd4-6259-4804-ad0a-68652fcf0813.png)
 
-## 12.05
 * Jamey von allen Charakteren nochmal die Sheets geschickt
 
-## 13.05
+## 13.05.22
 * Mit Görkem und Jamey in Game Maker die Wüste und Phyramide aufgebaut (Siehe Artbible)
 
-## 14.05
+## 14.05.22
 * Artbible durchgeschaut und ein Artbild gezeichnet for Fun
 
 ![CoolTrio](https://user-images.githubusercontent.com/99967950/171873222-722929d4-736e-4c60-badd-15f4e0f0427f.png)
 
-## 15.05
+## 15.05.22
 * Ein Lückenfüller Bild für die Artbible Kapitel Setting gestaltet und ansonsten nur noch die Artbible gelesen und korrigiert/ Hinzugefügt
 
 ![SettingZahnrad](https://user-images.githubusercontent.com/99967950/171873370-47ee1f79-7c88-46c0-ae16-382f6654fc4b.png)
 
 
-## 16.05
+## 16.05.22
 Versucht Charakter Portraits zu Pixeln, welche in die Speekbubbles kommen. Jedoch gefällt es mir nicht und versuche diese knuffiger zu machen.
 
 ![Screenshot (976)](https://user-images.githubusercontent.com/99967950/171873998-15d4df44-1ffa-4254-88ee-2fa43041bdda.png)
 
-## 18.05
+## 18.05.22
 * Weiter an Portraits für die Sprechblasen. Dabei gefällt mir das erste Persönlich besser und ich glaube, ich bekomme die anderen in diesem Stil auch so hin. Ebenso werde ich dann auch die Outlines in Farbe machen, damit es wärmer aussieht von den Farben her. 
 
 ![PinkPortraitPixelBildColorLine](https://user-images.githubusercontent.com/99967950/171874361-892ebc0c-b0fd-4bad-8453-aa63430f2f95.png)
@@ -225,14 +224,14 @@ Versucht Charakter Portraits zu Pixeln, welche in die Speekbubbles kommen. Jedoc
 ![Screenshot (1064)](https://user-images.githubusercontent.com/99967950/171874260-5727d174-4625-42d3-b7d6-82ec26b2dd48.png)
 ![Screenshot (1065)](https://user-images.githubusercontent.com/99967950/171874261-ca649e3e-a3e8-49c0-8b02-2a0020f2065b.png)
 
-## 19.05
+## 19.05.22
 * In unserem Meeting an der Uni waren wir uns einig, dass das erste Portrait von Pink am besten ist, weshalb ich mich über das Wochenende nun an die anderen Portraits setzen werde.
 Zuhause habe ich dann versucht, Rot als Portrait zu Pixeln. Jedoch gefällt mir das nicht so ganz
 
 ![Screenshot (1059)](https://user-images.githubusercontent.com/99967950/171874899-b23f587f-42ce-456e-bdaa-dfdcfa2358c8.png)
 
 
-## 20.05
+## 20.05.22
 * An der Portrait Ansicht für Nemo gearbeitet und diese in Discord geschickt. Jamey sagte ich müsste die Mütze noch ändern, da diese so aussieht wie ein Botenjunge. Ich bekomme dafür demnächst eine Skizze um eine bessere Vorstellung zu bekommen.
 Ebenso habe ich versuch Nemo ohne Mütze zu Pixel dass, wenn in der Story der Punkt kommen könnte das er seine Mütze auszieht (Charakterentwicklung), das wir ebenso schonmal ein Portrait mit seinem ganzen Gesicht haben. Jedoch werden wir diesen Storyteil wohl nicht einfügen, weshalb ich an dem Portrait nicht mehr arbeiten werde.
 
@@ -245,7 +244,7 @@ Ebenso habe ich versuch Nemo ohne Mütze zu Pixel dass, wenn in der Story der Pu
 ![Screenshot (1066)](https://user-images.githubusercontent.com/99967950/171875151-cd996ae1-cc71-4558-8d8c-9089516a784e.png)
 
 
-## 21.05
+## 21.05.22
 * An den Portraits für Blau und Rot wie Epanox gearbeitet wie die erste Speekbubble ausprobiert. 
 Epanox gefällt mir schon ziemlich gut und werde wahrscheinlich das Bild auch so lassen, außer den anderen fällt noch was auf, was man ändern könnte.
 Bei Blau muss ich noch etwas am Gesicht ändern wie Schattierung und evntl. noch die Augen.
@@ -260,26 +259,26 @@ Bei Rot gefällt mir die Frisur noch nicht wie das Gesicht. Ich möchte das er f
 ![Screenshot (1063)](https://user-images.githubusercontent.com/99967950/171875607-11579d4c-804d-4d1b-8e2e-30d1022fb7b0.png)
 
 
-## 22.05
+## 22.05.22
 Das Portrait für Rot verbessert. Die Augen passen immer noch nicht, jedoch fällt die Frisur schon besser aus.
 
 ![Screenshot (1073)](https://user-images.githubusercontent.com/99967950/171875796-fb660fef-b5cc-4c07-a2a3-089bf1ab746d.png)
 
 
-## 23.05
+## 23.05.22
 * Den Wüstensand für Jamey verändert/ verbessert
 
 ![WüstensandGIF](https://user-images.githubusercontent.com/99967950/171876130-4e947e88-fced-42c0-9865-db649680900e.gif)
 
 
-## 24.05
+## 24.05.22
 * Da meine jetzige Aufgabe das verbessern der Animationen der Charakter ist, hab ich mich zuerst an Rot gesetzt, da dieser nicht sehr kompliziert zum Pixeln ist und man vieles mit dem Mantel vertuschen kann, mit der Animation.
 Er gefällt mir aber nicht zu 100%
 
 ![CharakterRotGif24 05](https://user-images.githubusercontent.com/99967950/171876652-0a0e261a-3649-47c0-b69d-c8fa42d0789d.gif)
 
 
-## 25.5
+## 25.05.22
 * Heute habe ich mich an Nemo gesetzt. Ich habe zuerst mal 3 Stunden Referenzen gesammelt wie andere die Laufanimation gemacht haben, da Nemo ein “enges” Outfit trägt und somit jeder Pixel passen muss. 
 Durch die inspiration habe ich Nemo immer wieder geändert, doch nichts hat mir gefallen. Das derzeitige Front Design von Nemo gefällt mir ziemlich gut und ich will dieses bis zum ende haben. Nur die Animationen sind noch nicht sehr gut.
 Ich habe vieles Probiert und ihn jetzt so geändert, das es (erstmal) ok ist.
@@ -289,7 +288,7 @@ Und da Nemo jetzt aussieht als würde er schneller gehen, habe ich die Pixel hin
 ![CharakterNemo25 05](https://user-images.githubusercontent.com/99967950/171876739-080b64f5-5ec3-4fb2-826b-836813fff561.gif)
 
 
-## 26.05
+## 26.05.22
 * Da man im Battle Screen sowohl Nemo als auch seine Gegner im Battle Screen von der Seite sieht, habe ich den Pharao in einer Seitenansicht gepixelt, damit man diesen im Battlescreen einsetzen kann. Zuerst habe ich versucht ihn so zu Pixeln das er auf einen herunter schaut. Jedoch sah der Kopf nicht sehr gut aus, weshalb er nun Seitlich gerade steht.
 
 ![Screenshot (1150)](https://user-images.githubusercontent.com/99967950/171877009-a8454761-0f2d-4ef8-9d41-8dd2e272ebf3.png)
@@ -299,7 +298,7 @@ Und da Nemo jetzt aussieht als würde er schneller gehen, habe ich die Pixel hin
 ![Screenshot (1149)](https://user-images.githubusercontent.com/99967950/171876935-b3d2a5bf-3310-44a8-97bf-6a39820a8ae9.png)
 
 
-## 27.05
+## 27.05.22
 * Ich habe mich an die Animation von Rot und Blau gesetzt. Dabei habe ich versucht das beide einen etwas anderen Laufstil haben je nach Charaktereigenschaft. Rot = Schnell, Hibbelig, Kindisch. Blau = Ruhig, schläfrig
 
 
@@ -307,7 +306,7 @@ Und da Nemo jetzt aussieht als würde er schneller gehen, habe ich die Pixel hin
 ![CharakterRotGif27 05](https://user-images.githubusercontent.com/99967950/171877516-117115db-b5e6-4bb1-a2d8-83f50eef71c2.gif)
 
 
-## 28.05
+## 28.05.22
 * An die Animation von Pink gesetzt. Es sieht so aus als würde Pink wie Blau laufen, jedoch habe ich noch schwierigkeiten im allgemeinen die Charaktere so laufen zu lassen, dass jeder besonders läuft. Und auch das ganze Charakterdesign gefällt mir überhaupt nicht.
 Da ich keine Lust mehr hatte irgendwas zu machen, hab ich eine neue Animation für das Zeitwesen gemacht. Ob wir das so ins Spiel nehmen, weiß ich noch nicht.
 
@@ -316,7 +315,7 @@ Da ich keine Lust mehr hatte irgendwas zu machen, hab ich eine neue Animation f�
 ![CharakterPink 28 05](https://user-images.githubusercontent.com/99967950/171877804-d0860c80-d859-4b1b-88f4-b64377fa8a79.gif)
 
 
-## 29.05
+## 29.05.22
 * Zuerst habe ich über 2 Stunden damit verbracht neue Referenzen zu suchen. Dabei habe ich darauf geachtet das die Charaktere so aussehen wie meine, jedoch habe ich nichts im diesen Stil gefunden. Dann habe ich nach Pokemon Black & White Charakter Sheets gegooglte, da ich damals daraus meine Inspiration gefunden habe zu den Charakteren. Mir gefallen nämlich das Charakter Design und die Erwachsenen im Spiel sind immer ein paar Pixel größer als in den alten Pokemon spielen, weshalb ich mir daraus die Inspiration gesucht habe. Zum Glück habe ich eine Seite gefunden die mir perfekt hilft.
 
 -> [The Spriters Resource - Full Sheet View - Pokémon Black / White - Hero (M/F) Overworld (spriters-resource.com)](https://www.spriters-resource.com/fullview/34024/)
@@ -332,7 +331,7 @@ Im alten Design konnte ich recht wenig mit den Armen machen. Jetzt sind die Char
 ![Screenshot (1160)](https://user-images.githubusercontent.com/99967950/171878179-695b4e41-7ce6-4f75-b3ba-989acd0eadcf.png)
 
 
-## 30.05
+## 30.05.22
 * Da ich das Seitenprofil nicht hinbekommen habe, habe ich zuerst das Design von Rot gemacht und diesen schon mal etwas animiert. Die Hände muss ich noch anders machen, aber im allgemeinen gefällt mir das Design schon.Pink dagegen gab ich eine Standing-Pose. Da Pink ziemlich ernst ist und auf Pükntlichkeit achtet, habe ich eine Warte Pose versucht, wie es damals in Pokemon Black & White war.
 
 ![Gravis_Animation30 05](https://user-images.githubusercontent.com/99967950/171878505-1a9b4439-3cc2-448d-9112-f018a47c225a.gif)
@@ -340,7 +339,7 @@ Im alten Design konnte ich recht wenig mit den Armen machen. Jetzt sind die Char
 ![Cast_Animation30 05](https://user-images.githubusercontent.com/99967950/171878528-4a9ba0e2-2609-4ec7-8c9a-1ae2be53ca0e.gif)
 
 
-## 31.05
+## 31.05.22
 * Das Charakterdesign von Nemo gestaltet sich und als ich Zuspruch von den anderen bekommen habe, habe ich die Animationen gemacht.
 Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Animation von Pokemon angeschaut habe für den Charakter N.
 
@@ -351,7 +350,7 @@ Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Anim
 ![Screenshot (1210)](https://user-images.githubusercontent.com/99967950/171879119-cbcbbd67-92b7-4588-a37e-af57b5244029.png)
 
 
-## 01.06
+## 01.06.22
 
 * Die letzte Pixel für Nemo geändert. Blau Seitenprofil verändert (Noch nicht fertig/ zufrieden).
 
@@ -360,7 +359,7 @@ Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Anim
 ![Nemo_AnimationGif01 06](https://user-images.githubusercontent.com/99967950/171880774-9d9acda5-b0d0-4a2b-b841-740a5f88b370.gif)
 
 
-## 07.06
+## 07.06.22
 
 * Lauf Animationen für Widersacher Blau, Rot und Pink gemacht. Dabei habe ich darauf geachtet, das Rot schnell und hektisch rennt, da er hibbelig und aggressiver als die anderen ist. Pink soll eher gelassener aber auch ernst sein. Die Hände sind nicht in der Jacke, so das Pink immer Kampfbereit ist. 
 
@@ -372,7 +371,7 @@ Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Anim
 
 ![Segnis0706](https://user-images.githubusercontent.com/99967950/172484302-8728c874-9955-4fe3-a527-e392b31fd624.gif)
 
-## 08.06
+## 08.06.22
 * Animation von Pink fertiggestellt.
 
 ![Gravis0806](https://user-images.githubusercontent.com/99967950/173151108-36adb6a4-f744-4072-a3cf-42eda8cec8f5.gif)
@@ -380,7 +379,7 @@ Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Anim
 * Mit Jamey die Aufteilung der Prüfung gemacht und an meinen Aufgaben geschrieben.
 
 
-## 09.06
+## 09.06.22
 
 * Ideen für die neue Sprechblase gesammelt und gesammelt. Dabei wollen wir, das die Portraits der Charaktere den Kasten überlappen. Wie und wo der Name steht, muss man noch ausprobieren.
 
@@ -391,12 +390,12 @@ Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Anim
 ![Screenshot (1237)](https://user-images.githubusercontent.com/99967950/173151267-eb14031a-b5de-4588-8acc-b2be49b2236f.png)
 
 
-## 10.06
+## 10.06.22
 
-* Da wir noch eine zweite Gegnerart brauchen, habe ich mir überlegt einen Fliegenden Sarg zu machen. (Inspiration Pokemon Echnatol (Gen 5)). Jedoch habe ich während dem Pixeln aufgegeben, da es einfach nicht gut aussah. Dann kam mir die Idee einen Gegner zu machen, den man für jedes Level benutzten kann.
+* Da wir noch eine zweite Gegnerart brauchen, habe ich mir überlegt einen fliegenden Sarg zu machen. (Inspiration Pokemon Echnatol (Gen 5)). Jedoch habe ich während dem Pixeln aufgegeben, da es einfach nicht gut aussah. Dann kam mir die Idee, einen Gegner zu machen, den man für jedes Level benutzten kann.
 Denn wir brauchen für die Story noch einen Grund, warum mystische Wesen auftauchen, wie wandelnde Mumien. 
-Die Idee war ein Schattenwesen, welches z.B in die Mumie eintaucht und diese Bewegt. Dies würde Storytechnisch Sinn machen, wieso es in der realen Welt Mystische Wesen gibt. Diese Schattenwesen, kann dann der Spieler dann mit oder ohne “Wirt” besiegen, und ich als Artist habe weniger Arbeit für jede Welt eine zweite Gegner Art zu kreirren. 
-Ich habe rumskizziert und mich für ein Quallen Wesen entschieden. Dies finde ich ziemlich cool, weil sie erstmal in der Luft schweben und mit ihren Tentakeln dann sozusagen sich den Körper zu eigen machen.
+Die Idee war ein Schattenwesen, welches z. B. in die Mumie eintaucht und diese bewegt. Dies würde Story technisch Sinn machen, wieso es in der realen Welt mystische Wesen gibt. Diese Schattenwesen, kann dann der Spieler dann mit oder ohne „Wirt“ besiegen, und ich als Artist habe weniger Arbeit für jede Welt eine zweite Gegner-Art zu kreieren. 
+Ich habe rum skizziert und mich für ein Quallen-Wesen entschieden. Dies finde ich ziemlich cool, weil sie erstmal in der Luft schweben und mit ihren Tentakeln dann sozusagen sich den Körper zu eigen machen.
 
 ![QuallenSkizze](https://user-images.githubusercontent.com/99967950/173151373-1ca07acb-db59-4c97-96fd-3f82559cb364.png)
 
@@ -408,9 +407,9 @@ Ich habe rumskizziert und mich für ein Quallen Wesen entschieden. Dies finde ic
 
 ![Schattenwesen](https://user-images.githubusercontent.com/99967950/173151504-eb79b593-b4ab-419d-9b0c-47f3e9a201de.png)
 
-## 11.06
+## 11.06.22
 
-* Neuer Battle Screen gemacht. Als ich den Battle Screen gemacht habe, ist mir aufgefallen, dass wir noch keine wirkliche Originalität in unserem Kampfsystem haben. Erstmal ist es nur Nemo Schlägt, Gegner schlägt. Dann habe ich mir gedacht, dass Nemo evtl. die Zeit des Gegners anhalten könnte, bzw langsamer ist, um zwei Mal angreifen zu können. Dafür habe ich die Uhren gemacht. So könnte man ablesen, wann wer dran kommt und der Spieler könnte eine Strategie erstellen, wie er seine Fähigkeiten einsetzen würde.
+* Neuer Battlescreen gemacht. Als ich den Battle Screen gemacht habe, ist mir aufgefallen, dass wir noch keine wirkliche Originalität in unserem Kampfsystem haben. Erstmal ist es nur Nemo schlägt, Gegner schlägt. Dann habe ich mir gedacht, dass Nemo evtl. die Zeit des Gegners anhalten könnte, bzw langsamer ist, um zweimal angreifen zu können. Dafür habe ich die Uhren gemacht. So könnte man ablesen, wann wer dran kommt und der Spieler könnte eine Strategie erstellen, wie er seine Fähigkeiten einsetzen würde.
 Als ich das Go von den Programmierern bekommen habe, dass sie sowas schaffen würden, habe ich den Battlescreen fertig gepixelt.
 
 ![BattleScreenok](https://user-images.githubusercontent.com/99967950/173606310-fcf8d989-9de6-4d6b-85cf-de6d043661f7.gif)
@@ -422,7 +421,7 @@ Als ich das Go von den Programmierern bekommen habe, dass sie sowas schaffen wü
 * Text für die Prüfung weiter geschrieben.
 
 
-## 12.06
+## 12.06.22
 * An der Prüfung weiter geschrieben
 
 * Battle Animation Nemo. Ist jedoch noch nicht fertig.
@@ -434,7 +433,7 @@ Als ich das Go von den Programmierern bekommen habe, dass sie sowas schaffen wü
 ![Menu_Armband12 06](https://user-images.githubusercontent.com/99967950/173607129-2ecb67c9-c2f3-4c14-a341-75e651d334c9.gif)
 
 
-## 13.06
+## 13.06.22
 * Battle Screen Angepasst und passt so. Jetzt muss ich nur noch die HP Anzeigen hinzufügen.
 
 ![BattleScreentry3](https://user-images.githubusercontent.com/99967950/173607641-65827825-f651-48e8-911d-436a51349162.png)
@@ -453,7 +452,7 @@ Als ich das Go von den Programmierern bekommen habe, dass sie sowas schaffen wü
 
 * Hp, Attack, Defence, Glück von Nemo und Gegner wie Widersacher aufgeschrieben (Noch nicht Final)
 
-## 14.06
+## 14.06.22
 
 * Skript Angefangen, damit wir mal grob die Story auf Papier haben
 
@@ -462,7 +461,7 @@ Als ich das Go von den Programmierern bekommen habe, dass sie sowas schaffen wü
 ![SandUhr_LightEffectgif](https://user-images.githubusercontent.com/99967950/173612544-532a5c1b-4d1e-40ec-a19f-7ff6ca1e57cb.gif)
 
 
-## 15.06
+## 15.06.22
 * Text für die Prüfung neu geschrieben und verbessert
 
 * Schatztruhe neu gepixelt mit richtiger Perspektive
@@ -470,7 +469,7 @@ Als ich das Go von den Programmierern bekommen habe, dass sie sowas schaffen wü
 ![Schatztruhetry15 06](https://user-images.githubusercontent.com/99967950/174478235-d9f3ad47-bfe7-4816-9e41-63913e33af0e.gif)
 
 
-## 16.06
+## 16.06.22
 * Für die Prüfung saßen Jamey, Mika und ich in der Uni und haben an der Prüfung weiter geschrieben.
 
 * Zuhause habe ich dann die Farben des Sandes außerhalb der Pyramide geändert. Diese haben noch nicht ganz gepasst und sind zu stark ins Auge gestochen.
@@ -487,7 +486,7 @@ Auch Boden und Wände wurden angepasst, nachdem Jamey mir gezeigt hat, wie die n
 ![BattleScreenPharao](https://user-images.githubusercontent.com/99967950/174478630-71502074-9d81-410c-a0ab-8c6b631b2f80.png)
 
 
-## 17.06
+## 17.06.22
  
 * Jamey, alle Sheets für die Prüfungen geschickt. 
 * Nachdem wir getestet haben ob im Game der neue Sand gut aussieht, habe ich den Sandweg, welcher in die Phyramide führt, angepasst, damit die Farben gleich sind.
