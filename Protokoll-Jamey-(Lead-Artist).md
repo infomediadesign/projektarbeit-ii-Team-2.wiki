@@ -375,3 +375,77 @@ Pause zur Verschuldung meiner Mental Health
 * Mechaniken gestestet und dokumentiert
 * * Laufen, Rennen, Idle, etc.
 * Support bei Kampfsystem 2.Level Berechnung
+
+***
+
+## 13.07.2022
+* Aufsetzen von UI Test 1.0
+* * Fragen Formulierung, erstes UI Testing
+* * Tester herausgesucht
+
+***
+
+## 15.07.2022
+* Auswertung UI Test 1.0
+* * Analysen erstellen
+* * Kritikpunkte herausschreiben
+
+
+***
+
+## 18.07.2022
+* Testergebnisse von UI Test 1.0 an Artist weitergegeben
+* * Neues farbliches UI Design
+* * Dunkles UI erstellt
+* * Neue Font heraus gesucht
+
+***
+
+## 20.07.2022
+* Erstellung von UI Test 2.0
+* * Neues Design an alte Tester vorstellen
+
+***
+
+## 21.07.2022
+* Auswertung von UI Test 2.0
+* * Aufbereitung an Game Balancing und Testing Prüfung
+* * Dokumentation erweitern
+
+***
+
+## 01.09.2022
+* Game Sounds suchen
+* * Files für Ingame Elemente heraussuchen
+* * Ingame Music suchen
+* * Coypright Free
+
+***
+
+## 03.09.2022
+* Game Over File mit Michelle erstellt.
+* * Michelle Game Over File gepixelt
+* * Font eingesetzt
+
+![GameOverScreenKegel2](https://user-images.githubusercontent.com/103375187/191517326-2971595e-a564-42a2-9179-b9589eb05ef6.png)
+
+***
+
+## 11.09.2022
+* Pausen-Screen erstellt
+* Menü-Screen erstellt
+
+![PausenScreen](https://user-images.githubusercontent.com/103375187/191517992-ec2ffab5-e618-4708-9071-5ffbf8f021cd.png)
+
+
+![MenuScreen_ENG](https://user-images.githubusercontent.com/103375187/191518093-90839925-4b7a-4352-852a-4a8f940e66e5.png)
+
+***
+
+## 16.09.2022
+* Credit-Screen bearbeitet
+* * Michelle Credit Screen erstellt
+* * Font eingesetzt
+
+![Thankyouscreen](https://user-images.githubusercontent.com/103375187/191518419-bfae2bdd-e763-43a8-8820-6d1d50d47133.png)
+
