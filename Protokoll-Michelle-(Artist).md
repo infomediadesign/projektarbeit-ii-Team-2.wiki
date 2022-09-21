@@ -29,7 +29,7 @@
 
 
 ## 25.04.22
-* Neue Charakterreferenz angeschaut (32 x 32) Inspiriert von Pokémon, und auf die Widersacher übertragen 
+* Neue Charakterreferenz angeschaut (32 x 32) Inspiriert von Pokémon, und auf die Widersacher übertragen.
 
 ![1NACKTESMODELL-Sheet](https://user-images.githubusercontent.com/99967950/171390423-ada88053-fc22-4c93-8db9-3cf4e6ae9d8d.png)
 
@@ -41,17 +41,17 @@
 ![Screenshot (785)](https://user-images.githubusercontent.com/99967950/171390652-85a6bf8c-261d-4517-87ab-1062ad4190c8.png)
 
 ## 26.04
-* Designs für den Hauptcharakter skizziert, den Jamey mir vorgestellt hat
+* Designs für den Hauptcharakter skizziert, den Jamey mir vorgestellt hat.
 ![Screenshot (850)](https://user-images.githubusercontent.com/99967950/171391104-7e657945-f1c5-4b46-858f-3f1bd1286f78.png)
 ![Screenshot (851)](https://user-images.githubusercontent.com/99967950/171391107-0d679c43-0459-44ae-8d6d-824b9ccca19e.png)
 
 ## 27.04 
-* Animation für Main Charaktere: Vordere Animation ging einigermaßen gut, jedoch sieht die Seitliche Laufanimation immer noch etwas seltsam aus -> Hilfe und Feedback der anderen ersuchen. 
+* Animation für Main-Charaktere: Vordere Animation ging einigermaßen gut, jedoch sieht die seitliche Laufanimation immer noch etwas seltsam aus -> Hilfe und Feedback der anderen ersuchen.
 
 ![Nemo27 04GIF](https://user-images.githubusercontent.com/99967950/171392201-7f76a157-c5d3-45d8-9536-8af0289ca36b.gif)
 
 ## 28.04 
-* Animation für Widersacher Blau und Pink gemacht und Zeichnungen von Widersacher Blau, Rot und Pink für die Art Bible
+* Animation für Widersacher Blau und Pink gemacht und Zeichnungen von Widersacher Blau, Rot und Pink für die Artbible
 ![Character Animationpink28 04](https://user-images.githubusercontent.com/99967950/171393415-220385b9-0b37-4961-ac3f-a625a3f7fd7d.gif)
 ![Blau Animation 28 04](https://user-images.githubusercontent.com/99967950/188138847-94d60d29-2d90-47b1-b802-c7a7dc5e16cc.gif)
 
@@ -64,14 +64,14 @@
 
 
 ## 29.04
-Animation für Widersacher Pink wie Hauptcharakter (Neu) erstellt mit seinem Endgültigem Design (Wachman). Design von Blau und Rot verbessert (Mehr an die Skizze)
+Animation für Widersacher Pink wie Hauptcharakter (Neu) erstellt, mit seinem endgültigen Design (Wachmann). Design von Blau und Rot verbessert (Mehr an die Skizze)
 
 
 ![Nemo29 04](https://user-images.githubusercontent.com/99967950/171394334-86c5bb83-cce4-4320-b208-3b8d061e8398.gif)
 
 
 ## 01.05 
-Charakterbeschreibung und Skizzen für Enemies gemacht. Dabei hab ich darauf geachtet, dass es in jeder Welt Unice Charaktere gibt, die zur Epoche passen und gleichzeitig auch einfach gepixelt werden können. Die Krake im Wikinger Level. Der Samurai in Japan. Die Statue im Maya Tempel. Die Mumie wie der Pharao in Ägypten.
+Charakterbeschreibung und Skizzen für Enemies gemacht. Dabei habe ich darauf geachtet, dass es in jeder Welt Unice Charaktere gibt, die zur Epoche passen und gleichzeitig auch einfach gepixelt werden können. Der Krake im Wikinger Level. Der Samurai in Japan. Die Statue im Maya Tempel. Die Mumie wie der Pharao in Ägypten.
 ![Maya Statue Skizze](https://user-images.githubusercontent.com/99967950/171395165-439dd8ba-230b-4932-b70d-2cfc4199039c.png)![MummieSkizze](https://user-images.githubusercontent.com/99967950/171395185-5dcf739a-befc-4714-8c98-2d4206a0918f.png)
 ![PharaohSkizze](https://user-images.githubusercontent.com/99967950/171395232-8c8245d5-97d6-4a86-8719-c776355cb0d1.png)
 ![Samurai Skizze](https://user-images.githubusercontent.com/99967950/171395262-e135dda8-9403-4ae5-b026-e4d23a954a10.png)
