@@ -40,17 +40,17 @@
 ![Screenshot (784)](https://user-images.githubusercontent.com/99967950/171390538-297a0d89-0411-4729-877e-63f07224e147.png)
 ![Screenshot (785)](https://user-images.githubusercontent.com/99967950/171390652-85a6bf8c-261d-4517-87ab-1062ad4190c8.png)
 
-## 26.04
+## 26.04.22
 * Designs für den Hauptcharakter skizziert, den Jamey mir vorgestellt hat.
 ![Screenshot (850)](https://user-images.githubusercontent.com/99967950/171391104-7e657945-f1c5-4b46-858f-3f1bd1286f78.png)
 ![Screenshot (851)](https://user-images.githubusercontent.com/99967950/171391107-0d679c43-0459-44ae-8d6d-824b9ccca19e.png)
 
-## 27.04 
+## 27.04.22
 * Animation für Main-Charaktere: Vordere Animation ging einigermaßen gut, jedoch sieht die seitliche Laufanimation immer noch etwas seltsam aus -> Hilfe und Feedback der anderen ersuchen.
 
 ![Nemo27 04GIF](https://user-images.githubusercontent.com/99967950/171392201-7f76a157-c5d3-45d8-9536-8af0289ca36b.gif)
 
-## 28.04 
+## 28.04.22
 * Animation für Widersacher Blau und Pink gemacht und Zeichnungen von Widersacher Blau, Rot und Pink für die Artbible
 ![Character Animationpink28 04](https://user-images.githubusercontent.com/99967950/171393415-220385b9-0b37-4961-ac3f-a625a3f7fd7d.gif)
 ![Blau Animation 28 04](https://user-images.githubusercontent.com/99967950/188138847-94d60d29-2d90-47b1-b802-c7a7dc5e16cc.gif)
@@ -63,7 +63,7 @@
 ![Character Red](https://user-images.githubusercontent.com/99967950/171394758-ac9cc5a9-553c-435b-89a9-cb51463c1dcb.png)
 
 
-## 29.04
+## 29.04.22
 Animation für Widersacher Pink wie Hauptcharakter (Neu) erstellt, mit seinem endgültigen Design (Wachmann). Design von Blau und Rot verbessert (Mehr an die Skizze)
 
 
