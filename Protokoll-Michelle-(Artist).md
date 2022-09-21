@@ -494,14 +494,14 @@ Auch Boden und Wände wurden angepasst, nachdem Jamey mir gezeigt hat, wie die n
 ![Sandboden-Sheet](https://user-images.githubusercontent.com/99967950/174478656-2dc82959-c2f6-4e6c-8c22-1790a45ab5fa.png)
 
 
-## 18.06
+## 18.06.22
 
 * Krake angefangen zu Pixeln für Level 2 (Wikinger)
 
 ![Animation_Kraken18 06](https://user-images.githubusercontent.com/99967950/174479010-a8b05eee-27dc-47b9-b128-7583fef890a6.gif)
 
 
-## 19.06
+## 19.06.22
 
 Pitch Präsentation mit den anderen besprochen. 
 
@@ -509,7 +509,7 @@ Standing-Animation der Krake beendet. Ist zwar noch nicht ganz perfekt, jedoch b
 
 ![KrakenAnimation1906](https://user-images.githubusercontent.com/99967950/174489611-dbed8f06-98d1-4654-b719-f0e4f45a28ee.gif)
 
-## 22.06
+## 22.06.22
 * UI verbessert und größer gepixelt (320 x 160) damit die Grafiken von Mika, welche auf 32 x 32 sind, reinpassen. Es muss nur die Schrift noch eingefügt werden und ein weiterer Screen für Konfigurationen. Das Bild von Gravis (Pink) ist nur ein Platzhalter
 
 ![UI_armbandtry](https://user-images.githubusercontent.com/99967950/175096440-31cb94e2-40a9-4c5e-8783-5abd7faba28d.png)
@@ -523,7 +523,7 @@ Standing-Animation der Krake beendet. Ist zwar noch nicht ganz perfekt, jedoch b
 ![Kraken_Animation22 06](https://user-images.githubusercontent.com/99967950/175096579-110472f2-9005-4bd3-b61a-9fe1667aff34.gif)
 
 
-## 23.06
+## 23.06.22
 * Den Battlescreen für die Wikinger angefangen, jedoch kann ich ihn erst fertigstellen, wenn ich von Jamey das Schiff und das Wasser bekommen habe.
 
 ![Screenshot (1401)](https://user-images.githubusercontent.com/99967950/175353175-894a6ab4-05bf-4d19-b838-a99f9f9db31f.png)
@@ -534,21 +534,21 @@ Standing-Animation der Krake beendet. Ist zwar noch nicht ganz perfekt, jedoch b
 ![Kompass23 06](https://user-images.githubusercontent.com/99967950/175353311-3384ccc5-c21d-42db-8cba-cb5169914343.gif)
 ![Sun_clock23 06](https://user-images.githubusercontent.com/99967950/175353325-f14bdcf2-382a-4d37-989c-1fd23f2335cf.gif)
 
-## 24.06
+## 24.06.22
 * Ich arbeite an dem Maya Level weiter, da ich noch auf das Boot und Wasser von Jamey warte. Ich habe die Statue im Tempel, welche als Gegner fungiert, neu gepixelt. Das alte Design war zu kompliziert und nicht gut durchdacht, um daraus eine Seitenansicht für den Battle Screen zu machen. Dieses Design ist jetzt so konzipiert dass, wenn die Statue angreift, diese in die Luft springt und wie in Pokemon ein Erdbeben auslöst. 
 
 ![Maya_Statue24 06](https://user-images.githubusercontent.com/99967950/175562125-70298a1a-a544-4cd9-b253-d96888489960.gif)
 
-## 27.06
+## 27.06.22
 * Die komplette Story mit Dialogen runtergeschrieben
 
-## 28.06
+## 28.06.22
 * Den Zeitplay für das Testing erstellt, wird aber nochmal mit der Gruppe besprochen
 * Den Sand umgefärbt, damit wir das Wasser für die Wikinger haben
 
 ![Wasser_Animation](https://user-images.githubusercontent.com/99967950/176433701-e1fadde6-0188-4ccf-a3bf-37e3c65340ac.gif)
 
-## 29.06
+## 29.06.22
 * Den Zeitplan mit der Gruppe besprochen
 * Level 1 in Tiled gemacht
 
@@ -608,7 +608,7 @@ Versucht der Spieler wieder gegen diesen Gegner zu Kämpfen, sind die HP des Geg
 
 ![WikingBattleScreen29 06](https://user-images.githubusercontent.com/99967950/176519298-6d1e5171-cb1f-4e17-8842-1a0882a783fa.gif)
 
-## 30.06
+## 30.06.22
 * Den Battlescreen für den Bossfight erstellt und die dazugehörige Krake. Die Krake selber ist zwar nicht der Gegner, da diese schon besiegt wurde. Jedoch steht Callidus die ganze Zeit auf der Krake, weshalb diese ebenso ins Bild gehört.
 
 ![Screenshot (1441)](https://user-images.githubusercontent.com/99967950/176724377-31cbbc87-4f32-4bf1-b89a-8c8d7a101237.png)
@@ -618,14 +618,14 @@ Versucht der Spieler wieder gegen diesen Gegner zu Kämpfen, sind die HP des Geg
 
 ![EpanoxBossSkribble](https://user-images.githubusercontent.com/99967950/176763351-effe0491-d736-481c-bd72-06e01f6fdfde.png)
 
-## 01.07
+## 01.07.22
 * In der Schlacht von Shiroyama bekämpften sich die Samurai und das Japanische Militär. Somit müssen sich auf dem Schlachtfeld beide Partein befinden. Jedoch werden im Spiel sowohl die Samurai als auch das Militär Nemo angreifen, da die Zeitschatten diese kontrollieren und somit verusachen das Nemo angegriffen wird.
 
 Es gibt zwei Designs der Soldaten. Der Admiral mit dem rotem Band und der normale Soldat mit dem Weißen Band. Im Spiel selber werden diese jedoch gleichstark sein um Zeit zu sparen. 
 
 ![MilitärAdmiralt1 07](https://user-images.githubusercontent.com/99967950/176884280-0c1b7c93-8dcd-4d47-a3bd-e7c34bbd6886.gif) ![MilitärSoldat1 07](https://user-images.githubusercontent.com/99967950/176884294-d31dac9d-943c-4e12-8eee-7f7ca9b86129.gif)
 
-## 02.07
+## 02.07.22
 * Ich habe die Samurai neu gestaltet da ich durch eine weitere Internetrecherche erkannt habe, dass die Samurai in dieser Schlacht nicht eine Rüstung trugen sondern Farbenfrohe ähnliche Kimonos.
 
 ![SamuraiKorrekt2 7](https://user-images.githubusercontent.com/99967950/177043513-e728abc1-b5a6-4ee5-974b-39689233684e.gif)
@@ -642,12 +642,12 @@ Es gibt zwei Designs der Soldaten. Der Admiral mit dem rotem Band und der normal
 ![Fliegende Pfeile2 7](https://user-images.githubusercontent.com/99967950/177043656-d148a910-b7b9-4776-b26e-3d9aea3e1771.gif)
 
 
-## 03.07
+## 03.07.22
 * Die Skizze von Epanox-Boss habe ich in Pixel umgewandelt und Animiert, nachdem ich Zuspruch zur Skizze bekommen habe. Es ist jedoch noch nicht fertig da Schatten usw. noch fehlen.
 
 ![Epanox_Battle3 7](https://user-images.githubusercontent.com/99967950/177043707-aa4229e8-30a6-4897-8cc3-188da9b4b022.gif)
 
-## 04.07
+## 04.07.22
 * Mit dem letzten Gespräch mit Christoph hat sich herausgestellt, dass wir nicht mehr die Maya, Japan und Zukunft Pixeln müssen. Im Team haben wir dann entschieden, Ägypten weiter zu verbessern und das Wikinger Level schöner zu gestalten, da wir nun mehr Zeit dafür haben. Dabei wollen wir in dieser Woche mit dem meisten fertig werden und haben uns erstmal darauf geeinigt, was wir verbessern wollen.
 
 Meine Aufgaben für Ägypten:
@@ -665,7 +665,7 @@ Meine Aufgaben für Wikinger:
 ![Schatztruhe_Ägypten04 07](https://user-images.githubusercontent.com/99967950/177626605-e7eb9f00-a3e5-48b8-b7dc-b1bf2c0df384.gif)
 
 
-## 05.07
+## 05.07.22
 * Teambesprechung mit Jamey
 * Testflow Diagramme auf Word runtergeschrieben und dem Team geschickt
 * Mumien Animation neu gemacht. Dabei ist sie 1 Pixel Dicker geworden, damit die Beinbewegungen besser aussehen. Beim nächsten Mal versuche ich jedoch, sie wieder Schlanker zu gestalten.
@@ -673,7 +673,7 @@ Meine Aufgaben für Wikinger:
 ![MumieNew05 07](https://user-images.githubusercontent.com/99967950/177627118-f5c438bd-6233-491a-a2c5-3c49d0755b51.gif)
 
 
-## 06.07
+## 06.07.22
 * Nick den Pyramiden Eingang neu in Tiled geschickt. Es gab wieder ein paar Probleme und wir haben versucht dies zu lösen. Dabei habe ich ihm den Eingang in mehrern Ebenen gepixelt, mit Hintergrund, Objekte, Collision. Das war nämlich mein Fehler, da ich daran nicht beim ersten Mal daran gedacht habe. 
 
 ![Screenshot (1499)](https://user-images.githubusercontent.com/99967950/177629220-83da2abd-5cd4-4956-aaec-27a6e1ce88e1.png)
@@ -703,13 +703,13 @@ Meine Aufgaben für Wikinger:
 
 ![Asset_Fass2](https://user-images.githubusercontent.com/99967950/177629595-2477b367-6d24-403c-889a-dab36c2462e5.png)
 
-## 07.07
+## 07.07.22
 * In der Uni Level 1 gebalanct. Dabei Nemos Stats festgelegt und welche Stats Rüstungen und Helm geben. Ebenso für Mumie, Timeshadow und Pharao alle Stats festgelegt.
 
-## 08.07
+## 08.07.22
 * In der Uni das erste Playtesting gemacht und fragen für Grafik gestellt.
 
-## 09. 07
+## 09. 07.22
 * Durch das Feedback am 08.07 Epanox etwas gestättigt, damit die Farben stimmen.
 
 ![Epanox_New Color9 7](https://user-images.githubusercontent.com/99967950/178111200-5efebcc3-e4f1-4666-9e82-61201d6e0e11.gif)
@@ -737,7 +737,7 @@ Meine Aufgaben für Wikinger:
 ![FassssssImWasser500-Sheet](https://user-images.githubusercontent.com/99967950/178111492-a4e508f0-9749-4094-859b-7d68ca15b43c.png)
 
 
-## 10.07
+## 10.07.22
 * Zeitportal weiter bearbeitet, damit dieses noch Dynamischer aussieht
 
 ![Zeitportal10 07](https://user-images.githubusercontent.com/99967950/178147297-f4c332c1-bc8f-48ac-9f02-679b9ad2c957.gif)
@@ -748,7 +748,7 @@ Meine Aufgaben für Wikinger:
 
 
 
-## 11.07
+## 11.07.22
 * Da der UI Test letzte Woche nicht stattfinden konnte, habe ich nochmal die Schatten und Farben geändert.
 
 ![UI_ItemsArmor](https://user-images.githubusercontent.com/99967950/178287115-d4d79acc-a8d6-463b-be7b-699d54874b9d.png)
@@ -765,7 +765,7 @@ Meine Aufgaben für Wikinger:
 ![WasserAnimationen11 07](https://user-images.githubusercontent.com/99967950/178317703-8f74b2a7-0762-4809-b8de-f3a8cbf605e7.gif)
 
 
-## 12.07
+## 12.07.22
 * In der Uni haben wir einen Teil unseres Testplans erledigt. Dabei haben wir in Raylib Laufanimationen, Kollision und Kampfsystem angeschaut und aufgeschrieb was gut und was verbessert werden muss. Außerdem haben wir uns an das Kampfbalancing für Level 2 gesetzt und dort die Krake, Callidus, und die Restlichen Items und Rüstungen gebalanct.
 
 * Das Zeitportal gepixelt, welches sich öffnet damit Nemo hineinlaufen kann, und damit es sich wieder schließt, nachdem Nemo das Portal betreten hat.
@@ -773,7 +773,7 @@ Meine Aufgaben für Wikinger:
 ![ZeitportalOpenClose12 07](https://user-images.githubusercontent.com/99967950/178595208-6c538e5d-89bd-4a6e-97d7-77cacd4a7d9b.gif)
 
 
-## 13.07
+## 13.07.22
 * Da die Mumie, die ich neu gepixelt habe, für eine Mumie zu Dick ist, habe ich sie um einen Pixel "Dünner" gemacht. So sieht man immer noch alle Bewegungen und sie ist als Mumie erkennbar.
 
 ![MumieMergeDown13 07](https://user-images.githubusercontent.com/99967950/179252724-53a887bb-d542-4813-a401-919b601b9d0a.gif)
@@ -784,7 +784,7 @@ Meine Aufgaben für Wikinger:
 ![StartBattle13 07](https://user-images.githubusercontent.com/99967950/179366249-957e114e-58f4-49dc-93f2-59e3a402bb48.gif)
 
 
-## 15.07
+## 15.07.22
 * Es gibt Momente im Spiel, indenen man im Kampf nicht alle Aktionen auswählen kann. Im Tutorial Kampf gegen die Mumie kann man z.B nicht die Ability Time einsetzten. Ebenso kann man im ersten Kampf nicht flüchten, da es noch nicht notwendig ist. Jedoch kann man, wenn man gegen Bosse kämpft, ebenso nicht aus dem Kampf flüchten.
 Um dem Spieler klar zu machen, das dieser diese bestimmte Funktionen nicht einsetzten kann, habe ich die Kästen umgefärbt, damit man erkennt, das diese nicht nutzbar sind.
 
@@ -818,7 +818,7 @@ Enemy (Callidus) HP 30
 
 ![Enemy_30HP15 07](https://user-images.githubusercontent.com/99967950/179254130-939a822d-f4d0-406e-b9c5-db1b26aa6f45.gif)
 
-## 18.07
+## 18.07.22
 * Nachdem Jamey den Battle Start angeschaut hat, gab es neue Ideen. Dabei soll die Uhr nur ins Bild Fallen und verschwinden, dabei taucht dann der Battlescreen auf.
 
 ![BattleStart31807](https://user-images.githubusercontent.com/99967950/179521698-41469c55-a0dc-452d-bb50-0275849a01a3.gif)
@@ -831,21 +831,26 @@ Enemy (Callidus) HP 30
 ![Dunkel_UI_Stats1807](https://user-images.githubusercontent.com/99967950/179597546-a12fc249-675c-4aee-86f0-c1aac52eb307.png)
 
 
-## 21.07
+## 21.07.22
 Nachdem das Artist- Team alle neuen Tiles für das Ägypten-Level zusammen hatte, hat Jamey daraus einen Atlas gemacht und ich habe damit in Tiled das Ägypten- Level zusammengebaut.
 
 ![Screenshot (1551)](https://user-images.githubusercontent.com/99967950/180807698-f4f53785-627c-4515-865a-db27f50badde.png)
 ![Screenshot (1552)](https://user-images.githubusercontent.com/99967950/180807705-ee40f5f0-754f-421e-b3f1-83263d66ab89.png)
 
-## 31.08
+## 31.08.22
 Uns fehlt noch der Game Over Screen, weshalb ich diesen Gepixelt habe. Es wird noch weiter bearbeitet und ich überlege mir, das Licht, welches herunterscheint, animieren zu lassen. Jedoch soll Jamey erstmal die Schrift einfügen und die Programmierer es schaffen lassen, das dieser Funktioniert.
 
 ![GameOverScreen](https://user-images.githubusercontent.com/99967950/187896991-2d1e6496-7b96-43d3-84ce-9f221aaab64c.png)
 
-## 03.09
+## 03.09.22
 Ich habe den Lichtkegel nochmal neu gestaltet, da ich erst mit der Hilfe der anderen verstanden habe, wie das Licht wirklich fällt. Es wird im Team entschieden, welches Bild wir schlussendlich für den Game Over Screen verwenden werden.
 
 ![GameOverScreenKegel1](https://user-images.githubusercontent.com/99967950/188427049-8b1824ea-27a0-4a86-a4cf-0b183fae41b1.png)
 ![GameOverScreenKegel2](https://user-images.githubusercontent.com/99967950/188427052-01bd0178-074d-4eb9-adeb-ffa2145d0f47.png)
 ![GameOverScreenKegel3](https://user-images.githubusercontent.com/99967950/188427056-ea592b3b-b7cd-496f-a20c-ec47aa8b57c8.png)
+
+## 16.09.22
+Thank you Screen erstellt, welcher nach den Credits zu sehen ist.
+
+![Thankyouscreen](https://user-images.githubusercontent.com/99967950/191539369-52f524b3-8d46-4383-ab16-855843c8627e.png)
 
