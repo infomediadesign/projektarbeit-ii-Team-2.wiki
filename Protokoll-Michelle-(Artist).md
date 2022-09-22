@@ -1,4 +1,4 @@
-## 19 -24. 04 (Osterferien) 
+## 19 -24.04.22 (Osterferien) 
 * Skizzen gezeichnet für die Idee die wir gewählt haben.
 
 
