@@ -214,7 +214,7 @@ Versucht Charakter Portraits zu Pixeln, welche in die Speekbubbles kommen. Jedoc
 ![Screenshot (976)](https://user-images.githubusercontent.com/99967950/171873998-15d4df44-1ffa-4254-88ee-2fa43041bdda.png)
 
 ## 18.05.22
-* Weiter an Portraits für die Sprechblasen. Dabei gefällt mir das erste Persönlich besser und ich glaube, ich bekomme die anderen in diesem Stil auch so hin. Ebenso werde ich dann auch die Outlines in Farbe machen, damit es wärmer aussieht von den Farben her. 
+* Weiter an Porträts für die Sprechblasen. Dabei gefällt mir das erste persönlich besser und ich glaube, ich bekomme die anderen in diesem Stil auch so hin. Ebenso werde ich dann auch die Outlines in Farbe machen, damit es wärmer aussieht von den Farben her. 
 
 ![PinkPortraitPixelBildColorLine](https://user-images.githubusercontent.com/99967950/171874361-892ebc0c-b0fd-4bad-8453-aa63430f2f95.png)
 
@@ -225,15 +225,15 @@ Versucht Charakter Portraits zu Pixeln, welche in die Speekbubbles kommen. Jedoc
 ![Screenshot (1065)](https://user-images.githubusercontent.com/99967950/171874261-ca649e3e-a3e8-49c0-8b02-2a0020f2065b.png)
 
 ## 19.05.22
-* In unserem Meeting an der Uni waren wir uns einig, dass das erste Portrait von Pink am besten ist, weshalb ich mich über das Wochenende nun an die anderen Portraits setzen werde.
-Zuhause habe ich dann versucht, Rot als Portrait zu Pixeln. Jedoch gefällt mir das nicht so ganz
+* In unserem Meeting an der Uni waren wir uns einig, dass das erste Porträts von Pink am besten ist, weshalb ich mich über das Wochenende nun an die anderen Porträt setzen werde.
+Zuhause habe ich dann versucht, Rot als Portrait zu Pixeln. Jedoch gefällt mir das nicht so ganz.
 
 ![Screenshot (1059)](https://user-images.githubusercontent.com/99967950/171874899-b23f587f-42ce-456e-bdaa-dfdcfa2358c8.png)
 
 
 ## 20.05.22
-* An der Portrait Ansicht für Nemo gearbeitet und diese in Discord geschickt. Jamey sagte ich müsste die Mütze noch ändern, da diese so aussieht wie ein Botenjunge. Ich bekomme dafür demnächst eine Skizze um eine bessere Vorstellung zu bekommen.
-Ebenso habe ich versuch Nemo ohne Mütze zu Pixel dass, wenn in der Story der Punkt kommen könnte das er seine Mütze auszieht (Charakterentwicklung), das wir ebenso schonmal ein Portrait mit seinem ganzen Gesicht haben. Jedoch werden wir diesen Storyteil wohl nicht einfügen, weshalb ich an dem Portrait nicht mehr arbeiten werde.
+* An dem Porträt Ansicht für Nemo gearbeitet und diese in Discord geschickt. Jamey sagte ich müsste die Mütze noch ändern, da diese so aussieht wie ein Botenjunge. Ich bekomme dafür demnächst eine Skizze, um eine bessere Vorstellung zu bekommen.
+Ebenso habe ich versucht Nemo ohne Mütze zu Pixel, dass, wenn in der Story der Punkt kommen könnte, dass er seine Mütze auszieht (Charakterentwicklung), dass wir ebenso schon mal ein Porträt mit seinem ganzen Gesicht haben. Jedoch werden wir diesen Story-Teil wohl nicht einfügen, weshalb ich an dem Porträt nicht mehr arbeiten werde.
 
 ![Screenshot (1071)](https://user-images.githubusercontent.com/99967950/171875012-ab3b2dd5-d90a-4553-8e8d-d50176cc918f.png)
 
@@ -245,10 +245,10 @@ Ebenso habe ich versuch Nemo ohne Mütze zu Pixel dass, wenn in der Story der Pu
 
 
 ## 21.05.22
-* An den Portraits für Blau und Rot wie Epanox gearbeitet wie die erste Speekbubble ausprobiert. 
+* An den Porträts für Blau und Rot wie Epanox gearbeitet, wie die erste Sprechblase ausprobiert. 
 Epanox gefällt mir schon ziemlich gut und werde wahrscheinlich das Bild auch so lassen, außer den anderen fällt noch was auf, was man ändern könnte.
 Bei Blau muss ich noch etwas am Gesicht ändern wie Schattierung und evntl. noch die Augen.
-Bei Rot gefällt mir die Frisur noch nicht wie das Gesicht. Ich möchte das er freundlicher aussieht als die anderen, jedoch ist es schwer einen offenen Mund zu Pixeln. Die Haare werde ich wohl weniger “stacheliger” gestalten, damit es natürlicher aussieht.
+Bei Rot gefällt mir die Frisur noch nicht wie das Gesicht. Ich möchte, dass er freundlicher aussieht als die anderen, jedoch ist es schwer einen offenen Mund zu Pixeln. Die Haare werde ich wohl weniger „stacheliger“ gestalten, damit es natürlicher aussieht.
 
 ![Screenshot (1067)](https://user-images.githubusercontent.com/99967950/171875570-b495197e-b186-46bd-bc33-ceb41a075e63.png)
 ![Screenshot (1068)](https://user-images.githubusercontent.com/99967950/171875573-b0dfe27c-ed12-4619-9b5e-597de375a963.png)
@@ -266,30 +266,29 @@ Das Portrait für Rot verbessert. Die Augen passen immer noch nicht, jedoch fäl
 
 
 ## 23.05.22
-* Den Wüstensand für Jamey verändert/ verbessert
+* Den Wüstensand für Jamey verändert/ verbessert.
 
 ![WüstensandGIF](https://user-images.githubusercontent.com/99967950/171876130-4e947e88-fced-42c0-9865-db649680900e.gif)
 
 
 ## 24.05.22
-* Da meine jetzige Aufgabe das verbessern der Animationen der Charakter ist, hab ich mich zuerst an Rot gesetzt, da dieser nicht sehr kompliziert zum Pixeln ist und man vieles mit dem Mantel vertuschen kann, mit der Animation.
-Er gefällt mir aber nicht zu 100%
+* Da meine jetzige Aufgabe das Verbessern der Animationen der Charakter ist, habe ich mich zuerst an Rot gesetzt, da dieser nicht sehr kompliziert zum Pixeln ist und man vieles mit dem Mantel vertuschen kann, mit der Animation.
+Er gefällt mir aber nicht zu 100 %.
 
 ![CharakterRotGif24 05](https://user-images.githubusercontent.com/99967950/171876652-0a0e261a-3649-47c0-b69d-c8fa42d0789d.gif)
 
 
 ## 25.05.22
-* Heute habe ich mich an Nemo gesetzt. Ich habe zuerst mal 3 Stunden Referenzen gesammelt wie andere die Laufanimation gemacht haben, da Nemo ein “enges” Outfit trägt und somit jeder Pixel passen muss. 
-Durch die inspiration habe ich Nemo immer wieder geändert, doch nichts hat mir gefallen. Das derzeitige Front Design von Nemo gefällt mir ziemlich gut und ich will dieses bis zum ende haben. Nur die Animationen sind noch nicht sehr gut.
-Ich habe vieles Probiert und ihn jetzt so geändert, das es (erstmal) ok ist.
-Wenn Nemo an der Seite steht, sieht man nicht mehr 2 Beine sondern nur noch 1 Bein. Dadurch konnte ich die Laufanimation besser gestalten.
-Und da Nemo jetzt aussieht als würde er schneller gehen, habe ich die Pixel hinten so verändert das es aussieht als würden die Beine nach Hinten gehen. Gut ist es dennoch immer noch nicht. Die Änderung von Nemo werde ich auf den verbesserten Rot und aus Pink und Blau übertragen.
-
+* Heute habe ich mich an Nemo gesetzt. Ich habe zuerst mal drei Stunden Referenzen gesammelt, wie andere die Laufanimation gemacht haben, da Nemo ein „enges“ Outfit trägt und somit jeder Pixel passen muss. 
+Durch die Inspiration habe ich Nemo immer wieder geändert, doch nichts hat mir gefallen. Das derzeitige Front-Design von Nemo gefällt mir ziemlich gut und ich will dieses bis zum Ende haben. Nur die Animationen sind noch nicht optimal.
+Ich habe vieles probiert und ihn jetzt so geändert, dass es (erstmal) ok ist.
+Wenn Nemo an der Seite steht, sieht man nicht mehr zwei Beine, sondern nur noch ein Bein. Dadurch konnte ich die Laufanimation besser gestalten.
+Und da Nemo jetzt aussieht, als würde er schneller gehen, habe ich die Pixel hinten so verändert, dass es aussieht als würden die Beine nach Hinten gehen. Gut ist es dennoch immer noch nicht. Die Änderung von Nemo werde ich auf den verbesserten Rot und aus Pink und Blau übertragen.
 ![CharakterNemo25 05](https://user-images.githubusercontent.com/99967950/171876739-080b64f5-5ec3-4fb2-826b-836813fff561.gif)
 
 
 ## 26.05.22
-* Da man im Battle Screen sowohl Nemo als auch seine Gegner im Battle Screen von der Seite sieht, habe ich den Pharao in einer Seitenansicht gepixelt, damit man diesen im Battlescreen einsetzen kann. Zuerst habe ich versucht ihn so zu Pixeln das er auf einen herunter schaut. Jedoch sah der Kopf nicht sehr gut aus, weshalb er nun Seitlich gerade steht.
+* Da man im Battlescreen sowohl Nemo als auch seine Gegner im Battle Screen von der Seite sieht, habe ich den Pharao in einer Seitenansicht gepixelt, damit man diesen im Battlescreen einsetzen kann. Zuerst habe ich versucht ihn so zu Pixeln, dass er auf einen herunterschaut. Jedoch sah der Kopf nicht gut aus, weshalb er nun seitlich gerade steht.
 
 ![Screenshot (1150)](https://user-images.githubusercontent.com/99967950/171877009-a8454761-0f2d-4ef8-9d41-8dd2e272ebf3.png)
 
@@ -299,7 +298,7 @@ Und da Nemo jetzt aussieht als würde er schneller gehen, habe ich die Pixel hin
 
 
 ## 27.05.22
-* Ich habe mich an die Animation von Rot und Blau gesetzt. Dabei habe ich versucht das beide einen etwas anderen Laufstil haben je nach Charaktereigenschaft. Rot = Schnell, Hibbelig, Kindisch. Blau = Ruhig, schläfrig
+* Ich habe mich an die Animation von Rot und Blau gesetzt. Dabei habe ich versucht, dass beide einen etwas anderen Laufstil haben, je nach Charaktereigenschaft. Rot = Schnell, Hibbelig, Kindisch. Blau = Ruhig, schläfrig.
 
 
 ![CharakterBlau27 05](https://user-images.githubusercontent.com/99967950/171877511-496b9ee6-f943-44d7-ac91-b5872c3f797f.gif)
@@ -307,8 +306,8 @@ Und da Nemo jetzt aussieht als würde er schneller gehen, habe ich die Pixel hin
 
 
 ## 28.05.22
-* An die Animation von Pink gesetzt. Es sieht so aus als würde Pink wie Blau laufen, jedoch habe ich noch schwierigkeiten im allgemeinen die Charaktere so laufen zu lassen, dass jeder besonders läuft. Und auch das ganze Charakterdesign gefällt mir überhaupt nicht.
-Da ich keine Lust mehr hatte irgendwas zu machen, hab ich eine neue Animation für das Zeitwesen gemacht. Ob wir das so ins Spiel nehmen, weiß ich noch nicht.
+* An der Animation von Pink gearbeitet. Es sieht so aus, als würde Pink wie Blau laufen, jedoch habe ich noch Schwierigkeiten im Allgemeinen, die Charaktere so laufen zu lassen, dass jeder besonders läuft. Und auch das ganze Charakterdesign gefällt mir überhaupt nicht.
+Da ich keine Lust mehr hatte irgendwas zu machen, habe ich eine neue Animation für das Zeitwesen gemacht. Ob wir das so ins Spiel nehmen, weiß ich noch nicht.
 
 ![EpanoxBounceGif](https://user-images.githubusercontent.com/99967950/171877775-3551767f-2d20-478d-88b5-382159a805b0.gif)
 
@@ -316,14 +315,14 @@ Da ich keine Lust mehr hatte irgendwas zu machen, hab ich eine neue Animation f�
 
 
 ## 29.05.22
-* Zuerst habe ich über 2 Stunden damit verbracht neue Referenzen zu suchen. Dabei habe ich darauf geachtet das die Charaktere so aussehen wie meine, jedoch habe ich nichts im diesen Stil gefunden. Dann habe ich nach Pokemon Black & White Charakter Sheets gegooglte, da ich damals daraus meine Inspiration gefunden habe zu den Charakteren. Mir gefallen nämlich das Charakter Design und die Erwachsenen im Spiel sind immer ein paar Pixel größer als in den alten Pokemon spielen, weshalb ich mir daraus die Inspiration gesucht habe. Zum Glück habe ich eine Seite gefunden die mir perfekt hilft.
+* Zuerst habe ich über zwei Stunden damit verbracht, neue Referenzen zu suchen. Dabei habe ich darauf geachtet, dass die Charaktere so aussehen wie meine, jedoch habe ich nichts in diesem Stil gefunden. Dann habe ich nach Pokémon Black & White Charakter Sheets gegoogelt, da ich damals daraus meine Inspiration gefunden habe zu den Charakteren. Mir gefallen nämlich das Charakter-Design und die Erwachsenen im Spiel sind immer ein paar Pixel größer als in den alten Pokemon Spielen, weshalb ich mir daraus die Inspiration gesucht habe. Zum Glück habe ich eine Seite gefunden, die mir perfekt hilft.
 
 -> [The Spriters Resource - Full Sheet View - Pokémon Black / White - Hero (M/F) Overworld (spriters-resource.com)](https://www.spriters-resource.com/fullview/34024/)
 
 -> [The Spriters Resource - Full Sheet View - Pokémon Black / White - Overworld Entites (spriters-resource.com)](https://www.spriters-resource.com/fullview/34109/)
 
-* Ich habe mir die Schatten angeschaut der Charaktere und wie sie die Haare machen und habe so versucht Pink zu verändern. Als ich mit Pink fertig war, habe ich ein Bild auf Discord geschickt, und nachdem ich zuspurch von den anderen bekommen habe, setzte ich mich an Blau und versuchte die erste Animationen mit ihm.
-Im alten Design konnte ich recht wenig mit den Armen machen. Jetzt sind die Charaktere jedoch bis zu 2 Pixel größer wie breiter. Somit habe ich es geschafft das Blau seine Hände in der Jackentasche hat, wie ich es auch damals in der Charakterbeschreibung reinschrieb. Das Seitenprofil gefällt mir jedoch noch gar nicht und muss daran weiter arbeiten.
+* Ich habe mir die Schatten der Charaktere angeschaut und wie sie die Haare, und habe so versucht Pink zu verändern. Als ich mit Pink fertig war, habe ich ein Bild auf Discord geschickt, und nachdem ich Zuspruch von den anderen bekommen habe, setzte ich mich an Blau und versuchte die erste Animation mit ihm.
+Im alten Design konnte ich recht wenig mit den Armen machen. Jetzt sind die Charaktere jedoch bis zu 2 Pixel größer wie breiter. Somit habe ich es geschafft, dass Blau seine Hände in der Jackentasche hat, wie ich es auch damals in der Charakterbeschreibung reinschrieb. Das Seitenprofil gefällt mir jedoch noch gar nicht und muss daran weiter arbeiten.
 
 
 ![Segnis_Animation29 05](https://user-images.githubusercontent.com/99967950/171878112-71cbe96d-1f3f-4ca6-abf8-4812469def84.gif)
@@ -332,7 +331,7 @@ Im alten Design konnte ich recht wenig mit den Armen machen. Jetzt sind die Char
 
 
 ## 30.05.22
-* Da ich das Seitenprofil nicht hinbekommen habe, habe ich zuerst das Design von Rot gemacht und diesen schon mal etwas animiert. Die Hände muss ich noch anders machen, aber im allgemeinen gefällt mir das Design schon.Pink dagegen gab ich eine Standing-Pose. Da Pink ziemlich ernst ist und auf Pükntlichkeit achtet, habe ich eine Warte Pose versucht, wie es damals in Pokemon Black & White war.
+* Da ich das Seitenprofil nicht hinbekommen habe, habe ich zuerst das Design von Rot gemacht und diesen schon mal etwas animiert. Die Hände muss ich noch anders machen, aber im Allgemeinen gefällt mir das Design schon. Pink dagegen gab ich eine Standing-Pose. Da Pink ziemlich ernst ist und auf Pünktlichkeit achtet, habe ich eine Warte Pose versucht, wie es damals in Pokémon Black & White war.
 
 ![Gravis_Animation30 05](https://user-images.githubusercontent.com/99967950/171878505-1a9b4439-3cc2-448d-9112-f018a47c225a.gif)
 
@@ -341,7 +340,7 @@ Im alten Design konnte ich recht wenig mit den Armen machen. Jetzt sind die Char
 
 ## 31.05.22
 * Das Charakterdesign von Nemo gestaltet sich und als ich Zuspruch von den anderen bekommen habe, habe ich die Animationen gemacht.
-Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Animation von Pokemon angeschaut habe für den Charakter N.
+Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Animation von Pokémon angeschaut habe für den Charakter N.
 
 ![Nemo_AnimationGif31-05](https://user-images.githubusercontent.com/99967950/171878756-2786c929-d18b-4cd7-ba6b-14874abf7dfa.gif)
 
@@ -361,9 +360,9 @@ Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Anim
 
 ## 07.06.22
 
-* Lauf Animationen für Widersacher Blau, Rot und Pink gemacht. Dabei habe ich darauf geachtet, das Rot schnell und hektisch rennt, da er hibbelig und aggressiver als die anderen ist. Pink soll eher gelassener aber auch ernst sein. Die Hände sind nicht in der Jacke, so das Pink immer Kampfbereit ist. 
+* Laufanimationen für Widersacher Blau, Rot und Pink gemacht. Dabei habe ich darauf geachtet, dass Rot schnell und hektisch rennt, da er hibbelig und aggressiver als die anderen ist. Pink soll eher gelassener, aber auch ernst sein. Die Hände sind nicht in der Jacke, sodass Pink immer kampfbereit ist. 
 
-* Schlafanimation für Blau eingefügt. Diese ist noch nicht fertig. Da jedoch Blau immer etwas verpeilt und schläfrig ist, sollte die Animation kommen wenn Nemo mit ihm redet oder Blau auf Nemo wartet. Diese ist aber noch nicht fertig.
+* Schlafanimation für Blau eingefügt. Diese ist noch nicht fertig. Da jedoch Blau immer etwas verpeilt und schläfrig ist, sollte die Animation kommen, wenn Nemo mit ihm redet oder Blau auf Nemo wartet. Diese ist aber noch nicht fertig.
 
 ![Cast0706](https://user-images.githubusercontent.com/99967950/172484224-98700796-3dcc-4a04-914d-42395faeb1b2.gif)
 
