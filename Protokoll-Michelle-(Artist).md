@@ -380,7 +380,7 @@ Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Anim
 
 ## 09.06.22
 
-* Ideen für die neue Sprechblase gesammelt und gesammelt. Dabei wollen wir, das die Portraits der Charaktere den Kasten überlappen. Wie und wo der Name steht, muss man noch ausprobieren.
+* Ideen für die neue Sprechblase gesammelt und gesammelt. Dabei wollen wir, dass die Porträts der Charaktere den Kasten überlappen. Wie und wo der Name steht, muss man noch ausprobieren.
 
 ![Screenshot (1235)](https://user-images.githubusercontent.com/99967950/173151210-ecc7cd56-89c4-492b-8608-324dc3d6983c.png)
 
@@ -393,7 +393,7 @@ Anmerkung: Das Pixeln der Mütze fiel mir diesmal einfacher, da ich mir die Anim
 
 * Da wir noch eine zweite Gegnerart brauchen, habe ich mir überlegt einen fliegenden Sarg zu machen. (Inspiration Pokemon Echnatol (Gen 5)). Jedoch habe ich während dem Pixeln aufgegeben, da es einfach nicht gut aussah. Dann kam mir die Idee, einen Gegner zu machen, den man für jedes Level benutzten kann.
 Denn wir brauchen für die Story noch einen Grund, warum mystische Wesen auftauchen, wie wandelnde Mumien. 
-Die Idee war ein Schattenwesen, welches z. B. in die Mumie eintaucht und diese bewegt. Dies würde Story technisch Sinn machen, wieso es in der realen Welt mystische Wesen gibt. Diese Schattenwesen, kann dann der Spieler dann mit oder ohne „Wirt“ besiegen, und ich als Artist habe weniger Arbeit für jede Welt eine zweite Gegner-Art zu kreieren. 
+Die Idee war ein Schattenwesen, welches z. B. in die Mumie eintaucht und diese bewegt. Dies würde Story technisch Sinn machen, wieso es in der realen Welt mystische Wesen gibt. Diese Schattenwesen, kann dann der Spieler dann mit oder ohne „Wirt“ besiegen, und ich als Artist habe weniger Arbeit für jede Welt eine zweite Gegnerart zu kreieren. 
 Ich habe rum skizziert und mich für ein Quallen-Wesen entschieden. Dies finde ich ziemlich cool, weil sie erstmal in der Luft schweben und mit ihren Tentakeln dann sozusagen sich den Körper zu eigen machen.
 
 ![QuallenSkizze](https://user-images.githubusercontent.com/99967950/173151373-1ca07acb-db59-4c97-96fd-3f82559cb364.png)
@@ -408,8 +408,8 @@ Ich habe rum skizziert und mich für ein Quallen-Wesen entschieden. Dies finde i
 
 ## 11.06.22
 
-* Neuer Battlescreen gemacht. Als ich den Battle Screen gemacht habe, ist mir aufgefallen, dass wir noch keine wirkliche Originalität in unserem Kampfsystem haben. Erstmal ist es nur Nemo schlägt, Gegner schlägt. Dann habe ich mir gedacht, dass Nemo evtl. die Zeit des Gegners anhalten könnte, bzw langsamer ist, um zweimal angreifen zu können. Dafür habe ich die Uhren gemacht. So könnte man ablesen, wann wer dran kommt und der Spieler könnte eine Strategie erstellen, wie er seine Fähigkeiten einsetzen würde.
-Als ich das Go von den Programmierern bekommen habe, dass sie sowas schaffen würden, habe ich den Battlescreen fertig gepixelt.
+* Neuer Battlescreen gemacht. Als ich den Battle Screen gemacht habe, ist mir aufgefallen, dass wir noch keine wirkliche Originalität in unserem Kampfsystem haben. Erstmal ist es nur Nemo schlägt, Gegner schlägt. Dann habe ich mir gedacht, dass Nemo evtl. die Zeit des Gegners anhalten könnte, bzw. langsamer ist, um zweimal angreifen zu können. Dafür habe ich die Uhren gemacht. So könnte man ablesen, wann wer dran kommt und der Spieler könnte eine Strategie erstellen, wie er seine Fähigkeiten einsetzen würde.
+Als ich das Go von den Programmierern bekommen habe, dass sie das schaffen würden, habe ich den Battlescreen fertig gepixelt.
 
 ![BattleScreenok](https://user-images.githubusercontent.com/99967950/173606310-fcf8d989-9de6-4d6b-85cf-de6d043661f7.gif)
 
@@ -427,7 +427,7 @@ Als ich das Go von den Programmierern bekommen habe, dass sie sowas schaffen wü
 
 ![Nemo_BattleAnimation12 06](https://user-images.githubusercontent.com/99967950/173606894-7b06a34c-6d8c-4304-9466-18ee69c3796f.gif)
 
-* UI- System Schrift verbessert. Jedoch kann ich es erst weiter bearbeiten/ verbessern, wenn wir uns geeinigt haben, was genau alles vorkommen soll.
+* UI-System Schrift verbessert. Jedoch kann ich es erst weiter bearbeiten/ verbessern, wenn wir uns geeinigt haben, was genau alles vorkommen soll.
 
 ![Menu_Armband12 06](https://user-images.githubusercontent.com/99967950/173607129-2ecb67c9-c2f3-4c14-a341-75e651d334c9.gif)
 
@@ -488,7 +488,7 @@ Auch Boden und Wände wurden angepasst, nachdem Jamey mir gezeigt hat, wie die n
 ## 17.06.22
  
 * Jamey, alle Sheets für die Prüfungen geschickt. 
-* Nachdem wir getestet haben ob im Game der neue Sand gut aussieht, habe ich den Sandweg, welcher in die Phyramide führt, angepasst, damit die Farben gleich sind.
+* Nachdem wir getestet haben, ob im Game der neue Sand gut aussieht, habe ich den Sandweg, welcher in die Pyramide führt, angepasst, damit die Farben gleich sind.
 
 ![Sandboden-Sheet](https://user-images.githubusercontent.com/99967950/174478656-2dc82959-c2f6-4e6c-8c22-1790a45ab5fa.png)
 
@@ -509,7 +509,7 @@ Standing-Animation der Krake beendet. Ist zwar noch nicht ganz perfekt, jedoch b
 ![KrakenAnimation1906](https://user-images.githubusercontent.com/99967950/174489611-dbed8f06-98d1-4654-b719-f0e4f45a28ee.gif)
 
 ## 22.06.22
-* UI verbessert und größer gepixelt (320 x 160) damit die Grafiken von Mika, welche auf 32 x 32 sind, reinpassen. Es muss nur die Schrift noch eingefügt werden und ein weiterer Screen für Konfigurationen. Das Bild von Gravis (Pink) ist nur ein Platzhalter
+* UI verbessert und größer gepixelt (320 x 160), damit die Grafiken von Mika, welche auf 32 x 32 sind, reinpassen. Es muss nur die Schrift noch eingefügt werden und ein weiterer Screen für Konfigurationen. Das Bild von Gravis (Pink) ist nur ein Platzhalter
 
 ![UI_armbandtry](https://user-images.githubusercontent.com/99967950/175096440-31cb94e2-40a9-4c5e-8783-5abd7faba28d.png)
 
@@ -534,28 +534,28 @@ Standing-Animation der Krake beendet. Ist zwar noch nicht ganz perfekt, jedoch b
 ![Sun_clock23 06](https://user-images.githubusercontent.com/99967950/175353325-f14bdcf2-382a-4d37-989c-1fd23f2335cf.gif)
 
 ## 24.06.22
-* Ich arbeite an dem Maya Level weiter, da ich noch auf das Boot und Wasser von Jamey warte. Ich habe die Statue im Tempel, welche als Gegner fungiert, neu gepixelt. Das alte Design war zu kompliziert und nicht gut durchdacht, um daraus eine Seitenansicht für den Battle Screen zu machen. Dieses Design ist jetzt so konzipiert dass, wenn die Statue angreift, diese in die Luft springt und wie in Pokemon ein Erdbeben auslöst. 
+* Ich arbeite an dem Maya Level weiter, da ich noch auf das Boot und Wasser von Jamey warte. Ich habe die Statue im Tempel, welche als Gegner fungiert, neu gepixelt. Das alte Design war zu kompliziert und nicht gut durchdacht, um daraus eine Seitenansicht für den Battle Screen zu machen. Dieses Design ist jetzt so konzipiert, dass, wenn die Statue angreift, diese in die Luft springt und wie in Pokémon ein Erdbeben auslöst. 
 
 ![Maya_Statue24 06](https://user-images.githubusercontent.com/99967950/175562125-70298a1a-a544-4cd9-b253-d96888489960.gif)
 
 ## 27.06.22
-* Die komplette Story mit Dialogen runtergeschrieben
+* Die komplette Story mit Dialogen runtergeschrieben.
 
 ## 28.06.22
-* Den Zeitplay für das Testing erstellt, wird aber nochmal mit der Gruppe besprochen
-* Den Sand umgefärbt, damit wir das Wasser für die Wikinger haben
+* Den Zeitplay für das Testing erstellt, wird aber nochmal mit der Gruppe besprochen.
+* Den Sand umgefärbt, damit wir das Wasser für die Wikinger haben.
 
 ![Wasser_Animation](https://user-images.githubusercontent.com/99967950/176433701-e1fadde6-0188-4ccf-a3bf-37e3c65340ac.gif)
 
 ## 29.06.22
-* Den Zeitplan mit der Gruppe besprochen
-* Level 1 in Tiled gemacht
+* Den Zeitplan mit der Gruppe besprochen.
+* Level 1 in Tiled gemacht.
 
 ![Screenshot (1431)](https://user-images.githubusercontent.com/99967950/176433882-49fd0b68-cb00-4fa7-a2fb-d93fb6b9cd6a.png)
 ![Screenshot (1434)](https://user-images.githubusercontent.com/99967950/176471768-ed512e67-7920-4b8e-a9ef-ef6ddf4505a0.png)
 
 * Kampfsystem Custodia
-Das Kampfsystem selber haben wir immer nur mündlich besprochen, jedoch nie komplett aufgeschrieben. Da wir dies für die Prüfung brauchen, hab ich alles einmal runtergeschrieben
+Das Kampfsystem selbst haben wir immer nur mündlich besprochen, jedoch nie komplett aufgeschrieben. Da wir dies für die Prüfung brauchen, habe ich alles einmal runtergeschrieben.
 
 ***
 
@@ -582,25 +582,25 @@ Ist der Zeiger auf 9 Uhr, muss Nemo oder der Gegner 1 Aktion/ Runde aushalten
 
 Beispiel: Der Zeiger bei Nemo auf 0 Uhr und der Zeiger beim Gegner auf 9 Uhr. Nachdem Nemo angegriffen hat, bewegt sich der Zeiger vom Gegner auf 0 und dieser führt eine Aktion aus.  
 
-Wenn beide Uhren das gleiche Anzeigen, wird das Würfelsystem entscheiden wer zuerst angreifen kann.
-Der Würfel wird mit dem Glück des Charakters zusammengerechnet. Alle Gegner haben einen Festen Glückswert. Nemo hat ebenso einen festen Glückwert, kann dieses jedoch durch Tränke und Rüstungen verbessern. 
+Wenn beide Uhren das Gleiche anzeigen, wird das Würfelsystem entscheiden, wer zuerst angreifen kann.
+Der Würfel wird mit dem Glück des Charakters zusammengerechnet. Alle Gegner haben einen festen Glückswert. Nemo hat ebenso einen festen Glückswert, kann dieses jedoch durch Tränke und Rüstungen verbessern. 
 
 Attack: 
 Der Spieler greift den Gegner an. 
 Der Schaden rechnet sich Attacke (Angreifer) – Verteidigung (Angegriffener) aus. 
 Beispiel: Nemos Attack-Schaden liegt bei 5. Der Gegner hat 2 Verteidigungspunkte. So macht Nemo insgesamt 3 Schaden.
 
-Time: Durch das Zeitarmband hat Nemo die Fähigkeit die Zeit zu Manipulieren. Dabei werden die Zeiger der Uhr manipuliert. Mit der Fähigkeit kann Nemo seine Uhr so manipulieren das er mehrmals angreift oder verursacht das der Gegner nach einem Angriff bei 3 oder 6 Uhr landet. 
-Wie oft Nemo Time einsetzten kann, liegt an der Batterie des Armbandes, welche unter der HP leiste von Nemo zu sehen ist. Ist dieser Verbraucht, kann Nemo im Kampf kein Time mehr einsetzten.
+Time: Durch das Zeitarmband hat Nemo die Fähigkeit, die Zeit zu manipulieren. Dabei werden die Zeiger der Uhr manipuliert. Mit der Fähigkeit kann Nemo seine Uhr so manipulieren, dass er mehrmals angreift oder verursacht, dass der Gegner nach einem Angriff bei 3 oder 6 Uhr landet. 
+Wie oft Nemo Time einsetzten kann, liegt an der Batterie des Armbandes, welche unter der HP Leiste von Nemo zu sehen ist. Ist dieser verbraucht, kann Nemo im Kampf kein Time mehr einsetzten.
 Die Batterie lädt sich automatisch nach dem Kampf wieder auf.
 
 Item:
-Wie in Allen Rollenspielen öffnet sich mit der Aktion Item sich das Inventar. In diesem befinden sich Tränke die Nemo Heilen oder Batterien, die das Armband wieder auffüllen.
+Wie in allen Rollenspielen öffnet sich mit der Aktion Item sich das Inventar. In diesem befinden sich Tränke, die Nemo heilen oder Batterien, die das Armband wieder auffüllen.
 
 Escape: 
-Drückt der Spieler Escape, flüchtet Nemo aus dem Kampf. Dies kann der Spieler nur bei Normalen Gegnern und nicht bei Bossen.
-Flüchtet der Spieler aus dem Kampf, verschwindet jedoch nicht der Gegner aus der Map sondern bleibt an seiner Position.
-Versucht der Spieler wieder gegen diesen Gegner zu Kämpfen, sind die HP des Gegners wieder voll aufgefüllt.
+Drückt der Spieler Escape, flüchtet Nemo aus dem Kampf. Dies kann der Spieler nur bei normalen Gegnern und nicht bei Bossen.
+Flüchtet der Spieler aus dem Kampf, verschwindet jedoch nicht der Gegner aus der Map, sondern bleibt an seiner Position.
+Versucht der Spieler wieder gegen diesen Gegner zu kämpfen, sind die HP des Gegners wieder voll aufgefüllt.
 
 ***
  * Nachdem ich das Schiff von Jamey bekommen habe, konnte ich den Battle Screen für die Wikinger fertig bekommen.
@@ -608,24 +608,24 @@ Versucht der Spieler wieder gegen diesen Gegner zu Kämpfen, sind die HP des Geg
 ![WikingBattleScreen29 06](https://user-images.githubusercontent.com/99967950/176519298-6d1e5171-cb1f-4e17-8842-1a0882a783fa.gif)
 
 ## 30.06.22
-* Den Battlescreen für den Bossfight erstellt und die dazugehörige Krake. Die Krake selber ist zwar nicht der Gegner, da diese schon besiegt wurde. Jedoch steht Callidus die ganze Zeit auf der Krake, weshalb diese ebenso ins Bild gehört.
+* Den Battlescreen für den Bossfight erstellt und die dazugehörige Krake. Der Krake selbst ist zwar nicht der Gegner, da diese schon besiegt wurde. Jedoch steht Callidus die ganze Zeit auf der Krake, weshalb diese ebenso ins Bild gehört.
 
 ![Screenshot (1441)](https://user-images.githubusercontent.com/99967950/176724377-31cbbc87-4f32-4bf1-b89a-8c8d7a101237.png)
 ![KrakenKörper30 06](https://user-images.githubusercontent.com/99967950/176724467-90080c9a-dee6-4197-9d1e-d786afb2c32b.gif)
 
-* Da wir uns langsam an das Boss Design von Epanox setzten sollten, habe ich ein paar Skizzen gemacht. Ich habe so lange gebraucht neue zu machen, da ich nicht wusste wie ich ihn gestalten sollte. Wie die erste Skizze der Boss Form von Epanox, wollte ich das Hasenmodell beibehalten. Seine Ohren sollten nicht verschwinden. Jedoch habe ich mich auch an Menschliche Gestalten versucht. Jedoch gefallen mir immer noch die Monster Hasen welche Links oben und unten sind. Ich finde die Kombination zwischen Süß und Grässlich perfekt für Epanox.
+* Da wir uns langsam an das Boss-Design von Epanox setzten sollten, habe ich ein paar Skizzen gemacht. Ich habe so lange gebraucht neue zu machen, da ich nicht wusste, wie ich ihn gestalten sollte. Wie die erste Skizze der Boss Form von Epanox, wollte ich das Hasenmodell beibehalten. Seine Ohren sollten nicht verschwinden. Jedoch habe ich mich auch an menschliche Gestalten versucht. Jedoch gefallen mir immer noch die Monster Hasen, welche Links oben und unten sind. Ich finde die Kombination zwischen Süß und grässlich perfekt für Epanox.
 
 ![EpanoxBossSkribble](https://user-images.githubusercontent.com/99967950/176763351-effe0491-d736-481c-bd72-06e01f6fdfde.png)
 
 ## 01.07.22
-* In der Schlacht von Shiroyama bekämpften sich die Samurai und das Japanische Militär. Somit müssen sich auf dem Schlachtfeld beide Partein befinden. Jedoch werden im Spiel sowohl die Samurai als auch das Militär Nemo angreifen, da die Zeitschatten diese kontrollieren und somit verusachen das Nemo angegriffen wird.
+* In der Schlacht von Shiroyama bekämpften sich die Samurai und das japanische Militär. Somit müssen sich auf dem Schlachtfeld beide Parteien befinden. Jedoch werden im Spiel sowohl die Samurai als auch das Militär Nemo angreifen, da die Zeitschatten diese kontrollieren und somit verursachen, dass Nemo angegriffen wird.
 
-Es gibt zwei Designs der Soldaten. Der Admiral mit dem rotem Band und der normale Soldat mit dem Weißen Band. Im Spiel selber werden diese jedoch gleichstark sein um Zeit zu sparen. 
+Es gibt zwei Designs der Soldaten. Der Admiral mit dem roten Band und der normale Soldat mit dem weißen Band. Im Spiel selbst werden diese jedoch gleichstark sein, um Zeit zu sparen. 
 
 ![MilitärAdmiralt1 07](https://user-images.githubusercontent.com/99967950/176884280-0c1b7c93-8dcd-4d47-a3bd-e7c34bbd6886.gif) ![MilitärSoldat1 07](https://user-images.githubusercontent.com/99967950/176884294-d31dac9d-943c-4e12-8eee-7f7ca9b86129.gif)
 
 ## 02.07.22
-* Ich habe die Samurai neu gestaltet da ich durch eine weitere Internetrecherche erkannt habe, dass die Samurai in dieser Schlacht nicht eine Rüstung trugen sondern Farbenfrohe ähnliche Kimonos.
+* Ich habe die Samurai neu gestaltet, da ich durch eine weitere Internetrecherche erkannt habe, dass die Samurai in dieser Schlacht nicht eine Rüstung trugen, sondern farbenfrohe ähnliche Kimonos.
 
 ![SamuraiKorrekt2 7](https://user-images.githubusercontent.com/99967950/177043513-e728abc1-b5a6-4ee5-974b-39689233684e.gif)
 
@@ -634,20 +634,19 @@ Es gibt zwei Designs der Soldaten. Der Admiral mit dem rotem Band und der normal
 
 ![Zeitportal2 07](https://user-images.githubusercontent.com/99967950/177043582-828dcfad-5b18-4121-969e-1af1e119b898.gif)
 
-* Für das Maya Level habe ich einen Wandschmuck ausprobiert und fliegende Pfeile Animiert. Diese werden so jedoch nicht ins Spiel kommen, sondern sind nur zum Testen da.
-
+* Für das Maya Level habe ich einen Wandschmuck ausprobiert und fliegende Pfeile animiert. Diese werden so jedoch nicht ins Spiel kommen, sondern sind nur zum Testen da.
 ![Wandschmuck](https://user-images.githubusercontent.com/99967950/177043644-93deeaeb-9908-4a71-a982-f82b9cfd61ff.png)
 
 ![Fliegende Pfeile2 7](https://user-images.githubusercontent.com/99967950/177043656-d148a910-b7b9-4776-b26e-3d9aea3e1771.gif)
 
 
 ## 03.07.22
-* Die Skizze von Epanox-Boss habe ich in Pixel umgewandelt und Animiert, nachdem ich Zuspruch zur Skizze bekommen habe. Es ist jedoch noch nicht fertig da Schatten usw. noch fehlen.
+* Die Skizze von Epanox-Boss habe ich in Pixel umgewandelt und animiert, nachdem ich Zuspruch zur Skizze bekommen habe. Es ist jedoch noch nicht fertig, da Schatten usw. noch fehlen.
 
 ![Epanox_Battle3 7](https://user-images.githubusercontent.com/99967950/177043707-aa4229e8-30a6-4897-8cc3-188da9b4b022.gif)
 
 ## 04.07.22
-* Mit dem letzten Gespräch mit Christoph hat sich herausgestellt, dass wir nicht mehr die Maya, Japan und Zukunft Pixeln müssen. Im Team haben wir dann entschieden, Ägypten weiter zu verbessern und das Wikinger Level schöner zu gestalten, da wir nun mehr Zeit dafür haben. Dabei wollen wir in dieser Woche mit dem meisten fertig werden und haben uns erstmal darauf geeinigt, was wir verbessern wollen.
+* Mit dem letzten Gespräch mit Christoph hat sich herausgestellt, dass wir nicht mehr die Maya, Japan und Zukunft pixeln müssen. Im Team haben wir dann entschieden, Ägypten weiter zu verbessern und das Wikinger-Level schöner zu gestalten, da wir nun mehr Zeit dafür haben. Dabei wollen wir in dieser Woche mit dem meisten fertig werden und haben uns erstmal darauf geeinigt, was wir verbessern wollen.
 
 Meine Aufgaben für Ägypten:
 * Gegner schöner Gestalten wenn Notwendig -> Aufjedenfall Mumie
@@ -659,7 +658,7 @@ Meine Aufgaben für Wikinger:
 * Schatzkisten erstellen die aussehen wie Fässer, welche im Wasser treiben.
 * Kraken Körper verbessern
 
-* Begonnen habe ich mit der Schatztruhe. Die Funktion das die verschlossene Truhe Rot aufleuchtet und wenn sie offen Grün, habe ich beibehalten.
+* Begonnen habe ich mit der Schatztruhe. Die Funktion, dass die verschlossene Truhe Rot aufleuchtet und wenn sie offen Grün, habe ich beibehalten.
 
 ![Schatztruhe_Ägypten04 07](https://user-images.githubusercontent.com/99967950/177626605-e7eb9f00-a3e5-48b8-b7dc-b1bf2c0df384.gif)
 
@@ -673,7 +672,7 @@ Meine Aufgaben für Wikinger:
 
 
 ## 06.07.22
-* Nick den Pyramiden Eingang neu in Tiled geschickt. Es gab wieder ein paar Probleme und wir haben versucht dies zu lösen. Dabei habe ich ihm den Eingang in mehrern Ebenen gepixelt, mit Hintergrund, Objekte, Collision. Das war nämlich mein Fehler, da ich daran nicht beim ersten Mal daran gedacht habe. 
+* Nick den Pyramiden Eingang neu in Tiled geschickt. Es gab wieder ein paar Probleme und wir haben versucht dies zu lösen. Dabei habe ich ihm den Eingang in mehreren Ebenen gepixelt, mit Hintergrund, Objekte, Collision. Das war nämlich mein Fehler, da ich daran nicht beim ersten Mal daran gedacht habe. 
 
 ![Screenshot (1499)](https://user-images.githubusercontent.com/99967950/177629220-83da2abd-5cd4-4956-aaec-27a6e1ce88e1.png)
 
@@ -686,7 +685,7 @@ Meine Aufgaben für Wikinger:
 
 ![Screenshot (1468)](https://user-images.githubusercontent.com/99967950/177629328-e0714d2f-dc17-42c4-b020-d09285e5249c.png)
 
-* An der Wasseranimation gearbeitet. Jamey wollte, dass das Wasser von oben nach unten läuft, da das Schiff auch nur nach oben geht. Jedoch sahen die Animationen immer so aus, als würden sie am einem Stand abprallen und wieder zurück gehen. Durch das weitere Recherchieren von Pixel Wasser in Pokemon spielen, habe ich herausgefunden, das in jedem Pokemon spiel die Wellen seitlich gehen und nie von vorne nach Hinten (Außer Standanimationen). Durch diese Erkennung haben wir uns entschieden, dass das Wasser von der Seite läuft.
+* An der Wasseranimation gearbeitet. Jamey wollte, dass das Wasser von oben nach unten läuft, da das Schiff auch nur nach oben geht. Jedoch sahen die Animationen immer so aus, als würden sie an einem Stand abprallen und wieder zurückgehen. Durch das weitere Recherchieren von Pixel Wasser in Pokémon spielen, habe ich herausgefunden, dass in jedem Pokémon Spiel die Wellen seitlich gehen und nie von vorne nach hinten (außer Standanimationen). Durch diese Erkennung haben wir uns entschieden, dass das Wasser von der Seite läuft.
 
 ![Screenshot (1488)](https://user-images.githubusercontent.com/99967950/177629372-2fb346a1-729a-4856-96fc-fab4d21d836a.png)
 
@@ -724,7 +723,7 @@ Meine Aufgaben für Wikinger:
 
 ![WasserAnimationen09 07](https://user-images.githubusercontent.com/99967950/178111740-31efbec6-8e8f-430a-8f49-a1fb9f0c835e.gif)
 
-* Im Wikingerlevel sind Schatztruhen in Form von Fässern, welche im Wasser treiben. Ich habe mit dem größten Fass verschiedene Animationen im Wasser versucht, indenen Wasser ans Fass knallen. Alles sah jedoch komisch aus und nach einem Gespräch mit Jamey haben wir uns überlegt die Wellen um das Fass aussehen zu lassen, wie bei ihren Steinen.
+* Im Wikingerlevel sind Schatztruhen in Form von Fässern, welche im Wasser treiben. Ich habe mit dem größten Fass verschiedene Animationen im Wasser versucht, in denen Wasser ans Fass knallen. Alles sah jedoch komisch aus und nach einem Gespräch mit Jamey haben wir uns überlegt, die Wellen um das Fass aussehen zu lassen, wie bei ihren Steinen.
 
 ![FassMITWasser09 07](https://user-images.githubusercontent.com/99967950/178111476-26a0868d-6d0d-47bb-8d43-68b0b4d148bd.gif)
 
@@ -755,7 +754,7 @@ Meine Aufgaben für Wikinger:
 ![UI_Stats](https://user-images.githubusercontent.com/99967950/178287122-71182cc3-9468-4b47-afc5-b1dd55e94969.png)
 ![UI_armbandtry](https://user-images.githubusercontent.com/99967950/178287124-1d3a6459-f804-4851-bc74-a4328a5a8f85.png)
 
-* Der Sandweg, welcher in die Pyramide führt, hat Schatten, Highlight und für die Seiten, Sand bekommen. Wie beim Alten weg soll es aussehen, als würde Sand auf dem Weg liegen, damit der Übergang in die Wüste besser passt.
+* Der Sandweg, welcher in die Pyramide führt, hat Schatten, Highlight und für die Seiten, Sand bekommen. Wie beim Alten Weg, soll es aussehen, als würde Sand auf dem Weg liegen, damit der Übergang in die Wüste besser passt.
 
 ![SandwegPhyramideFinal-Sheet](https://user-images.githubusercontent.com/99967950/178317211-10762a25-6b29-4298-9d5e-05674a8fd1f2.png)
 
