@@ -758,13 +758,13 @@ Meine Aufgaben für Wikinger:
 
 ![SandwegPhyramideFinal-Sheet](https://user-images.githubusercontent.com/99967950/178317211-10762a25-6b29-4298-9d5e-05674a8fd1f2.png)
 
- * Wir haben gemerkt, dass die Farben des Wassers noch nicht ganz zum Wasser passen. Somit haben wir entschieden, die Hellen Blautöne in Blau-Grau Töne umzufärben, damit es mehr nach Unwetter aussieht. Somit mussten wir von der vorgegebenen Farbpalette, welche in der Artbible steht, abweichen, da diese nur Teilweiße zum Unwetter passte.
+ * Wir haben gemerkt, dass die Farben des Wassers noch nicht ganz zum Wasser passen. Somit haben wir entschieden, die hellen Blautöne in Blau-Grau Töne umzufärben, damit es mehr nach Unwetter aussieht. Somit mussten wir von der vorgegebenen Farbpalette, welche in der Artbible steht, abweichen, da diese nur teilweise zum Unwetter passte.
 
 ![WasserAnimationen11 07](https://user-images.githubusercontent.com/99967950/178317703-8f74b2a7-0762-4809-b8de-f3a8cbf605e7.gif)
 
 
 ## 12.07.22
-* In der Uni haben wir einen Teil unseres Testplans erledigt. Dabei haben wir in Raylib Laufanimationen, Kollision und Kampfsystem angeschaut und aufgeschrieb was gut und was verbessert werden muss. Außerdem haben wir uns an das Kampfbalancing für Level 2 gesetzt und dort die Krake, Callidus, und die Restlichen Items und Rüstungen gebalanct.
+* In der Uni haben wir einen Teil unseres Testplans erledigt. Dabei haben wir in Raylib Laufanimationen, Kollision und Kampfsystem angeschaut und aufschrieb, was gut und was verbessert werden muss. Außerdem haben wir uns an das Kampfbalancing für Level 2 gesetzt und dort den Kraken, Callidus, und die restlichen Items und Rüstungen gebalanct.
 
 * Das Zeitportal gepixelt, welches sich öffnet damit Nemo hineinlaufen kann, und damit es sich wieder schließt, nachdem Nemo das Portal betreten hat.
 
@@ -772,7 +772,7 @@ Meine Aufgaben für Wikinger:
 
 
 ## 13.07.22
-* Da die Mumie, die ich neu gepixelt habe, für eine Mumie zu Dick ist, habe ich sie um einen Pixel "Dünner" gemacht. So sieht man immer noch alle Bewegungen und sie ist als Mumie erkennbar.
+* Da die Mumie, die ich neu gepixelt habe, für eine Mumie zu dick ist, habe ich sie um einen Pixel "Dünner" gemacht. So sieht man immer noch alle Bewegungen und sie ist als Mumie erkennbar.
 
 ![MumieMergeDown13 07](https://user-images.githubusercontent.com/99967950/179252724-53a887bb-d542-4813-a401-919b601b9d0a.gif)
 
@@ -783,14 +783,14 @@ Meine Aufgaben für Wikinger:
 
 
 ## 15.07.22
-* Es gibt Momente im Spiel, indenen man im Kampf nicht alle Aktionen auswählen kann. Im Tutorial Kampf gegen die Mumie kann man z.B nicht die Ability Time einsetzten. Ebenso kann man im ersten Kampf nicht flüchten, da es noch nicht notwendig ist. Jedoch kann man, wenn man gegen Bosse kämpft, ebenso nicht aus dem Kampf flüchten.
-Um dem Spieler klar zu machen, das dieser diese bestimmte Funktionen nicht einsetzten kann, habe ich die Kästen umgefärbt, damit man erkennt, das diese nicht nutzbar sind.
+* Es gibt Momente im Spiel, in denen man im Kampf nicht alle Aktionen auswählen kann. Im Tutorial Kampf gegen die Mumie kann man z. B. nicht die Ability Time einsetzten. Ebenso kann man im ersten Kampf nicht flüchten, da es noch nicht notwendig ist. Jedoch kann man, wenn man gegen Bosse kämpft, ebenso nicht aus dem Kampf flüchten.
+Um dem Spieler klarzumachen, dass dieser diese bestimmte Funktionen nicht einsetzten, kann, habe ich die Kästen umgefärbt, damit man erkennt, dass diese nicht nutzbar sind.
 
 ![Screenshot (1534)](https://user-images.githubusercontent.com/99967950/179255406-79014c7a-1ec4-444f-8a6d-64e99fce56d8.png)
 
 
 
-* Ich habe nach dem Feedback des Testings und auch nach den Gruppengesprächen, die HP Leisten für Nemo und alle Enemys gestaltet. Da wird nun alle Stats festgelegt haben, konnte ich nun auch die HP Anzeigen Richtig Animieren. So verliert jede HP Leiste 1 Punkt, und je nachdem geht sie so lange um 1 Runter, bis sie auf Null ist. Ich glaube das ist so auch einfacher für die Programmierer, da man so flexiebler sein kann, wenn es um die Schadensberechnung geht. Dabei mussten einige Leisten größer oder kleiner sein, damit die Pixel richtig passen.
+* Ich habe nach dem Feedback des Testings und auch nach den Gruppengesprächen, die HP Leisten für Nemo und alle Enemys gestaltet. Da wir nun alle Stats festgelegt haben, konnte ich nun auch die HP Anzeigen richtig animieren. So verliert jede HP Leiste 1 Punkt, und je nachdem geht sie so lange um 1 runter, bis sie auf null ist. Ich glaube, das ist so auch einfacher für die Programmierer, da man so flexibler sein kann, wenn es um die Schadensberechnung geht. Dabei mussten einige Leisten größer oder kleiner sein, damit die Pixel richtig passen.
 
 * Nemo HP 25
 
@@ -817,11 +817,11 @@ Enemy (Callidus) HP 30
 ![Enemy_30HP15 07](https://user-images.githubusercontent.com/99967950/179254130-939a822d-f4d0-406e-b9c5-db1b26aa6f45.gif)
 
 ## 18.07.22
-* Nachdem Jamey den Battle Start angeschaut hat, gab es neue Ideen. Dabei soll die Uhr nur ins Bild Fallen und verschwinden, dabei taucht dann der Battlescreen auf.
+* Nachdem Jamey den Battle Start angeschaut hat, gab es neue Ideen. Dabei soll die Uhr nur ins Bild fallen und verschwinden, dabei taucht dann der Battlescreen auf.
 
 ![BattleStart31807](https://user-images.githubusercontent.com/99967950/179521698-41469c55-a0dc-452d-bb50-0275849a01a3.gif)
 
-* Durch das UI- Testing, haben wir herausgefunden, dass die Farben des UIs nicht ganz optimal war, da die Farben zu grell wirkten. So habe ich es etwas dunkler gemacht, damit die Schrift, die Später eingefügt wird, besser zu lesen ist.
+* Durch das UI-Testing, haben wir herausgefunden, dass die Farben des UIs nicht ganz optimal war, da die Farben zu grell wirkten. So habe ich es etwas dunkler gemacht, damit die Schrift, die später eingefügt wird, besser zu lesen ist.
 
 ![Dunkel_UI_Armband1807](https://user-images.githubusercontent.com/99967950/179597085-f26c322e-9ef4-4593-b05c-02e990e19f5b.png)
 ![Dunkel_UI_ItemArmor1807](https://user-images.githubusercontent.com/99967950/179597322-4fc2c119-d730-44b8-8a4c-f93d2ee59869.png)
@@ -830,25 +830,25 @@ Enemy (Callidus) HP 30
 
 
 ## 21.07.22
-Nachdem das Artist- Team alle neuen Tiles für das Ägypten-Level zusammen hatte, hat Jamey daraus einen Atlas gemacht und ich habe damit in Tiled das Ägypten- Level zusammengebaut.
+* Nachdem das Artist-Team alle neuen Tiles für das Ägypten-Level zusammen hatte, hat Jamey daraus einen Atlas gemacht und ich habe damit in Tiled das Ägypten-Level zusammengebaut.
 
 ![Screenshot (1551)](https://user-images.githubusercontent.com/99967950/180807698-f4f53785-627c-4515-865a-db27f50badde.png)
 ![Screenshot (1552)](https://user-images.githubusercontent.com/99967950/180807705-ee40f5f0-754f-421e-b3f1-83263d66ab89.png)
 
 ## 31.08.22
-Uns fehlt noch der Game Over Screen, weshalb ich diesen Gepixelt habe. Es wird noch weiter bearbeitet und ich überlege mir, das Licht, welches herunterscheint, animieren zu lassen. Jedoch soll Jamey erstmal die Schrift einfügen und die Programmierer es schaffen lassen, das dieser Funktioniert.
+* Uns fehlt noch der Game Over Screen, weshalb ich diesen Gepixelt habe. Es wird noch weiter bearbeitet und ich überlege mir, das Licht, welches herunter scheint, animieren zu lassen. Jedoch soll Jamey erstmal die Schrift einfügen und die Programmierer es schaffen lassen, dass dieser Funktioniert.
 
 ![GameOverScreen](https://user-images.githubusercontent.com/99967950/187896991-2d1e6496-7b96-43d3-84ce-9f221aaab64c.png)
 
 ## 03.09.22
-Ich habe den Lichtkegel nochmal neu gestaltet, da ich erst mit der Hilfe der anderen verstanden habe, wie das Licht wirklich fällt. Es wird im Team entschieden, welches Bild wir schlussendlich für den Game Over Screen verwenden werden.
+* Ich habe den Lichtkegel nochmal neu gestaltet, da ich erst mit der Hilfe der anderen verstanden habe, wie das Licht wirklich fällt. Es wird im Team entschieden, welches Bild wir schlussendlich für den Game Over Screen verwenden werden.
 
 ![GameOverScreenKegel1](https://user-images.githubusercontent.com/99967950/188427049-8b1824ea-27a0-4a86-a4cf-0b183fae41b1.png)
 ![GameOverScreenKegel2](https://user-images.githubusercontent.com/99967950/188427052-01bd0178-074d-4eb9-adeb-ffa2145d0f47.png)
 ![GameOverScreenKegel3](https://user-images.githubusercontent.com/99967950/188427056-ea592b3b-b7cd-496f-a20c-ec47aa8b57c8.png)
 
 ## 16.09.22
-Thank you Screen erstellt, welcher nach den Credits zu sehen ist.
+* Thank you Screen erstellt, welcher nach den Credits zu sehen ist.
 
 ![Thankyouscreen](https://user-images.githubusercontent.com/99967950/191539369-52f524b3-8d46-4383-ab16-855843c8627e.png)
 
